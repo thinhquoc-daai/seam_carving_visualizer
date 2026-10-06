@@ -1,0 +1,67 @@
+{
+  "width": 5,
+  "height": 5,
+  "directions": {
+    "vertical": {
+      "cost": 10,
+      "seam": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "oracle": "exhaustive-paths",
+      "arrays": {
+        "path": "testcases/expected/DP-04-vertical.oracle.zlib",
+        "sha256": "65e8a20a488cac78d65d0384542308fcf22bec25f3180b09761fe99709914233",
+        "bytes": 49
+      },
+      "rounds": []
+    },
+    "horizontal": {
+      "cost": 10,
+      "seam": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "oracle": "exhaustive-paths",
+      "arrays": {
+        "path": "testcases/expected/DP-04-horizontal.oracle.zlib",
+        "sha256": "65e8a20a488cac78d65d0384542308fcf22bec25f3180b09761fe99709914233",
+        "bytes": 49
+      },
+      "rounds": []
+    }
+  },
+  "energy": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ]
+}

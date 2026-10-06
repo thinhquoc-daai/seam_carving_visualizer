@@ -1,0 +1,91 @@
+{
+  "width": 4,
+  "height": 4,
+  "directions": {
+    "vertical": {
+      "cost": null,
+      "seam": null,
+      "oracle": "exhaustive-paths",
+      "arrays": {
+        "path": "testcases/expected/IMG-08-vertical.oracle.zlib",
+        "sha256": "88bdc3c195e65bae421d550dd0558e7f18094d4cc209142c2897875eac75489d",
+        "bytes": 196
+      },
+      "rounds": []
+    },
+    "horizontal": {
+      "cost": 922.0720142808374,
+      "seam": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "oracle": "exhaustive-paths",
+      "arrays": {
+        "path": "testcases/expected/IMG-08-horizontal.oracle.zlib",
+        "sha256": "b84191ff6a29532b29f263f7bc789da29f73436600bca1be536a0e4115b7370e",
+        "bytes": 246
+      },
+      "rounds": [
+        {
+          "width": 4,
+          "height": 3,
+          "cost": 922.0720142808374,
+          "seam": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "rgbaSha256": "a1d3532c681327207be0e94dd44f03a0709f2cf781f9c1d37c002dc8048eeaf8",
+          "maskSha256": "82a503c353190a6a376acf771d912d8ddd845b2c2457cbfc925a5a1a55152b66"
+        },
+        {
+          "width": 4,
+          "height": 2,
+          "cost": 1034.4644988974876,
+          "seam": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "rgbaSha256": "1e53c016b9da8bb13770926fcc9ab12d5c43b2bbceee67dbc16829da908a3544",
+          "maskSha256": "5b42971585bb06fed7bdf82a54b1cef17f3b1c92a0c80e316cd871969e1f496b"
+        },
+        {
+          "width": 4,
+          "height": 1,
+          "cost": 841.0337313667087,
+          "seam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "rgbaSha256": "4b9e6d62425274eba7511e9fdea0622ac93d71233e173802d3037f6c7144036d",
+          "maskSha256": "27ecd0a598e76f8a2fd264d427df0a119903e8eae384e478902541756f089dd1"
+        }
+      ]
+    }
+  },
+  "energy": [
+    294.2091093083285,
+    256.09568524284043,
+    263.79158439950277,
+    193.0207242759181,
+    287.05922733819233,
+    227.705950734714,
+    362.0179553558083,
+    257.28388989596687,
+    273.4958866235469,
+    291.4841333589189,
+    240.47245164467384,
+    237.98109168587322,
+    193.3416664870767,
+    201.23369499166884,
+    293.3172344067085,
+    234.17941839538332
+  ]
+}

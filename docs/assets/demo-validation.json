@@ -1,0 +1,153 @@
+{
+  "status": "PASS",
+  "image": "IMG-05",
+  "rgbExact": true,
+  "checkpoint": {
+    "phase": "dp",
+    "energyDone": 20,
+    "dpDone": 10,
+    "traceDone": 0,
+    "steps": 54,
+    "totalPixels": 20,
+    "cost": null,
+    "lastEvent": {
+      "kind": "cell",
+      "x": 2,
+      "y": 2,
+      "value": 697.2796168169896,
+      "chosen": {
+        "x": 3,
+        "y": 1
+      },
+      "candidates": [
+        {
+          "x": 1,
+          "y": 1,
+          "value": 582.9972836596603,
+          "path": [
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 1,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "value": 577.6485193189181,
+          "path": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "value": 496.3020061236589,
+          "path": [
+            {
+              "x": 3,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 1
+            }
+          ]
+        }
+      ],
+      "execution": {
+        "source": "this.dist[i] = this.energy[i] + best;",
+        "complete": false,
+        "locals": {
+          "i": 10,
+          "x": 2,
+          "y": 2,
+          "best": 496.3020061236589,
+          "chosen": 3
+        }
+      },
+      "decision": {
+        "energy": 200.97761069333072,
+        "distance": 697.2796168169896,
+        "distanceWritten": true,
+        "parent": null,
+        "parentWritten": false,
+        "best": 496.3020061236589,
+        "considered": null,
+        "chosen": {
+          "x": 3,
+          "y": 1
+        },
+        "predecessors": [
+          {
+            "x": 1,
+            "y": 1,
+            "value": 582.9972836596603,
+            "read": true,
+            "examining": false,
+            "selected": false
+          },
+          {
+            "x": 2,
+            "y": 1,
+            "value": 577.6485193189181,
+            "read": true,
+            "examining": false,
+            "selected": false
+          },
+          {
+            "x": 3,
+            "y": 1,
+            "value": 496.3020061236589,
+            "read": true,
+            "examining": false,
+            "selected": true
+          }
+        ],
+        "proposedPath": [
+          {
+            "x": 3,
+            "y": 0
+          },
+          {
+            "x": 3,
+            "y": 1
+          },
+          {
+            "x": 2,
+            "y": 2
+          }
+        ],
+        "comparison": null
+      }
+    },
+    "energyUpdates": [],
+    "dpUpdates": [
+      {
+        "index": 10,
+        "value": 697.2796168169896,
+        "parent": -1
+      }
+    ],
+    "traceUpdates": []
+  },
+  "cost": 1255.342965895559,
+  "afterRemoveRgbaSha256": "91e9fcf9d30a5234f5538dfcddcbbf4f3600b3553c3278f170fd6674f5459935",
+  "screenshots": [
+    "demo-d-write.png",
+    "demo-parent-write.png",
+    "demo-seam.png",
+    "demo-after-remove.png"
+  ]
+}

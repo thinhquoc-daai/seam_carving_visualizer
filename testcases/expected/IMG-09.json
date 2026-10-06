@@ -1,0 +1,91 @@
+{
+  "width": 4,
+  "height": 4,
+  "directions": {
+    "vertical": {
+      "cost": 1118.8005102920056,
+      "seam": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "oracle": "exhaustive-paths",
+      "arrays": {
+        "path": "testcases/expected/IMG-09-vertical.oracle.zlib",
+        "sha256": "dfbbfe943f15a26004b0d1eb5a7b13ea06a83ab68d36f8c49f37baf7bb8b8158",
+        "bytes": 241
+      },
+      "rounds": [
+        {
+          "width": 3,
+          "height": 4,
+          "cost": 1118.8005102920056,
+          "seam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "rgbaSha256": "a33412b7bf4127d4e2ada3e85478c10281cabaad557b546f94a92292644dce88",
+          "maskSha256": "cc46f022593abeb3274b1b5d96eae89311ac783315555e07caf8241a81988235"
+        },
+        {
+          "width": 2,
+          "height": 4,
+          "cost": 1143.8357354210393,
+          "seam": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "rgbaSha256": "175bc071a277afcc6b3b9d8dc23ca47ea5264e56cf012091d3e420c86e9d0de9",
+          "maskSha256": "9d523143304148a2b2d887da817f10830e37f50d7689ca5a9e69f10d7b2eb31f"
+        },
+        {
+          "width": 1,
+          "height": 4,
+          "cost": 991.99914712709,
+          "seam": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "rgbaSha256": "0ac7c0680a65f7655c618948267cdaaf48b523402fdd4cfd0a024a352562e242",
+          "maskSha256": "27ecd0a598e76f8a2fd264d427df0a119903e8eae384e478902541756f089dd1"
+        }
+      ]
+    },
+    "horizontal": {
+      "cost": null,
+      "seam": null,
+      "oracle": "exhaustive-paths",
+      "arrays": {
+        "path": "testcases/expected/IMG-09-horizontal.oracle.zlib",
+        "sha256": "9d9a4d12339a2b102d2f581e9a44f848847f702131f2f25eef9c69df97d74a6c",
+        "bytes": 202
+      },
+      "rounds": []
+    }
+  },
+  "energy": [
+    313.966558728792,
+    320.99376940993733,
+    314.3946564431399,
+    309.8870762068015,
+    255.14701644346147,
+    353.63823322712153,
+    322.52441768027427,
+    329.4586468739286,
+    279.89998213647675,
+    295.9476305024252,
+    280.38009915113446,
+    283.8626428398073,
+    269.7869529832753,
+    292.0325324343163,
+    334.2259714624224,
+    262.2327210704263
+  ]
+}

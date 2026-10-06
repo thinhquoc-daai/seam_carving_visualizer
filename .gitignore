@@ -1,0 +1,29 @@
+# Dependencies and build outputs
+node_modules/
+.npm-cache/
+dist/
+*.tsbuildinfo
+coverage/
+
+# Temporary files and caches
+__pycache__/
+*.py[cod]
+*.log
+*.pid
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Generated report previews and temporary browser downloads
+docs/build/
+qa/results/downloads/
+qa/results/vite*.txt
+qa/results/*-first-attempt.json
+qa/results/ui-progress.json
+qa/results/testcase_experiment_bundle.zip

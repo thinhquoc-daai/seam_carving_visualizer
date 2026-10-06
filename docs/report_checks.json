@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "pages": 38,
+  "nativeWordEquations": 9,
+  "tables": 23,
+  "figures": 8,
+  "exampleCells": 20,
+  "exampleInstructions": 428,
+  "exampleOracle": "MATCH",
+  "exampleBrowser": "PASS",
+  "brokenMarkdownLinks": [],
+  "outOfPageGlyphs": [],
+  "visualReviewComplete": true,
+  "sourceSha256": "fc1ddc0ea8755a497409c4f380fbe57e817589db008978ac11cb145d29ac8012",
+  "pdfSha256": "f9cb148cac8c7c19b2ba4a6c4c4d6bf35cdbd4006430041ba771c395506552cb",
+  "reviewMethod": "Word export; Poppler 110dpi all pages; text and PDF glyph bounds"
+}

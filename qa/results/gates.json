@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-10-06T12:50:28.903Z",
+  "fingerprint": {
+    "src/core.ts": "8741ad1a017b4f8823f62031d453df4a95b00c75f9b9a9d0a29f3c5e161a3e58",
+    "src/App.tsx": "3c96cc6a3675aabb7beb2b0b213a77deb7ebecfd798df4e9ac3eb8814e1b0672",
+    "src/learningSession.ts": "8dd5774a7c92d0f969eb07f45522e97a5f7ec4d9d9f18c4948531ce797935300",
+    "src/ImageLearningLab.tsx": "f4b652a9214252900e63d48bce1294c77590376f7041f2e09ea7e4a8bb5f2158",
+    "src/product.css": "b60e3a690f1b7a097d26f54f2b1c9b24c6ae199a33c102be65d37a310188acd0",
+    "vite.config.ts": "ea495e36f9bbdda6b27eacdf7eae3f5dfeb3e1929bc014aaceae8fc86a10719c",
+    "package.json": "0ec76419f575754e1511ebe26e4e2bbde927180a3d327dc37ec431bdf2d9b200"
+  },
+  "results": [
+    {
+      "id": "typecheck",
+      "command": "npm run typecheck",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 1559
+    },
+    {
+      "id": "unit",
+      "command": "npm test -- --reporter=default --reporter=json --outputFile=qa/results/unit.json",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 1204
+    },
+    {
+      "id": "build",
+      "command": "npm run build",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 2821
+    }
+  ]
+}

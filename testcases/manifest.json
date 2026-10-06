@@ -1,0 +1,1237 @@
+{
+  "schemaVersion": 1,
+  "seedPolicy": "LCG uint32: state=1664525*state+1013904223; byte=state>>24",
+  "energyBoundary": "wrap RGB gradient; alpha ignored",
+  "tiePolicy": "leftmost predecessor and endpoint; reversed-path lexicographic tie",
+  "cases": [
+    {
+      "id": "DP-01",
+      "group": "small",
+      "kind": "energy-grid",
+      "width": 3,
+      "height": 3,
+      "pattern": "gradient",
+      "mask": "none",
+      "seed": 112,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/DP-01.rgba",
+          "sha256": "b2970fc1412d382bf8f809d0d6f8be36eb11332cb1a38d9199a5c74410ec7220",
+          "bytes": 36
+        },
+        "mask": {
+          "path": "testcases/data/DP-01.mask",
+          "sha256": "3e7077fd2f66d689e0cee6a7cf5b37bf2dca7c979af356d0a31cbc5c85605c7d",
+          "bytes": 9
+        },
+        "image": {
+          "path": "testcases/images/DP-01.png",
+          "sha256": "6d9c4bed921106cd376fc38bb6249138f4753a81ff225a55cb984923c5c99890",
+          "bytes": 92
+        },
+        "maskImage": {
+          "path": "testcases/masks/DP-01.png",
+          "sha256": "42b4f41e5d5ef3cf39721f92df5ff3c8f4d9b3fe58362075d4f3cf9d3381a1ab",
+          "bytes": 68
+        },
+        "energy": {
+          "path": "testcases/data/DP-01.energy.json",
+          "sha256": "c6a39ea19d921bd3853998f91ecf7f8872f7a4e8c89183a8f03e87d467ea2bda",
+          "bytes": 48
+        },
+        "expected": {
+          "path": "testcases/expected/DP-01.json",
+          "sha256": "12dbb423f55e9b760672a6b59733abffdd1a84d8eb51ba94a5150dfa4e970a6e",
+          "bytes": 843
+        }
+      },
+      "manualExpected": {
+        "vertical": {
+          "cost": 3,
+          "seam": [
+            0,
+            0,
+            0
+          ]
+        },
+        "horizontal": {
+          "cost": 3,
+          "seam": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "DP-02",
+      "group": "small",
+      "kind": "energy-grid",
+      "width": 4,
+      "height": 4,
+      "pattern": "gradient",
+      "mask": "none",
+      "seed": 112,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/DP-02.rgba",
+          "sha256": "f0627161e62ae8241ad7abaca67b33b0c0199a4a90603399d3f58198cae936d2",
+          "bytes": 64
+        },
+        "mask": {
+          "path": "testcases/data/DP-02.mask",
+          "sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+          "bytes": 16
+        },
+        "image": {
+          "path": "testcases/images/DP-02.png",
+          "sha256": "34c5e5a793794c2d224bcbc2af058bf083285adca9c207d57c490bebe242a3ee",
+          "bytes": 109
+        },
+        "maskImage": {
+          "path": "testcases/masks/DP-02.png",
+          "sha256": "a234d5ed0a0b5494e90f1f67c4651714b64e65d8789c071895e432970fd5fdf5",
+          "bytes": 68
+        },
+        "energy": {
+          "path": "testcases/data/DP-02.energy.json",
+          "sha256": "d37fe51a8ced3f37621565e2bcc582679311932ca35a98fc2fd7916c9cd9b6c8",
+          "bytes": 95
+        },
+        "expected": {
+          "path": "testcases/expected/DP-02.json",
+          "sha256": "a8aeb74df4e4dcf6b06b3bb28ca9ad270e3272ad06feb8b467b9c1c7671bb7b4",
+          "bytes": 926
+        }
+      },
+      "manualExpected": {
+        "vertical": {
+          "cost": 4,
+          "seam": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        "horizontal": {
+          "cost": 4,
+          "seam": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "DP-03",
+      "group": "small",
+      "kind": "energy-grid",
+      "width": 3,
+      "height": 3,
+      "pattern": "gradient",
+      "mask": "none",
+      "seed": 112,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/DP-03.rgba",
+          "sha256": "b2970fc1412d382bf8f809d0d6f8be36eb11332cb1a38d9199a5c74410ec7220",
+          "bytes": 36
+        },
+        "mask": {
+          "path": "testcases/data/DP-03.mask",
+          "sha256": "3e7077fd2f66d689e0cee6a7cf5b37bf2dca7c979af356d0a31cbc5c85605c7d",
+          "bytes": 9
+        },
+        "image": {
+          "path": "testcases/images/DP-03.png",
+          "sha256": "6d9c4bed921106cd376fc38bb6249138f4753a81ff225a55cb984923c5c99890",
+          "bytes": 92
+        },
+        "maskImage": {
+          "path": "testcases/masks/DP-03.png",
+          "sha256": "42b4f41e5d5ef3cf39721f92df5ff3c8f4d9b3fe58362075d4f3cf9d3381a1ab",
+          "bytes": 68
+        },
+        "energy": {
+          "path": "testcases/data/DP-03.energy.json",
+          "sha256": "8b77948a381cce846109ac2d6fe59acc358a212c1bec35e105267b7fe2c148ce",
+          "bytes": 48
+        },
+        "expected": {
+          "path": "testcases/expected/DP-03.json",
+          "sha256": "229e5fff4f2e19628e869ac1b27464ef62e55dee92fec8c830bf22c91442ba56",
+          "bytes": 843
+        }
+      },
+      "manualExpected": {
+        "vertical": {
+          "cost": 0,
+          "seam": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "id": "DP-04",
+      "group": "small",
+      "kind": "energy-grid",
+      "width": 5,
+      "height": 5,
+      "pattern": "gradient",
+      "mask": "corridor",
+      "seed": 112,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/DP-04.rgba",
+          "sha256": "6b3869067a3f983aa763bbc35f4186c5e1e629033feb5d18031aae686236320a",
+          "bytes": 100
+        },
+        "mask": {
+          "path": "testcases/data/DP-04.mask",
+          "sha256": "2a3febc538d08b9adde9842963612140d3b82515bff9266ad1963e62eb2f6b18",
+          "bytes": 25
+        },
+        "image": {
+          "path": "testcases/images/DP-04.png",
+          "sha256": "0c18a2974c1b2817bc13d256edf0232d265c17ef0d46dc1b046117f94706fe4d",
+          "bytes": 127
+        },
+        "maskImage": {
+          "path": "testcases/masks/DP-04.png",
+          "sha256": "47939580570ea3b965c9b077b761f51a50d75b6c9e0ffdab77af80409f7574eb",
+          "bytes": 79
+        },
+        "energy": {
+          "path": "testcases/data/DP-04.energy.json",
+          "sha256": "bac558ca81762e5e081de36db867b0e13a86f44a425697d1e7cb4e543660e2c6",
+          "bytes": 128
+        },
+        "expected": {
+          "path": "testcases/expected/DP-04.json",
+          "sha256": "b69002bbaeddbdf37278637a8186041a1b47c5f3505cb4217d8fdd5730d6b549",
+          "bytes": 1001
+        }
+      },
+      "manualExpected": {
+        "vertical": {
+          "cost": 10,
+          "seam": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "DP-05",
+      "group": "small",
+      "kind": "energy-grid",
+      "width": 4,
+      "height": 4,
+      "pattern": "gradient",
+      "mask": "row",
+      "seed": 112,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/DP-05.rgba",
+          "sha256": "f0627161e62ae8241ad7abaca67b33b0c0199a4a90603399d3f58198cae936d2",
+          "bytes": 64
+        },
+        "mask": {
+          "path": "testcases/data/DP-05.mask",
+          "sha256": "5dfe55f1672244f52d1a6835d531e6c5121a95e387ec98a67220e4f5961cb159",
+          "bytes": 16
+        },
+        "image": {
+          "path": "testcases/images/DP-05.png",
+          "sha256": "34c5e5a793794c2d224bcbc2af058bf083285adca9c207d57c490bebe242a3ee",
+          "bytes": 109
+        },
+        "maskImage": {
+          "path": "testcases/masks/DP-05.png",
+          "sha256": "e1d0609f2ca91e4d65434452e54818d98d5d488b00e96a1d4b89032b5952ce12",
+          "bytes": 73
+        },
+        "energy": {
+          "path": "testcases/data/DP-05.energy.json",
+          "sha256": "88c6c1e81fdee058773d1e6895243ba0a03b005de93ca1767afa526f19e297fd",
+          "bytes": 83
+        },
+        "expected": {
+          "path": "testcases/expected/DP-05.json",
+          "sha256": "9e8645dc12d19e8b42bbb90651b07b51b667cbcac45dfc9875f7b4605ac30bb5",
+          "bytes": 869
+        }
+      },
+      "manualExpected": {
+        "vertical": {
+          "cost": null,
+          "seam": null
+        }
+      }
+    },
+    {
+      "id": "DP-06",
+      "group": "small",
+      "kind": "energy-grid",
+      "width": 4,
+      "height": 4,
+      "pattern": "gradient",
+      "mask": "full",
+      "seed": 112,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/DP-06.rgba",
+          "sha256": "f0627161e62ae8241ad7abaca67b33b0c0199a4a90603399d3f58198cae936d2",
+          "bytes": 64
+        },
+        "mask": {
+          "path": "testcases/data/DP-06.mask",
+          "sha256": "cc8cd41cef907c4d216069122c4b89936211361f9050a717a1e37ad1862e952f",
+          "bytes": 16
+        },
+        "image": {
+          "path": "testcases/images/DP-06.png",
+          "sha256": "34c5e5a793794c2d224bcbc2af058bf083285adca9c207d57c490bebe242a3ee",
+          "bytes": 109
+        },
+        "maskImage": {
+          "path": "testcases/masks/DP-06.png",
+          "sha256": "02cdcc26e63c87751a7054c6362d7bb8f2588d2de30af0d29e0ce539af688e52",
+          "bytes": 71
+        },
+        "energy": {
+          "path": "testcases/data/DP-06.energy.json",
+          "sha256": "88c6c1e81fdee058773d1e6895243ba0a03b005de93ca1767afa526f19e297fd",
+          "bytes": 83
+        },
+        "expected": {
+          "path": "testcases/expected/DP-06.json",
+          "sha256": "6bc4b16f0a9039505634a52ac1f8a2e7ec7c2170ec13d2c05252df6a419a8ef7",
+          "bytes": 824
+        }
+      },
+      "manualExpected": {
+        "vertical": {
+          "cost": null,
+          "seam": null
+        },
+        "horizontal": {
+          "cost": null,
+          "seam": null
+        }
+      }
+    },
+    {
+      "id": "IMG-01",
+      "group": "small",
+      "kind": "raster",
+      "width": 1,
+      "height": 1,
+      "pattern": "uniform",
+      "mask": "none",
+      "seed": 113,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-01.rgba",
+          "sha256": "72e7088527082a14a02b315d0667df2155211ada4ea1da8d17ac7a13b1cae7ca",
+          "bytes": 4
+        },
+        "mask": {
+          "path": "testcases/data/IMG-01.mask",
+          "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "bytes": 1
+        },
+        "image": {
+          "path": "testcases/images/IMG-01.png",
+          "sha256": "a776ca32df3f8ba31c92b6fca7d917850664d7a16342bfbfbd15a7711bdea884",
+          "bytes": 70
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-01.png",
+          "sha256": "a4d4c009619311d9b83904acfd62fe3b7f918c312522bbcc6ad51cdec4fd1edf",
+          "bytes": 67
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-01.json",
+          "sha256": "3944fe6445c12a53d642f7a0612c71c3fb7877cbfe6d41d156ca26c7a69fe0d0",
+          "bytes": 751
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-02",
+      "group": "small",
+      "kind": "raster",
+      "width": 1,
+      "height": 5,
+      "pattern": "gradient",
+      "mask": "none",
+      "seed": 114,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-02.rgba",
+          "sha256": "1a8fd805bbb575d063a882d0d587368050cf38e26ef158db28a8db483d5a3f8f",
+          "bytes": 20
+        },
+        "mask": {
+          "path": "testcases/data/IMG-02.mask",
+          "sha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4",
+          "bytes": 5
+        },
+        "image": {
+          "path": "testcases/images/IMG-02.png",
+          "sha256": "b49e67161c35a302fd87c1765b18ea319cb178e1103ef2f24ff0e5150c15a9bd",
+          "bytes": 86
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-02.png",
+          "sha256": "dd35b6e7f43f62eed9bb09f2501a4cf4f85a43c4009bc4785137b1a37607e8fd",
+          "bytes": 68
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-02.json",
+          "sha256": "ec1ae8146774d8cbc96f2ea7e73493263a28b33239217cfb38600a620f9af63d",
+          "bytes": 1940
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-03",
+      "group": "small",
+      "kind": "raster",
+      "width": 5,
+      "height": 1,
+      "pattern": "gradient",
+      "mask": "none",
+      "seed": 115,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-03.rgba",
+          "sha256": "2adae02a7abb1c7427b8865f6f1842e3c5f7541e25f733320a085f84121645c2",
+          "bytes": 20
+        },
+        "mask": {
+          "path": "testcases/data/IMG-03.mask",
+          "sha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4",
+          "bytes": 5
+        },
+        "image": {
+          "path": "testcases/images/IMG-03.png",
+          "sha256": "fc607f9f06e88bcb2f53ca4dfafc809d236028c7f79a0f91ab4d15e337bfe893",
+          "bytes": 85
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-03.png",
+          "sha256": "90a12ec0cb34f78a72272309663a87d4dbf1cca27e21c2984dddcd8e3a44a0a1",
+          "bytes": 68
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-03.json",
+          "sha256": "2ddc1cc58754ef72b84afc596c9877ca68cba5650370642e1bf783e2da4ff635",
+          "bytes": 1940
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-04",
+      "group": "small",
+      "kind": "raster",
+      "width": 3,
+      "height": 3,
+      "pattern": "gradient",
+      "mask": "none",
+      "seed": 116,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-04.rgba",
+          "sha256": "b2970fc1412d382bf8f809d0d6f8be36eb11332cb1a38d9199a5c74410ec7220",
+          "bytes": 36
+        },
+        "mask": {
+          "path": "testcases/data/IMG-04.mask",
+          "sha256": "3e7077fd2f66d689e0cee6a7cf5b37bf2dca7c979af356d0a31cbc5c85605c7d",
+          "bytes": 9
+        },
+        "image": {
+          "path": "testcases/images/IMG-04.png",
+          "sha256": "6d9c4bed921106cd376fc38bb6249138f4753a81ff225a55cb984923c5c99890",
+          "bytes": 92
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-04.png",
+          "sha256": "42b4f41e5d5ef3cf39721f92df5ff3c8f4d9b3fe58362075d4f3cf9d3381a1ab",
+          "bytes": 68
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-04.json",
+          "sha256": "8c5b39bb192ab9400c270c04215524e6449be628e70e856b0d2cef3775fdf4d7",
+          "bytes": 2493
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-05",
+      "group": "small",
+      "kind": "raster",
+      "width": 4,
+      "height": 5,
+      "pattern": "noise",
+      "mask": "none",
+      "seed": 117,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-05.rgba",
+          "sha256": "03107147ad05d6ea41be0625236b020fc9dd7aefb672f99a25e09f2c41216548",
+          "bytes": 80
+        },
+        "mask": {
+          "path": "testcases/data/IMG-05.mask",
+          "sha256": "de47c9b27eb8d300dbb5f2c353e632c393262cf06340c4fa7f1b40c4cbd36f90",
+          "bytes": 20
+        },
+        "image": {
+          "path": "testcases/images/IMG-05.png",
+          "sha256": "5ee9a9d6cfb490e588f3b9f93dd38e38ad13b5c4850c57bf3240939f42d5b570",
+          "bytes": 153
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-05.png",
+          "sha256": "217b2eb40eaa5b903df253a35f24050486687965265f248512433db4768e0041",
+          "bytes": 68
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-05.json",
+          "sha256": "77b2fb165bf03b071af7d42c67978699c0f62ef8ed3f51adafcb5b6b9a5230b5",
+          "bytes": 3645
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-06",
+      "group": "small",
+      "kind": "raster",
+      "width": 5,
+      "height": 4,
+      "pattern": "alpha",
+      "mask": "none",
+      "seed": 118,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-06.rgba",
+          "sha256": "f5869361d95a9bca7272c3e021c5ed05448f1bd529bc83eb8ea92bdf3ce9cef5",
+          "bytes": 80
+        },
+        "mask": {
+          "path": "testcases/data/IMG-06.mask",
+          "sha256": "de47c9b27eb8d300dbb5f2c353e632c393262cf06340c4fa7f1b40c4cbd36f90",
+          "bytes": 20
+        },
+        "image": {
+          "path": "testcases/images/IMG-06.png",
+          "sha256": "f8dc50f694391c837ef254f455ceec63c94c0412029dee92a9dd4ea5fbc0efb2",
+          "bytes": 128
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-06.png",
+          "sha256": "9be160b8dbc87a265da7ea3a921e30780b019125f7b7963ab3c41c4546d690ef",
+          "bytes": 68
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-06.json",
+          "sha256": "e7b4ffe4562f98db9fe209f3a723212e5d5b4e1df129692f77a373dcd6d30126",
+          "bytes": 3653
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-07",
+      "group": "small",
+      "kind": "raster",
+      "width": 5,
+      "height": 5,
+      "pattern": "object",
+      "mask": "center",
+      "seed": 119,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-07.rgba",
+          "sha256": "5fa073aba7df8bdbd299f1771f4f6b0d6c06d7e23e937804fdb31fc51daf1f70",
+          "bytes": 100
+        },
+        "mask": {
+          "path": "testcases/data/IMG-07.mask",
+          "sha256": "2d3d78a97513f82fb0730d65116b82d3aebc109e9b6b801da3cc70d98a704350",
+          "bytes": 25
+        },
+        "image": {
+          "path": "testcases/images/IMG-07.png",
+          "sha256": "fdcbffc86b272c9f5d0fb5139101bc5d44a2fa903ade43322457c937cd4bfe47",
+          "bytes": 101
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-07.png",
+          "sha256": "e87505d5081600c441f23d3a7fdbac27bedc380c091c451c0bc3e7992be80f55",
+          "bytes": 74
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-07.json",
+          "sha256": "9258186cf8136770efd02df676420953cba889fa6eec600793b7864542bb372a",
+          "bytes": 3611
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-08",
+      "group": "small",
+      "kind": "raster",
+      "width": 4,
+      "height": 4,
+      "pattern": "noise",
+      "mask": "row",
+      "seed": 120,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-08.rgba",
+          "sha256": "0126b81b158ac346a0ec5452f937f3c45f5798213df7eebed6ee26c1f9d2789d",
+          "bytes": 64
+        },
+        "mask": {
+          "path": "testcases/data/IMG-08.mask",
+          "sha256": "5dfe55f1672244f52d1a6835d531e6c5121a95e387ec98a67220e4f5961cb159",
+          "bytes": 16
+        },
+        "image": {
+          "path": "testcases/images/IMG-08.png",
+          "sha256": "3d19b6b77013f19861ab707e31503634b2bb6e30131102f17c1aed570f089928",
+          "bytes": 136
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-08.png",
+          "sha256": "e1d0609f2ca91e4d65434452e54818d98d5d488b00e96a1d4b89032b5952ce12",
+          "bytes": 73
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-08.json",
+          "sha256": "244de835fb84cf7b34a08175c8f377b15c7dd7d83f69731be1d6fccfa0c2f6e9",
+          "bytes": 2293
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-09",
+      "group": "small",
+      "kind": "raster",
+      "width": 4,
+      "height": 4,
+      "pattern": "noise",
+      "mask": "column",
+      "seed": 121,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-09.rgba",
+          "sha256": "65179cd3cd0adb3220a6370ca56d1094a6f3fd4d8675c4ee855633a1ad80e82e",
+          "bytes": 64
+        },
+        "mask": {
+          "path": "testcases/data/IMG-09.mask",
+          "sha256": "d9e0a41282edfca0326061f2136e65a2c6ed63d0139f4cfd812f46d951be1dab",
+          "bytes": 16
+        },
+        "image": {
+          "path": "testcases/images/IMG-09.png",
+          "sha256": "9bfa67d4f18e8176f01ce7a91442d187b26d53a3f105a0d8ed42c2261c106cdc",
+          "bytes": 136
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-09.png",
+          "sha256": "d39cab53bb6782e8d43a40af997a9c857da7a2397956f281d5fe2a5c7b38e45e",
+          "bytes": 73
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-09.json",
+          "sha256": "e11a335cfdc02750bc1dad52ba671d719b9290e67a7e35448ad44ce30a434585",
+          "bytes": 2291
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-10",
+      "group": "small",
+      "kind": "raster",
+      "width": 3,
+      "height": 3,
+      "pattern": "noise",
+      "mask": "full",
+      "seed": 122,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-10.rgba",
+          "sha256": "245d23c1454b737f7a3a8dda427f89ff114501122552a91581d3eecca7be66ea",
+          "bytes": 36
+        },
+        "mask": {
+          "path": "testcases/data/IMG-10.mask",
+          "sha256": "040a5a009f9b9d5e4771742174142e74fa2d3e0aaa3df5717f01ade338d75d0e",
+          "bytes": 9
+        },
+        "image": {
+          "path": "testcases/images/IMG-10.png",
+          "sha256": "f37d98d4cbb8a73b4a9d2c70085340e06a33debf2e106db0f26c70f848799cd2",
+          "bytes": 107
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-10.png",
+          "sha256": "38c178ce40f43d31464e1f5053db8b981f29a9c2481bd1865bf36652c3b855e5",
+          "bytes": 72
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-10.json",
+          "sha256": "7883766f91a06d9efbebf1b6967383039bd65d860c2861fecb5eadea813468ac",
+          "bytes": 927
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-11",
+      "group": "medium",
+      "kind": "raster",
+      "width": 16,
+      "height": 12,
+      "pattern": "checker",
+      "mask": "none",
+      "seed": 123,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-11.rgba",
+          "sha256": "92baa84f1809b5ea55563f3b5edfc8c81361ac1aaddfcd8c04d942e0f435e7c7",
+          "bytes": 768
+        },
+        "mask": {
+          "path": "testcases/data/IMG-11.mask",
+          "sha256": "5d89f056865052bcb89c910d2d62872e029fb273c3db03f8968a52a41593c1b5",
+          "bytes": 192
+        },
+        "image": {
+          "path": "testcases/images/IMG-11.png",
+          "sha256": "b2f0bbc6b1df430a38e68e67bc0aa6bed7645483953c538176e452327b879847",
+          "bytes": 95
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-11.png",
+          "sha256": "3a4dd0d6d1e646ff101c3947b8a2765b0e2088e7a084aba142eefbe62a50e432",
+          "bytes": 69
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-11.json",
+          "sha256": "ef016957e7818a13cf2523613248c61d93b8e1beb68a5a4224b393315a881631",
+          "bytes": 4239
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-12",
+      "group": "medium",
+      "kind": "raster",
+      "width": 64,
+      "height": 48,
+      "pattern": "stripes",
+      "mask": "none",
+      "seed": 124,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-12.rgba",
+          "sha256": "0b0e1e90947100f085dc24da00ec66e96aecb65b16e47637c03e4dace43d5892",
+          "bytes": 12288
+        },
+        "mask": {
+          "path": "testcases/data/IMG-12.mask",
+          "sha256": "e80232b4d18d0bb7e794be263ba937626f383f9917d4b8a737ba893a8f752293",
+          "bytes": 3072
+        },
+        "image": {
+          "path": "testcases/images/IMG-12.png",
+          "sha256": "27f016ba975e0c0e8e2b0922eb65d63f1d292826a3589e876ce581fc151c8009",
+          "bytes": 1988
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-12.png",
+          "sha256": "05ae4ed8657e98a06fb22560a86d3dd2dcfb85962a96ee82d6000a88471de30b",
+          "bytes": 83
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-12.json",
+          "sha256": "cc5fe4878bd9612669b395a85893fadabd18e8eb7425f7a48ebf43c41824f908",
+          "bytes": 9359
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-13",
+      "group": "medium",
+      "kind": "raster",
+      "width": 128,
+      "height": 96,
+      "pattern": "object",
+      "mask": "center",
+      "seed": 125,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-13.rgba",
+          "sha256": "22e6c570e7e64ba2e2ef540e40b7041f30c95fcc479a049bfe40905acd61cbd2",
+          "bytes": 49152
+        },
+        "mask": {
+          "path": "testcases/data/IMG-13.mask",
+          "sha256": "b7381e24b2304ba9c14dbfa5528549dbf1e4bf9bb1ebb49dead09d90765a8dcd",
+          "bytes": 12288
+        },
+        "image": {
+          "path": "testcases/images/IMG-13.png",
+          "sha256": "89b213ed2b4248e3eecc00ed70783771f9d469a690b912f6bf948971325c4a73",
+          "bytes": 705
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-13.png",
+          "sha256": "816e937f885d400af7b27d38890f18ed128c0c1abf321b9bdbec7a52d0143db2",
+          "bytes": 116
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-13.json",
+          "sha256": "b6f27842d0a7c3a6ae9272cb4ab4cb093b456f50367dc1e97055da7e3ccd3c4b",
+          "bytes": 15125
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-14",
+      "group": "large",
+      "kind": "raster",
+      "width": 256,
+      "height": 192,
+      "pattern": "noise",
+      "mask": "none",
+      "seed": 126,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-14.rgba",
+          "sha256": "af3fe786f3d8e63beb23d7aef28df193dcf88196bc6b75ed8c26aa210fb40246",
+          "bytes": 196608
+        },
+        "mask": {
+          "path": "testcases/data/IMG-14.mask",
+          "sha256": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606",
+          "bytes": 49152
+        },
+        "image": {
+          "path": "testcases/images/IMG-14.png",
+          "sha256": "55034fc1570dd6b13576bd031a35e78d9c679b06e61da59d1ae0fa5ddecf30a3",
+          "bytes": 170549
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-14.png",
+          "sha256": "fec966e39bd2cb880399a71dc6687cd330bd399b1398709c3aa4a5c39bd7c911",
+          "bytes": 128
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-14.json",
+          "sha256": "34c0f6978825fbd68a120f02d1b6968becb95913fb4a1f127f40300e7f4d1bc4",
+          "bytes": 30800
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-15",
+      "group": "large",
+      "kind": "raster",
+      "width": 640,
+      "height": 400,
+      "pattern": "object",
+      "mask": "center",
+      "seed": 127,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-15.rgba",
+          "sha256": "b9e6e6e6b276d2faa283ee1a710c45fe44a4412e82e404fa843d91d0d5363796",
+          "bytes": 1024000
+        },
+        "mask": {
+          "path": "testcases/data/IMG-15.mask",
+          "sha256": "4c95d845a8132aa1e19c5695f3fcb05c3a83a7199c1c7c66686c31c6fe47f49b",
+          "bytes": 256000
+        },
+        "image": {
+          "path": "testcases/images/IMG-15.png",
+          "sha256": "130b752d450a5e99e060247d14d4bd4e8ecdbb76cae12b5bc1fe7c5cf6046283",
+          "bytes": 3018
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-15.png",
+          "sha256": "a400e2c5ad285876b1767ee0ef8456aa0f44eca0bb53f2b00660c345f6af082b",
+          "bytes": 743
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-15.json",
+          "sha256": "b4deea58d2ad34d579393e3314aa96ea96adb5eefc93ae42b81a4b02f93bc73f",
+          "bytes": 60822
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "IMG-16",
+      "group": "large",
+      "kind": "raster",
+      "width": 640,
+      "height": 640,
+      "pattern": "noise",
+      "mask": "none",
+      "seed": 128,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/IMG-16.rgba",
+          "sha256": "82ecba7ce67cdcd0d68a2bc1b41a11669c25ae735cd5fc6f381074a081f7f68f",
+          "bytes": 1638400
+        },
+        "mask": {
+          "path": "testcases/data/IMG-16.mask",
+          "sha256": "d58201a30b35a60612306667b083ca4dfaf9efa107386fff36188e42c34c3c19",
+          "bytes": 409600
+        },
+        "image": {
+          "path": "testcases/images/IMG-16.png",
+          "sha256": "bb154fb633a1509b61e79a68e8b24b4dabce05492fe53eb87d0ccc6ebeb2edfa",
+          "bytes": 1420472
+        },
+        "maskImage": {
+          "path": "testcases/masks/IMG-16.png",
+          "sha256": "6f10664b472d392ed01ceaf481a067873a3ef4fec654ee4fb2d1e4a90656f168",
+          "bytes": 477
+        },
+        "expected": {
+          "path": "testcases/expected/IMG-16.json",
+          "sha256": "b6704a948b840f74e74cf3ef184d503e65236a3311e8553179d60e10ae58cc97",
+          "bytes": 83912
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "PERF-32",
+      "group": "performance",
+      "kind": "raster",
+      "width": 32,
+      "height": 32,
+      "pattern": "noise",
+      "mask": "none",
+      "seed": 112,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/PERF-32.rgba",
+          "sha256": "e4af4f11ead527fafca86710610f363f0c82c6a9553e2c1e25881f4cb6febc7d",
+          "bytes": 4096
+        },
+        "mask": {
+          "path": "testcases/data/PERF-32.mask",
+          "sha256": "5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+          "bytes": 1024
+        },
+        "image": {
+          "path": "testcases/images/PERF-32.png",
+          "sha256": "bc727b776cb07d1d3f6a75554975c01b962c331e07491fa446d408dfe49064eb",
+          "bytes": 3636
+        },
+        "maskImage": {
+          "path": "testcases/masks/PERF-32.png",
+          "sha256": "bb6ee7955b22bcd402a5046eb9a00bb160077a002b50e6d580db5c841d622eeb",
+          "bytes": 75
+        },
+        "expected": {
+          "path": "testcases/expected/PERF-32.json",
+          "sha256": "ac0decd4924abb6351195c65df12b97f89251e28089f3d7a96b92786801aebc6",
+          "bytes": 1510
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "PERF-64",
+      "group": "performance",
+      "kind": "raster",
+      "width": 64,
+      "height": 64,
+      "pattern": "noise",
+      "mask": "none",
+      "seed": 112,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/PERF-64.rgba",
+          "sha256": "acd3534c76ca96d392a0effb8f9dff5bb815e4db4097f169a4cced845205f219",
+          "bytes": 16384
+        },
+        "mask": {
+          "path": "testcases/data/PERF-64.mask",
+          "sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7",
+          "bytes": 4096
+        },
+        "image": {
+          "path": "testcases/images/PERF-64.png",
+          "sha256": "a27fd616e7f93db39cd4acbb7dfaa003f5dba8988652072066f31a3e330c5661",
+          "bytes": 14234
+        },
+        "maskImage": {
+          "path": "testcases/masks/PERF-64.png",
+          "sha256": "fd84b9c44463c39ce93c50affdeae49a153d5b1982bfaeb2b3536d83a2b629e7",
+          "bytes": 84
+        },
+        "expected": {
+          "path": "testcases/expected/PERF-64.json",
+          "sha256": "20e9629a40e9e7c49b60e793d20f5184ef37cba53b10dcf539861802ca9483ac",
+          "bytes": 2279
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "PERF-128",
+      "group": "performance",
+      "kind": "raster",
+      "width": 128,
+      "height": 128,
+      "pattern": "noise",
+      "mask": "none",
+      "seed": 112,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/PERF-128.rgba",
+          "sha256": "f638bc323bc941d230b08074079712182b8f04d0fcffb2368c119315e678f1e4",
+          "bytes": 65536
+        },
+        "mask": {
+          "path": "testcases/data/PERF-128.mask",
+          "sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+          "bytes": 16384
+        },
+        "image": {
+          "path": "testcases/images/PERF-128.png",
+          "sha256": "a7bfd33b75e84fb36fce028968bc677e8772c6c3e9c782ee140a41b73fbdc07c",
+          "bytes": 56890
+        },
+        "maskImage": {
+          "path": "testcases/masks/PERF-128.png",
+          "sha256": "c1bb079a3298e3eda500bba7f01ebf32dd4bc3ca023868bcd907a3769e96a845",
+          "bytes": 95
+        },
+        "expected": {
+          "path": "testcases/expected/PERF-128.json",
+          "sha256": "2eeb964dc55f2702f690dcd3b7540f0560f2162f5d1f98a95317d17c44a79761",
+          "bytes": 3950
+        }
+      },
+      "manualExpected": null
+    },
+    {
+      "id": "PERF-256",
+      "group": "performance",
+      "kind": "raster",
+      "width": 256,
+      "height": 256,
+      "pattern": "noise",
+      "mask": "none",
+      "seed": 112,
+      "files": {
+        "rgba": {
+          "path": "testcases/data/PERF-256.rgba",
+          "sha256": "0b69d11e5f871bfebb161089dde45339d426dac5f8f413514815cd87384d254c",
+          "bytes": 262144
+        },
+        "mask": {
+          "path": "testcases/data/PERF-256.mask",
+          "sha256": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+          "bytes": 65536
+        },
+        "image": {
+          "path": "testcases/images/PERF-256.png",
+          "sha256": "aab538b37438a7537a38017b629add0a804181e8f312ff623d23bc5b3f26aefe",
+          "bytes": 227428
+        },
+        "maskImage": {
+          "path": "testcases/masks/PERF-256.png",
+          "sha256": "f818a2fa866dbd2bd5b408508cc24539a1b579787aaf5bd408ffb684383ccef1",
+          "bytes": 141
+        },
+        "expected": {
+          "path": "testcases/expected/PERF-256.json",
+          "sha256": "82d2507397ed0728ad342cf67f2bdaf054d513b8c0d2385fcce351200b0fd039",
+          "bytes": 7179
+        }
+      },
+      "manualExpected": null
+    }
+  ],
+  "invalid": [
+    {
+      "id": "INV-01",
+      "operation": "grid",
+      "width": 0,
+      "height": 2,
+      "energy": [],
+      "mask": [],
+      "reason": "zero width"
+    },
+    {
+      "id": "INV-02",
+      "operation": "grid",
+      "width": 2,
+      "height": 2,
+      "energy": [
+        1,
+        2,
+        3
+      ],
+      "mask": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "energy length"
+    },
+    {
+      "id": "INV-03",
+      "operation": "grid",
+      "width": 2,
+      "height": 2,
+      "energy": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mask": [
+        0,
+        0,
+        0
+      ],
+      "reason": "mask length"
+    },
+    {
+      "id": "INV-04",
+      "operation": "remove",
+      "case": "IMG-04",
+      "seam": [
+        0,
+        0
+      ],
+      "reason": "wrong seam length"
+    },
+    {
+      "id": "INV-05",
+      "operation": "remove",
+      "case": "IMG-04",
+      "seam": [
+        0,
+        3,
+        0
+      ],
+      "reason": "out of range"
+    },
+    {
+      "id": "INV-06",
+      "operation": "remove",
+      "case": "IMG-04",
+      "seam": [
+        0,
+        2,
+        0
+      ],
+      "reason": "disconnected seam"
+    },
+    {
+      "id": "INV-07",
+      "operation": "remove",
+      "case": "IMG-04",
+      "seam": [
+        0,
+        0.5,
+        0
+      ],
+      "reason": "fractional coordinate"
+    },
+    {
+      "id": "INV-08",
+      "operation": "remove",
+      "case": "IMG-10",
+      "seam": [
+        0,
+        0,
+        0
+      ],
+      "reason": "protected seam"
+    },
+    {
+      "id": "INV-09",
+      "operation": "remove",
+      "case": "IMG-02",
+      "seam": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reason": "cannot remove last column"
+    }
+  ],
+  "uiFiles": {
+    "rescale": {
+      "path": "testcases/images/UI-RESCALE.png",
+      "sha256": "f0f45dae6be88ea62daa83687593e2aef9dcb56b7530dadbb7446e997ef5a5b0",
+      "bytes": 4436
+    },
+    "jpeg": {
+      "path": "testcases/images/UI-JPEG.jpg",
+      "sha256": "71ab7c0ef8cd5643bf8fcbd2f9c68d8d58e96b6960654244e6e2be966b301d34",
+      "bytes": 669
+    },
+    "unsupported.txt": {
+      "path": "testcases/invalid/unsupported.txt",
+      "sha256": "5464533c9647b67eb320c40ccc5959537c09102ae75388f6a7675b433e745c9d",
+      "bytes": 12
+    },
+    "corrupt.png": {
+      "path": "testcases/invalid/corrupt.png",
+      "sha256": "50ed0368b883402241db50860e19ca9b5d7ab9e933c9c089c03303d09228a82c",
+      "bytes": 15
+    },
+    "oversize": {
+      "path": "testcases/invalid/oversize.png",
+      "sha256": "5b5889cf2c442c916b1d53994ced1f8c81fc86df157ba0e74d28b7b6b28727b3",
+      "bytes": 12582983
+    }
+  }
+}

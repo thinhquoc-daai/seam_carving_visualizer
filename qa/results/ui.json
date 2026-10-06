@@ -1,0 +1,1591 @@
+{
+  "environment": {
+    "timestamp": "2026-10-06T12:50:14Z",
+    "python": "3.14.7",
+    "chrome": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/154.0.8037.59",
+      "revision": "@b5a24985a2f5ed35909845221b7203c5d8995c8f",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+      "jsVersion": "15.4.80.11"
+    },
+    "url": "http://127.0.0.1:5173/",
+    "port": 9238,
+    "manifestSha256": "76b3b81f986d5238c8f1160e8a47aafc37d96e924b3ad2cd9bc3ca4bfe2df299",
+    "uiInputSha256": {
+      "testcases/images/IMG-04.png": "6d9c4bed921106cd376fc38bb6249138f4753a81ff225a55cb984923c5c99890",
+      "testcases/images/IMG-05.png": "5ee9a9d6cfb490e588f3b9f93dd38e38ad13b5c4850c57bf3240939f42d5b570",
+      "testcases/images/IMG-11.png": "b2f0bbc6b1df430a38e68e67bc0aa6bed7645483953c538176e452327b879847",
+      "testcases/images/IMG-16.png": "bb154fb633a1509b61e79a68e8b24b4dabce05492fe53eb87d0ccc6ebeb2edfa",
+      "testcases/images/UI-RESCALE.png": "f0f45dae6be88ea62daa83687593e2aef9dcb56b7530dadbb7446e997ef5a5b0",
+      "testcases/images/UI-JPEG.jpg": "71ab7c0ef8cd5643bf8fcbd2f9c68d8d58e96b6960654244e6e2be966b301d34",
+      "testcases/invalid/unsupported.txt": "5464533c9647b67eb320c40ccc5959537c09102ae75388f6a7675b433e745c9d",
+      "testcases/invalid/corrupt.png": "50ed0368b883402241db50860e19ca9b5d7ab9e933c9c089c03303d09228a82c",
+      "testcases/invalid/oversize.png": "5b5889cf2c442c916b1d53994ced1f8c81fc86df157ba0e74d28b7b6b28727b3"
+    },
+    "harnessSha256": "fc65599781ee6cc35552ec4ea12c6e3d5ef178312a964b139c12438f4fffb30b",
+    "appSourceSha256": {
+      "App.tsx": "3c96cc6a3675aabb7beb2b0b213a77deb7ebecfd798df4e9ac3eb8814e1b0672",
+      "Comparison.tsx": "21b91b3acd052e531135c745717559f15c6da1b57c016053e1e951c01dcd4d84",
+      "core.test.ts": "d4fcc4c6514a26c7e11a7c4be69e3ae1cec9f13c647dc387f0a73d87e17fa231",
+      "core.ts": "8741ad1a017b4f8823f62031d453df4a95b00c75f9b9a9d0a29f3c5e161a3e58",
+      "decision.test.ts": "9e145bc681bac7888bd3a6f0466f8f9694920d5bb4c4046ea741d8499b8fdf57",
+      "DecisionStep.tsx": "6e7c59bf2067b2602932a585ce529289a50d73d7733f980afb99b39d2de85d24",
+      "execution.test.ts": "3aa6b78a3998a8a5f50430986993fd34aff503074cb1c2323a1253ad22ca8f7b",
+      "geometry.test.ts": "461e0b71a5495d2aeb0a542f6b3ad0ebcabd31904b8b81eaaf693a6fcb537f96",
+      "geometry.ts": "5310057976d4d6def770ed1293dadfa58066bba4215c7fb79f833451bed79b94",
+      "ImageLearningLab.tsx": "f4b652a9214252900e63d48bce1294c77590376f7041f2e09ea7e4a8bb5f2158",
+      "learningSession.test.ts": "d9fb177dbfc7453a84f66a510713c1041011ea1c34f694c3b0d794dc1b78e2bc",
+      "learningSession.ts": "8dd5774a7c92d0f969eb07f45522e97a5f7ec4d9d9f18c4948531ce797935300",
+      "lessonWorker.ts": "25e3902176730261e8251837b56bbf5b92ba3d0ccec1cc90a09e541e132d6d1c",
+      "main.tsx": "7cc7752538b32147d2882076b3664f8166361ac77f892029005c7be420095f3c",
+      "product.css": "b60e3a690f1b7a097d26f54f2b1c9b24c6ae199a33c102be65d37a310188acd0",
+      "sourceTrace.test.ts": "948f594e30ced2f1a83365652c531f390571b961c809e83ef9be13f34416af46",
+      "sourceTrace.ts": "9866eb246dc55fe74db2d54765d2a2cf8ea10f814e18c760b6a00a91a81cc794",
+      "style.css": "6a8f448d8e4b4bc2fb503e88d54f92e30c4e811b00efee0f339f392f30bd6481"
+    }
+  },
+  "summary": {
+    "total": 33,
+    "passed": 33,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "UI-01",
+      "title": "Trạng thái chưa có ảnh",
+      "expected": "Các tác vụ ảnh/DP bị vô hiệu hóa",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 0/0\nD 0/0\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": null,
+        "mode": "0",
+        "error": null,
+        "last": null,
+        "starts": 0
+      },
+      "durationSeconds": 0.4733187999809161,
+      "screenshot": "qa/results/screenshots/UI-01.png"
+    },
+    {
+      "id": "UI-02",
+      "title": "File không hỗ trợ",
+      "expected": "Thông báo chỉ PNG/JPEG",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 0/0\nD 0/0\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": null,
+        "mode": "0",
+        "error": "Chỉ hỗ trợ PNG hoặc JPEG.",
+        "last": null,
+        "starts": 0
+      },
+      "durationSeconds": 0.4902200999786146,
+      "screenshot": "qa/results/screenshots/UI-02.png"
+    },
+    {
+      "id": "UI-03",
+      "title": "PNG hỏng",
+      "expected": "Báo lỗi, không tạo ảnh",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 0/0\nD 0/0\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": null,
+        "mode": "0",
+        "error": "The source image cannot be decoded.",
+        "last": null,
+        "starts": 0
+      },
+      "durationSeconds": 0.5541721999761648,
+      "screenshot": "qa/results/screenshots/UI-03.png"
+    },
+    {
+      "id": "UI-04",
+      "title": "File vượt 12 MB",
+      "expected": "Thông báo giới hạn dung lượng",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 0/0\nD 0/0\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": null,
+        "mode": "0",
+        "error": "Giới hạn ảnh 12 MB.",
+        "last": null,
+        "starts": 0
+      },
+      "durationSeconds": 0.4864738000323996,
+      "screenshot": "qa/results/screenshots/UI-04.png"
+    },
+    {
+      "id": "UI-05",
+      "title": "Giới hạn ảnh làm việc",
+      "expected": "800 × 600 được đổi thành 640 × 480 và có thông báo",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 307200/307200\nD 0/307200\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "0",
+        "width": 640,
+        "height": 480,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 307200,
+          "traceDone": 0,
+          "lastEvent": null
+        },
+        "starts": 1,
+        "notice": "Ảnh làm việc 640 × 480; tọa độ và mọi giá trị DP dùng các pixel của ảnh này.",
+        "noticeVisible": true
+      },
+      "durationSeconds": 0.8797121999668889,
+      "screenshot": "qa/results/screenshots/UI-05.png"
+    },
+    {
+      "id": "UI-06",
+      "title": "JPEG và DP trên dữ liệu đã decode",
+      "expected": "Ảnh mở được, cost khớp vét cạn trên RGB của ảnh làm việc",
+      "status": "PASS",
+      "observed": {
+        "cost": 926.5970270406359,
+        "oracle": "exhaustive over browser-decoded RGB",
+        "width": 5,
+        "height": 4
+      },
+      "durationSeconds": 2.084390199976042,
+      "screenshot": "qa/results/screenshots/UI-06.png"
+    },
+    {
+      "id": "UI-07",
+      "title": "Ảnh thật và khởi tạo phiên",
+      "expected": "RGB khớp input; E = 9/9, D = 0/9, chưa sáng mã",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 9/9\nD 0/9\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "0",
+        "width": 3,
+        "height": 3,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 9,
+          "traceDone": 0,
+          "lastEvent": null
+        },
+        "starts": 1
+      },
+      "durationSeconds": 0.7929565000231378,
+      "screenshot": "qa/results/screenshots/UI-07.png"
+    },
+    {
+      "id": "UI-08",
+      "title": "Energy trước khi có seam",
+      "expected": "Bản đồ Energy thay canvas khi E sẵn sàng",
+      "status": "PASS",
+      "observed": {
+        "beforeSha256": "b2970fc1412d382bf8f809d0d6f8be36eb11332cb1a38d9199a5c74410ec7220",
+        "energySha256": "e7e8e84bde7ddfd1255073f36d64e93cf20881cb2fd0cce00343bf10639dfa7b"
+      },
+      "durationSeconds": 0.1364159999648109,
+      "screenshot": "qa/results/screenshots/UI-08.png"
+    },
+    {
+      "id": "UI-09",
+      "title": "Thời điểm ghi D và parent",
+      "expected": "D ghi trước; parent chỉ hiện ở dòng ghi parent",
+      "status": "PASS",
+      "observed": {
+        "distanceCheckpoint": {
+          "progress": "E 9/9\nD 0/9\nTruy vết 0 px",
+          "source": "147          this.dist[i] = this.energy[i] + best;\n",
+          "decision": "Pixel (0, 0)\nE = 202.4\n\nGhi chi phí đường đi vào D\n\nBiên bắt đầu: chưa có tiền nhiệm, đặt best = 0 rồi ghi D = E.\n\nE pixel\n202.4\n+\nbest ở biên\n0.0\n=\nD đã ghi\n202.4\nD\n202.4\nparent\nChưa ghi",
+          "stored": "D\n202.4\nparent\nChưa ghi",
+          "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+          "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+          "mode": "0",
+          "width": 3,
+          "height": 3,
+          "error": null,
+          "last": {
+            "phase": "dp",
+            "cost": null,
+            "dpDone": 0,
+            "energyDone": 9,
+            "traceDone": 0,
+            "lastEvent": {
+              "kind": "init",
+              "x": 0,
+              "y": 0,
+              "value": 202.3857702507763,
+              "chosen": null,
+              "candidates": [],
+              "execution": {
+                "source": "this.dist[i] = this.energy[i] + best;",
+                "complete": false,
+                "locals": {
+                  "i": 0,
+                  "x": 0,
+                  "y": 0,
+                  "best": 0,
+                  "chosen": -1
+                }
+              },
+              "decision": {
+                "energy": 202.3857702507763,
+                "distance": 202.3857702507763,
+                "distanceWritten": true,
+                "parent": null,
+                "parentWritten": false,
+                "best": 0,
+                "considered": null,
+                "chosen": null,
+                "predecessors": [],
+                "proposedPath": [],
+                "comparison": null
+              }
+            }
+          },
+          "starts": 1
+        },
+        "parentCheckpoint": {
+          "progress": "E 9/9\nD 0/9\nTruy vết 0 px",
+          "source": "149          this.parent[i] = chosen;\n",
+          "decision": "Pixel (0, 0)\nE = 202.4\n\nLưu quyết định vào parent\n\nBiên bắt đầu: chưa có tiền nhiệm, đặt best = 0 rồi ghi D = E.\n\nE pixel\n202.4\n+\nbest ở biên\n0.0\n=\nD đã ghi\n202.4\nD\n202.4\nparent\n−1 · biên bắt đầu",
+          "stored": "D\n202.4\nparent\n−1 · biên bắt đầu",
+          "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+          "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+          "mode": "0",
+          "width": 3,
+          "height": 3,
+          "error": null,
+          "last": {
+            "phase": "dp",
+            "cost": null,
+            "dpDone": 0,
+            "energyDone": 9,
+            "traceDone": 0,
+            "lastEvent": {
+              "kind": "init",
+              "x": 0,
+              "y": 0,
+              "value": 202.3857702507763,
+              "chosen": null,
+              "candidates": [],
+              "execution": {
+                "source": "this.parent[i] = chosen;",
+                "complete": false,
+                "locals": {
+                  "i": 0,
+                  "x": 0,
+                  "y": 0,
+                  "best": 0,
+                  "chosen": -1
+                }
+              },
+              "decision": {
+                "energy": 202.3857702507763,
+                "distance": 202.3857702507763,
+                "distanceWritten": true,
+                "parent": null,
+                "parentWritten": true,
+                "best": 0,
+                "considered": null,
+                "chosen": null,
+                "predecessors": [],
+                "proposedPath": [],
+                "comparison": null
+              }
+            }
+          },
+          "starts": 1
+        }
+      },
+      "durationSeconds": 1.2169261999661103,
+      "screenshot": "qa/results/screenshots/UI-09.png"
+    },
+    {
+      "id": "UI-10",
+      "title": "Dừng trước pixel quan sát",
+      "expected": "4 pixel xong, bước tiếp bắt đầu (1,1)",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 9/9\nD 4/9\nTruy vết 0 px",
+        "source": "110      const i = this.cursor++,\n",
+        "decision": "Pixel (1, 1)\nE = 403.5\n\nĐang xét các đường đi từ tiền nhiệm\n\nD ở hàng trước là chi phí các đường đã tính, được dùng lại tại đây.\n\nD(0,0)\n202.4\nChưa đọc\nD(1,0)\n318.8\nChưa đọc\nD(2,0)\n201.4\nChưa đọc\nbest tạm thời —\nchosen —\nE pixel\n403.5\n+\nbest từ D trước\n—\n→\nD đã ghi\n—\nD\nChưa ghi\nparent\nChưa ghi\n\nD chưa được ghi. Giá trị best hiện tại vẫn có thể đổi khi xét tiền nhiệm tiếp theo.",
+        "stored": "D\nChưa ghi\nparent\nChưa ghi",
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "0",
+        "width": 3,
+        "height": 3,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 4,
+          "energyDone": 9,
+          "traceDone": 0,
+          "lastEvent": {
+            "kind": "cell",
+            "x": 1,
+            "y": 1,
+            "value": null,
+            "chosen": null,
+            "candidates": [],
+            "execution": {
+              "source": "const i = this.cursor++,",
+              "complete": false,
+              "locals": {
+                "i": 4,
+                "x": 1,
+                "y": 1
+              }
+            },
+            "decision": {
+              "energy": 403.50712509198644,
+              "distance": null,
+              "distanceWritten": false,
+              "parent": null,
+              "parentWritten": false,
+              "best": null,
+              "considered": null,
+              "chosen": null,
+              "predecessors": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "value": 202.3857702507763,
+                  "read": false,
+                  "examining": false,
+                  "selected": false
+                },
+                {
+                  "x": 1,
+                  "y": 0,
+                  "value": 318.80087829239113,
+                  "read": false,
+                  "examining": false,
+                  "selected": false
+                },
+                {
+                  "x": 2,
+                  "y": 0,
+                  "value": 201.43981731524678,
+                  "read": false,
+                  "examining": false,
+                  "selected": false
+                }
+              ],
+              "proposedPath": [],
+              "comparison": null
+            }
+          }
+        },
+        "starts": 1
+      },
+      "durationSeconds": 1.4190093000070192,
+      "screenshot": "qa/results/screenshots/UI-10.png"
+    },
+    {
+      "id": "UI-11",
+      "title": "Quyết định theo tiền nhiệm",
+      "expected": "Đọc/so sánh/chọn/lưu khớp trạng thái Worker",
+      "status": "PASS",
+      "observed": {
+        "stages": [
+          "read",
+          "compare",
+          "read",
+          "compare",
+          "read",
+          "compare",
+          "parent"
+        ],
+        "state": {
+          "progress": "E 9/9\nD 4/9\nTruy vết 0 px",
+          "source": "149          this.parent[i] = chosen;\n",
+          "decision": "Pixel (1, 1)\nE = 403.5\n\nLưu quyết định vào parent\n\nD ở hàng trước là chi phí các đường đã tính, được dùng lại tại đây.\n\nD(0,0)\n202.4\nĐã đọc\nD(1,0)\n318.8\nĐã đọc\nD(2,0)\n201.4\nchosen tạm thời\nbest tạm thời 201.4\nchosen (2, 0)\nE pixel\n403.5\n+\nbest từ D trước\n201.4\n=\nD đã ghi\n604.9\nD\n604.9\nparent\n(2, 0)\n\nĐường vàng nối đường đã lưu tới (2, 0) với pixel hiện tại. D là tổng E của cả đường.",
+          "stored": "D\n604.9\nparent\n(2, 0)",
+          "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+          "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+          "mode": "0",
+          "width": 3,
+          "height": 3,
+          "error": null,
+          "last": {
+            "phase": "dp",
+            "cost": null,
+            "dpDone": 4,
+            "energyDone": 9,
+            "traceDone": 0,
+            "lastEvent": {
+              "kind": "cell",
+              "x": 1,
+              "y": 1,
+              "value": 604.9469424072332,
+              "chosen": {
+                "x": 2,
+                "y": 0
+              },
+              "candidates": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "value": 202.3857702507763,
+                  "path": [
+                    {
+                      "x": 0,
+                      "y": 0
+                    }
+                  ]
+                },
+                {
+                  "x": 1,
+                  "y": 0,
+                  "value": 318.80087829239113,
+                  "path": [
+                    {
+                      "x": 1,
+                      "y": 0
+                    }
+                  ]
+                },
+                {
+                  "x": 2,
+                  "y": 0,
+                  "value": 201.43981731524678,
+                  "path": [
+                    {
+                      "x": 2,
+                      "y": 0
+                    }
+                  ]
+                }
+              ],
+              "execution": {
+                "source": "this.parent[i] = chosen;",
+                "complete": false,
+                "locals": {
+                  "i": 4,
+                  "x": 1,
+                  "y": 1,
+                  "best": 201.43981731524678,
+                  "chosen": 2
+                }
+              },
+              "decision": {
+                "energy": 403.50712509198644,
+                "distance": 604.9469424072332,
+                "distanceWritten": true,
+                "parent": {
+                  "x": 2,
+                  "y": 0
+                },
+                "parentWritten": true,
+                "best": 201.43981731524678,
+                "considered": null,
+                "chosen": {
+                  "x": 2,
+                  "y": 0
+                },
+                "predecessors": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "value": 202.3857702507763,
+                    "read": true,
+                    "examining": false,
+                    "selected": false
+                  },
+                  {
+                    "x": 1,
+                    "y": 0,
+                    "value": 318.80087829239113,
+                    "read": true,
+                    "examining": false,
+                    "selected": false
+                  },
+                  {
+                    "x": 2,
+                    "y": 0,
+                    "value": 201.43981731524678,
+                    "read": true,
+                    "examining": false,
+                    "selected": true
+                  }
+                ],
+                "proposedPath": [
+                  {
+                    "x": 2,
+                    "y": 0
+                  },
+                  {
+                    "x": 1,
+                    "y": 1
+                  }
+                ],
+                "comparison": null
+              }
+            }
+          },
+          "starts": 1
+        }
+      },
+      "durationSeconds": 0.26265889999922365,
+      "screenshot": "qa/results/screenshots/UI-11.png"
+    },
+    {
+      "id": "UI-12",
+      "title": "Tạm dừng và tiếp tục từng dòng",
+      "expected": "Dòng sáng giữ nguyên khi dừng và đổi khi tiếp tục",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 9/9\nD 0/9\nTruy vết 0 px",
+        "source": "119      if (!this.mask[i]) {\n",
+        "decision": "Pixel (0, 0)\nE = 202.4\n\nKhởi tạo tại biên bắt đầu\n\nBiên bắt đầu: chưa có tiền nhiệm, đặt best = 0 rồi ghi D = E.\n\nE pixel\n202.4\n+\nbest ở biên\n∞\n→\nD đã ghi\n—\nD\nChưa ghi\nparent\nChưa ghi\n\nD chưa được ghi. Giá trị best hiện tại vẫn có thể đổi khi xét tiền nhiệm tiếp theo.",
+        "stored": "D\nChưa ghi\nparent\nChưa ghi",
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "0",
+        "width": 3,
+        "height": 3,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 9,
+          "traceDone": 0,
+          "lastEvent": {
+            "kind": "init",
+            "x": 0,
+            "y": 0,
+            "value": null,
+            "chosen": null,
+            "candidates": [],
+            "execution": {
+              "source": "if (!this.mask[i]) {",
+              "complete": false,
+              "locals": {
+                "i": 0,
+                "x": 0,
+                "y": 0,
+                "best": null,
+                "chosen": -1
+              }
+            },
+            "decision": {
+              "energy": 202.3857702507763,
+              "distance": null,
+              "distanceWritten": false,
+              "parent": null,
+              "parentWritten": false,
+              "best": null,
+              "considered": null,
+              "chosen": null,
+              "predecessors": [],
+              "proposedPath": [],
+              "comparison": null
+            }
+          }
+        },
+        "starts": 2
+      },
+      "durationSeconds": 1.9782588999951258,
+      "screenshot": "qa/results/screenshots/UI-12.png"
+    },
+    {
+      "id": "UI-13",
+      "title": "Chuyển nhanh giữa bước đang dở",
+      "expected": "Cost đúng, truy vết đúng 3 pixel",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 9/9\nD 9/9\nTruy vết 3 px",
+        "source": "207    this.endpoint = this.parent[y * w + x];\n",
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "4096",
+        "width": 3,
+        "height": 3,
+        "error": null,
+        "last": {
+          "phase": "done",
+          "cost": 721.3625492188256,
+          "dpDone": 9,
+          "energyDone": 9,
+          "traceDone": 3,
+          "lastEvent": {
+            "kind": "trace",
+            "x": 2,
+            "y": 0,
+            "value": 201.43981731524678,
+            "chosen": null,
+            "candidates": []
+          }
+        },
+        "starts": 2
+      },
+      "durationSeconds": 0.5037732999771833,
+      "screenshot": "qa/results/screenshots/UI-13.png"
+    },
+    {
+      "id": "UI-14",
+      "title": "DP ngang và tọa độ",
+      "expected": "Pixel (1,2) tham chiếu cột 0, không dùng tọa độ chuyển vị trên ảnh",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 9/9\nD 5/9\nTruy vết 0 px",
+        "source": "110      const i = this.cursor++,\n",
+        "decision": "Pixel (1, 2)\nE = 318.8\n\nĐang xét các đường đi từ tiền nhiệm\n\nD ở cột trước là chi phí các đường đã tính, được dùng lại tại đây.\n\nD(0,1)\n318.8\nChưa đọc\nD(0,2)\n201.4\nChưa đọc\nbest tạm thời —\nchosen —\nE pixel\n318.8\n+\nbest từ D trước\n—\n→\nD đã ghi\n—\nD\nChưa ghi\nparent\nChưa ghi\n\nD chưa được ghi. Giá trị best hiện tại vẫn có thể đổi khi xét tiền nhiệm tiếp theo.",
+        "stored": "D\nChưa ghi\nparent\nChưa ghi",
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "0",
+        "width": 3,
+        "height": 3,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 5,
+          "energyDone": 9,
+          "traceDone": 0,
+          "lastEvent": {
+            "kind": "cell",
+            "x": 1,
+            "y": 2,
+            "value": null,
+            "chosen": null,
+            "candidates": [],
+            "execution": {
+              "source": "const i = this.cursor++,",
+              "complete": false,
+              "locals": {
+                "i": 5,
+                "x": 2,
+                "y": 1
+              }
+            },
+            "decision": {
+              "energy": 318.80087829239113,
+              "distance": null,
+              "distanceWritten": false,
+              "parent": null,
+              "parentWritten": false,
+              "best": null,
+              "considered": null,
+              "chosen": null,
+              "predecessors": [
+                {
+                  "x": 0,
+                  "y": 1,
+                  "value": 318.80087829239113,
+                  "read": false,
+                  "examining": false,
+                  "selected": false
+                },
+                {
+                  "x": 0,
+                  "y": 2,
+                  "value": 201.43981731524678,
+                  "read": false,
+                  "examining": false,
+                  "selected": false
+                }
+              ],
+              "proposedPath": [],
+              "comparison": null
+            }
+          }
+        },
+        "starts": 2
+      },
+      "durationSeconds": 1.7577655999921262,
+      "screenshot": "qa/results/screenshots/UI-14.png"
+    },
+    {
+      "id": "UI-15",
+      "title": "Đổi ảnh trong khi chạy",
+      "expected": "Phiên mới 4 × 5 có D = 0, kết quả cũ không ghi đè",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 20/20\nD 0/20\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "0",
+        "width": 4,
+        "height": 5,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 20,
+          "traceDone": 0,
+          "lastEvent": null
+        },
+        "starts": 3
+      },
+      "durationSeconds": 1.2393926000222564,
+      "screenshot": "qa/results/screenshots/UI-15.png"
+    },
+    {
+      "id": "UI-16",
+      "title": "Cọ 1 pixel khi zoom",
+      "expected": "Bảo vệ đúng duy nhất pixel (3,3)",
+      "status": "PASS",
+      "observed": {
+        "protectedPixels": 1,
+        "protectedIndex": 51,
+        "zoom": "150%"
+      },
+      "durationSeconds": 1.2715818999568,
+      "screenshot": "qa/results/screenshots/UI-16.png"
+    },
+    {
+      "id": "UI-17",
+      "title": "Tẩy theo tọa độ zoom",
+      "expected": "Pixel đã bảo vệ được bỏ khỏi mask",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 192/192\nD 0/192\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "0",
+        "width": 16,
+        "height": 12,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 192,
+          "traceDone": 0,
+          "lastEvent": null
+        },
+        "starts": 3
+      },
+      "durationSeconds": 0.37428829999407753,
+      "screenshot": "qa/results/screenshots/UI-17.png"
+    },
+    {
+      "id": "UI-18",
+      "title": "Xóa mask và vô hiệu hóa DP",
+      "expected": "Mask rỗng và D được khởi tạo lại",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 192/192\nD 0/192\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "0",
+        "width": 16,
+        "height": 12,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 192,
+          "traceDone": 0,
+          "lastEvent": null
+        },
+        "starts": 5
+      },
+      "durationSeconds": 0.6810320999938995,
+      "screenshot": "qa/results/screenshots/UI-18.png"
+    },
+    {
+      "id": "UI-19",
+      "title": "UX nét cọ liên tục",
+      "expected": "40 move không cập nhật DOM DP; commit khởi tạo đúng một Worker",
+      "status": "PASS",
+      "observed": {
+        "moveEvents": 40,
+        "domMutationsDuringStroke": 0,
+        "workerStartsDuringStroke": 0,
+        "workerStartsAfterRelease": 1
+      },
+      "durationSeconds": 2.1600133000174537,
+      "screenshot": "qa/results/screenshots/UI-19.png"
+    },
+    {
+      "id": "UI-20",
+      "title": "Mask chặn toàn bộ",
+      "expected": "Không có seam, cost null, thông báo bị chặn",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 9/9\nD 9/9\nTruy vết 0 px",
+        "source": "190      this.phase = x < 0 ? \"done\" : \"trace\";\n",
+        "decision": null,
+        "stored": null,
+        "workflow": "Mask chặn mọi seam · Đã xóa 0/0 seam",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "4096",
+        "width": 3,
+        "height": 3,
+        "error": null,
+        "last": {
+          "phase": "blocked",
+          "cost": null,
+          "dpDone": 9,
+          "energyDone": 9,
+          "traceDone": 0,
+          "lastEvent": {
+            "kind": "end",
+            "x": -1,
+            "y": -1,
+            "value": null,
+            "chosen": null,
+            "candidates": []
+          }
+        },
+        "starts": 3
+      },
+      "durationSeconds": 1.7323762999731116,
+      "screenshot": "qa/results/screenshots/UI-20.png"
+    },
+    {
+      "id": "UI-21",
+      "title": "Xem seam thật",
+      "expected": "Kích thước giữ nguyên, cost khớp oracle",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 192/192\nD 192/192\nTruy vết 12 px",
+        "source": "207    this.endpoint = this.parent[y * w + x];\n",
+        "decision": null,
+        "stored": null,
+        "workflow": "Hoàn tất · Đã xóa 0/0 seam",
+        "result": "Kết quả của DP\nSeam dọc: 12 pixel\nTổng năng lượng tối thiểu: 2780.5",
+        "mode": "4096",
+        "width": 16,
+        "height": 12,
+        "error": null,
+        "last": {
+          "phase": "done",
+          "cost": 2780.5035515172426,
+          "dpDone": 192,
+          "energyDone": 192,
+          "traceDone": 12,
+          "lastEvent": {
+            "kind": "trace",
+            "x": 1,
+            "y": 0,
+            "value": 347.5629439396553,
+            "chosen": null,
+            "candidates": []
+          }
+        },
+        "starts": 2
+      },
+      "durationSeconds": 2.039613700006157,
+      "screenshot": "qa/results/screenshots/UI-21.png"
+    },
+    {
+      "id": "UI-22",
+      "title": "Xóa một seam dọc",
+      "expected": "15 × 12, RGB đúng, phiên mới có D = 0",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 180/180\nD 0/180\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Hoàn tất · Đã xóa 1/1 seam",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "4096",
+        "width": 15,
+        "height": 12,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 180,
+          "traceDone": 0,
+          "lastEvent": null
+        },
+        "starts": 4
+      },
+      "durationSeconds": 1.7970497999922372,
+      "screenshot": "qa/results/screenshots/UI-22.png"
+    },
+    {
+      "id": "UI-23",
+      "title": "Thu nhỏ liên tiếp và lịch sử",
+      "expected": "Hai lượt tiếp đạt 13 × 12, RGB khớp và lịch sử 2 hàng",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 156/156\nD 0/156\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Hoàn tất · Đã xóa 2/2 seam",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "4096",
+        "width": 13,
+        "height": 12,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 156,
+          "traceDone": 0,
+          "lastEvent": null
+        },
+        "starts": 7
+      },
+      "durationSeconds": 3.4716764999902807,
+      "screenshot": "qa/results/screenshots/UI-23.png"
+    },
+    {
+      "id": "UI-24",
+      "title": "Xóa nhiều seam ngang",
+      "expected": "16 × 9, RGB sau ba lượt khớp oracle",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 144/144\nD 0/144\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Hoàn tất · Đã xóa 3/3 seam",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "4096",
+        "width": 16,
+        "height": 9,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 144,
+          "traceDone": 0,
+          "lastEvent": null
+        },
+        "starts": 13
+      },
+      "durationSeconds": 5.633250800019596,
+      "screenshot": "qa/results/screenshots/UI-24.png"
+    },
+    {
+      "id": "UI-25",
+      "title": "Kích thước đích không hợp lệ",
+      "expected": "Từ chối 0, số thập phân, bằng/lớn hơn chiều hiện tại",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 144/144\nD 0/144\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Hoàn tất · Đã xóa 3/3 seam",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "4096",
+        "width": 16,
+        "height": 9,
+        "error": "Kích thước đích phải là số nguyên từ 1 đến 8.",
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 144,
+          "traceDone": 0,
+          "lastEvent": null
+        },
+        "starts": 13,
+        "rejectedValues": [
+          0,
+          2.5,
+          9,
+          10
+        ]
+      },
+      "durationSeconds": 0.4716125999693759,
+      "screenshot": "qa/results/screenshots/UI-25.png"
+    },
+    {
+      "id": "UI-26",
+      "title": "Tạm dừng toàn workflow",
+      "expected": "Dừng ổn định sau reply đang chờ; tiếp tục đạt đích",
+      "status": "PASS",
+      "observed": {
+        "paused": {
+          "progress": "E 409600/409600\nD 8192/409600\nTruy vết 0 px",
+          "source": "147          this.dist[i] = this.energy[i] + best;\n",
+          "decision": "Pixel (511, 12)\nE = 292.9\n\nHoàn tất quyết định tại pixel\n\nD ở hàng trước là chi phí các đường đã tính, được dùng lại tại đây.\n\nD(510,11)\n2276.5\nĐã đọc\nD(511,11)\n2244.6\nchosen tạm thời\nD(512,11)\n2428.6\nĐã đọc\nbest tạm thời 2244.6\nchosen (511, 11)\nE pixel\n292.9\n+\nbest từ D trước\n2244.6\n=\nD đã ghi\n2537.5\nD\n2537.5\nparent\n(511, 11)\n\nĐường vàng nối đường đã lưu tới (511, 11) với pixel hiện tại. D là tổng E của cả đường.\n\nĐường đã lưu: 13 pixel · ΣE = 2537.5",
+          "stored": "D\n2537.5\nparent\n(511, 11)",
+          "workflow": "Đã tạm dừng · Đã xóa 0/2 seam",
+          "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+          "mode": "4096",
+          "width": 640,
+          "height": 640,
+          "error": null,
+          "last": {
+            "phase": "dp",
+            "cost": null,
+            "dpDone": 8192,
+            "energyDone": 409600,
+            "traceDone": 0,
+            "lastEvent": {
+              "kind": "cell",
+              "x": 511,
+              "y": 12,
+              "value": 2537.518225351847,
+              "chosen": {
+                "x": 511,
+                "y": 11
+              },
+              "candidates": [
+                {
+                  "x": 510,
+                  "y": 11,
+                  "value": 2276.4995576807646,
+                  "path": [
+                    {
+                      "x": 512,
+                      "y": 0
+                    },
+                    {
+                      "x": 511,
+                      "y": 1
+                    },
+                    {
+                      "x": 510,
+                      "y": 2
+                    },
+                    {
+                      "x": 509,
+                      "y": 3
+                    },
+                    {
+                      "x": 509,
+                      "y": 4
+                    },
+                    {
+                      "x": 508,
+                      "y": 5
+                    },
+                    {
+                      "x": 507,
+                      "y": 6
+                    },
+                    {
+                      "x": 507,
+                      "y": 7
+                    },
+                    {
+                      "x": 508,
+                      "y": 8
+                    },
+                    {
+                      "x": 508,
+                      "y": 9
+                    },
+                    {
+                      "x": 509,
+                      "y": 10
+                    },
+                    {
+                      "x": 510,
+                      "y": 11
+                    }
+                  ]
+                },
+                {
+                  "x": 511,
+                  "y": 11,
+                  "value": 2244.6052689979156,
+                  "path": [
+                    {
+                      "x": 512,
+                      "y": 0
+                    },
+                    {
+                      "x": 511,
+                      "y": 1
+                    },
+                    {
+                      "x": 510,
+                      "y": 2
+                    },
+                    {
+                      "x": 509,
+                      "y": 3
+                    },
+                    {
+                      "x": 509,
+                      "y": 4
+                    },
+                    {
+                      "x": 508,
+                      "y": 5
+                    },
+                    {
+                      "x": 509,
+                      "y": 6
+                    },
+                    {
+                      "x": 510,
+                      "y": 7
+                    },
+                    {
+                      "x": 510,
+                      "y": 8
+                    },
+                    {
+                      "x": 511,
+                      "y": 9
+                    },
+                    {
+                      "x": 512,
+                      "y": 10
+                    },
+                    {
+                      "x": 511,
+                      "y": 11
+                    }
+                  ]
+                },
+                {
+                  "x": 512,
+                  "y": 11,
+                  "value": 2428.581447827861,
+                  "path": [
+                    {
+                      "x": 512,
+                      "y": 0
+                    },
+                    {
+                      "x": 511,
+                      "y": 1
+                    },
+                    {
+                      "x": 510,
+                      "y": 2
+                    },
+                    {
+                      "x": 509,
+                      "y": 3
+                    },
+                    {
+                      "x": 509,
+                      "y": 4
+                    },
+                    {
+                      "x": 508,
+                      "y": 5
+                    },
+                    {
+                      "x": 509,
+                      "y": 6
+                    },
+                    {
+                      "x": 510,
+                      "y": 7
+                    },
+                    {
+                      "x": 510,
+                      "y": 8
+                    },
+                    {
+                      "x": 511,
+                      "y": 9
+                    },
+                    {
+                      "x": 512,
+                      "y": 10
+                    },
+                    {
+                      "x": 512,
+                      "y": 11
+                    }
+                  ]
+                }
+              ],
+              "optimalPath": [
+                {
+                  "x": 512,
+                  "y": 0
+                },
+                {
+                  "x": 511,
+                  "y": 1
+                },
+                {
+                  "x": 510,
+                  "y": 2
+                },
+                {
+                  "x": 509,
+                  "y": 3
+                },
+                {
+                  "x": 509,
+                  "y": 4
+                },
+                {
+                  "x": 508,
+                  "y": 5
+                },
+                {
+                  "x": 509,
+                  "y": 6
+                },
+                {
+                  "x": 510,
+                  "y": 7
+                },
+                {
+                  "x": 510,
+                  "y": 8
+                },
+                {
+                  "x": 511,
+                  "y": 9
+                },
+                {
+                  "x": 512,
+                  "y": 10
+                },
+                {
+                  "x": 511,
+                  "y": 11
+                },
+                {
+                  "x": 511,
+                  "y": 12
+                }
+              ],
+              "decision": {
+                "energy": 292.9129563539312,
+                "distance": 2537.518225351847,
+                "distanceWritten": true,
+                "parent": {
+                  "x": 511,
+                  "y": 11
+                },
+                "parentWritten": true,
+                "best": 2244.6052689979156,
+                "considered": null,
+                "chosen": {
+                  "x": 511,
+                  "y": 11
+                },
+                "predecessors": [
+                  {
+                    "x": 510,
+                    "y": 11,
+                    "value": 2276.4995576807646,
+                    "read": true,
+                    "examining": false,
+                    "selected": false
+                  },
+                  {
+                    "x": 511,
+                    "y": 11,
+                    "value": 2244.6052689979156,
+                    "read": true,
+                    "examining": false,
+                    "selected": true
+                  },
+                  {
+                    "x": 512,
+                    "y": 11,
+                    "value": 2428.581447827861,
+                    "read": true,
+                    "examining": false,
+                    "selected": false
+                  }
+                ],
+                "proposedPath": [
+                  {
+                    "x": 512,
+                    "y": 0
+                  },
+                  {
+                    "x": 511,
+                    "y": 1
+                  },
+                  {
+                    "x": 510,
+                    "y": 2
+                  },
+                  {
+                    "x": 509,
+                    "y": 3
+                  },
+                  {
+                    "x": 509,
+                    "y": 4
+                  },
+                  {
+                    "x": 508,
+                    "y": 5
+                  },
+                  {
+                    "x": 509,
+                    "y": 6
+                  },
+                  {
+                    "x": 510,
+                    "y": 7
+                  },
+                  {
+                    "x": 510,
+                    "y": 8
+                  },
+                  {
+                    "x": 511,
+                    "y": 9
+                  },
+                  {
+                    "x": 512,
+                    "y": 10
+                  },
+                  {
+                    "x": 511,
+                    "y": 11
+                  },
+                  {
+                    "x": 511,
+                    "y": 12
+                  }
+                ],
+                "comparison": null
+              }
+            }
+          },
+          "starts": 2
+        },
+        "complete": {
+          "progress": "E 408320/408320\nD 0/408320\nTruy vết 0 px",
+          "source": null,
+          "decision": null,
+          "stored": null,
+          "workflow": "Hoàn tất · Đã xóa 2/2 seam",
+          "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+          "mode": "4096",
+          "width": 638,
+          "height": 640,
+          "error": null,
+          "last": {
+            "phase": "dp",
+            "cost": null,
+            "dpDone": 0,
+            "energyDone": 408320,
+            "traceDone": 0,
+            "lastEvent": null
+          },
+          "starts": 4
+        }
+      },
+      "durationSeconds": 20.12145330000203,
+      "screenshot": "qa/results/screenshots/UI-26.png"
+    },
+    {
+      "id": "UI-27",
+      "title": "Hủy và reply lỗi thời",
+      "expected": "Giữ ảnh hiện tại 638 × 640, không xóa tiếp",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 408320/408320\nD 0/408320\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "4096",
+        "width": 638,
+        "height": 640,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 408320,
+          "traceDone": 0,
+          "lastEvent": null
+        },
+        "starts": 6
+      },
+      "durationSeconds": 1.61453329998767,
+      "screenshot": "qa/results/screenshots/UI-27.png"
+    },
+    {
+      "id": "UI-28",
+      "title": "Reset toàn bộ",
+      "expected": "Khôi phục ảnh gốc, mask và lịch sử rỗng, D = 0",
+      "status": "PASS",
+      "observed": {
+        "progress": "E 409600/409600\nD 0/409600\nTruy vết 0 px",
+        "source": null,
+        "decision": null,
+        "stored": null,
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "mode": "4096",
+        "width": 640,
+        "height": 640,
+        "error": null,
+        "last": {
+          "phase": "dp",
+          "cost": null,
+          "dpDone": 0,
+          "energyDone": 409600,
+          "traceDone": 0,
+          "lastEvent": null
+        },
+        "starts": 7
+      },
+      "durationSeconds": 0.5239139000186697,
+      "screenshot": "qa/results/screenshots/UI-28.png"
+    },
+    {
+      "id": "UI-29",
+      "title": "Xuất PNG",
+      "expected": "Tệp PNG thật, kích thước bằng ảnh hiện tại",
+      "status": "PASS",
+      "observed": {
+        "file": "qa/results/downloads/1791290941497728900/seam-carving.png",
+        "width": 640,
+        "height": 640,
+        "sha256": "70aaf550fc623c55852089912b75eb779a04a48714d2ff5abd294bd0b30881bc"
+      },
+      "durationSeconds": 0.12273709999863058,
+      "screenshot": "qa/results/screenshots/UI-29.png"
+    },
+    {
+      "id": "UI-30",
+      "title": "Bảng so sánh",
+      "expected": "Ảnh gốc đúng size, ba phương pháp cùng kích thước đích",
+      "status": "PASS",
+      "observed": {
+        "sizes": [
+          [
+            16,
+            12
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            14,
+            12
+          ]
+        ]
+      },
+      "durationSeconds": 4.282798899977934,
+      "screenshot": "qa/results/screenshots/UI-30.png"
+    },
+    {
+      "id": "UI-31",
+      "title": "Responsive",
+      "expected": "Không tràn ngang ở 1440, 1024, 390 pixel",
+      "status": "PASS",
+      "observed": {
+        "viewports": [
+          {
+            "width": 1440,
+            "scrollWidth": 1425
+          },
+          {
+            "width": 1024,
+            "scrollWidth": 1009
+          },
+          {
+            "width": 390,
+            "scrollWidth": 375
+          }
+        ]
+      },
+      "durationSeconds": 0.33237299998290837,
+      "screenshot": "qa/results/screenshots/UI-31.png"
+    },
+    {
+      "id": "UI-32",
+      "title": "Độ ổn định khung DP",
+      "expected": "Dao động chiều cao không quá 1 pixel suốt lượt chạy",
+      "status": "PASS",
+      "observed": {
+        "intervalMs": 20,
+        "observations": [
+          {
+            "width": 1440,
+            "heightSpansPx": [
+              0,
+              0,
+              0
+            ],
+            "samples": 63
+          },
+          {
+            "width": 390,
+            "heightSpansPx": [
+              0,
+              0,
+              0
+            ],
+            "samples": 63
+          }
+        ]
+      },
+      "durationSeconds": 4.217957099957857,
+      "screenshot": "qa/results/screenshots/UI-32.png"
+    },
+    {
+      "id": "UI-33",
+      "title": "Lỗi JavaScript",
+      "expected": "Không có Runtime.exceptionThrown trong workflow",
+      "status": "PASS",
+      "observed": {
+        "exceptions": []
+      },
+      "durationSeconds": 7.100054062902927e-06,
+      "screenshot": "qa/results/screenshots/UI-33.png"
+    }
+  ],
+  "runtimeExceptions": []
+}

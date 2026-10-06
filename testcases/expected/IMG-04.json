@@ -1,0 +1,97 @@
+{
+  "width": 3,
+  "height": 3,
+  "directions": {
+    "vertical": {
+      "cost": 721.3625492188256,
+      "seam": [
+        2,
+        2,
+        2
+      ],
+      "oracle": "exhaustive-paths",
+      "arrays": {
+        "path": "testcases/expected/IMG-04-vertical.oracle.zlib",
+        "sha256": "2a08f70c6bbcc94db7355f96e076b8cd3cda356a05dca31830f7b236e6e20261",
+        "bytes": 112
+      },
+      "rounds": [
+        {
+          "width": 2,
+          "height": 3,
+          "cost": 721.3625492188256,
+          "seam": [
+            2,
+            2,
+            2
+          ],
+          "rgbaSha256": "39232bb4abef78bfd5eb8e4301ce81a33fa2b73b7f798adfb7ec7e15bd0b50b3",
+          "maskSha256": "b0f66adc83641586656866813fd9dd0b8ebb63796075661ba45d1aa8089e1d44"
+        },
+        {
+          "width": 1,
+          "height": 3,
+          "cost": 569.751177080275,
+          "seam": [
+            0,
+            0,
+            0
+          ],
+          "rgbaSha256": "c8c61182390e06a79619c448135189a22bd190c2660d9e379150ddc35b8d72da",
+          "maskSha256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c"
+        }
+      ]
+    },
+    "horizontal": {
+      "cost": 721.3625492188256,
+      "seam": [
+        2,
+        2,
+        2
+      ],
+      "oracle": "exhaustive-paths",
+      "arrays": {
+        "path": "testcases/expected/IMG-04-horizontal.oracle.zlib",
+        "sha256": "2a08f70c6bbcc94db7355f96e076b8cd3cda356a05dca31830f7b236e6e20261",
+        "bytes": 112
+      },
+      "rounds": [
+        {
+          "width": 3,
+          "height": 2,
+          "cost": 721.3625492188256,
+          "seam": [
+            2,
+            2,
+            2
+          ],
+          "rgbaSha256": "9ccba7db873d294569e80e0ae1187b090f7c60d38a83d0b72101068d358a4288",
+          "maskSha256": "b0f66adc83641586656866813fd9dd0b8ebb63796075661ba45d1aa8089e1d44"
+        },
+        {
+          "width": 3,
+          "height": 1,
+          "cost": 569.751177080275,
+          "seam": [
+            0,
+            0,
+            0
+          ],
+          "rgbaSha256": "e25368cd293344e800e54d3a96604e02fb8018ac2c277db9427b7def52040f0b",
+          "maskSha256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c"
+        }
+      ]
+    }
+  },
+  "energy": [
+    202.3857702507763,
+    318.80087829239113,
+    201.43981731524678,
+    318.80087829239113,
+    403.50712509198644,
+    318.80087829239113,
+    201.43981731524678,
+    318.80087829239113,
+    201.12185361118767
+  ]
+}

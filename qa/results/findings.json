@@ -1,0 +1,37 @@
+{
+  "findings": [
+    {
+      "id": "DEF-01",
+      "category": "product-UI",
+      "severity": "Medium",
+      "title": "Thông báo ảnh làm việc bị ẩn trong details đóng",
+      "status": "FIXED_VERIFIED",
+      "before": {
+        "text": "Ảnh làm việc 640 × 480; tọa độ và mọi giá trị DP dùng các pixel của ảnh này.",
+        "height": 16.5,
+        "width": 1343,
+        "rectCount": 1,
+        "visible": false,
+        "inputOpen": false,
+        "screenshot": "qa/results/screenshots/DEF-01-before.png"
+      },
+      "fix": "Đưa notice ra ngoài input-tools trong App.tsx, thêm role=status",
+      "retest": "UI-05",
+      "afterScreenshot": "qa/results/screenshots/UI-05.png"
+    },
+    {
+      "id": "ENV-01",
+      "category": "QA-environment",
+      "severity": "Medium",
+      "title": "Vite watcher EBUSY khi artifact tải PNG đang bị khóa trên Windows",
+      "status": "FIXED_VERIFIED",
+      "evidence": "qa/results/vite-first-error.log",
+      "fix": "Tải tạm ngoài workspace; Vite bỏ qua qa/results và testcases; lưu PNG hoàn tất",
+      "retest": [
+        "UI-29",
+        "UI-30",
+        "UI-32"
+      ]
+    }
+  ]
+}

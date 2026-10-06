@@ -1,0 +1,198 @@
+{
+  "width": 16,
+  "height": 12,
+  "directions": {
+    "vertical": {
+      "cost": 2780.5035515172426,
+      "seam": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "oracle": "python-recurrence",
+      "arrays": {
+        "path": "testcases/expected/IMG-11-vertical.oracle.zlib",
+        "sha256": "6f3b00d7d0431d146b609a12b96f5870e57399ac15b414bfa70e71c1d37ffc91",
+        "bytes": 249
+      },
+      "rounds": [
+        {
+          "width": 15,
+          "height": 12,
+          "cost": 2780.5035515172426,
+          "seam": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "rgbaSha256": "08e537384cbc96940792ce2ae0d45eb44a5c1e0ac818e066de89d5010d89e0ed",
+          "maskSha256": "10b2a66888c58a54b277fe2e68fb6e87150c3cd2c537b7f6a2d84559017438c7"
+        },
+        {
+          "width": 14,
+          "height": 12,
+          "cost": 2780.5035515172426,
+          "seam": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "rgbaSha256": "b0dd45a83223afec195e3f18edb83c589e48cefa0ef18d5dabab0edbb42d2b5d",
+          "maskSha256": "e3c2af35d1dfc500e16f826a071cc311bf55003a3de77de7ea3376c6b6fa2857"
+        },
+        {
+          "width": 13,
+          "height": 12,
+          "cost": 2780.5035515172426,
+          "seam": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "rgbaSha256": "240fd0487583eef10f66225880ab85bf96ae1cca3cf86ffe0f7987e76aca6f21",
+          "maskSha256": "59bf9091f4cbbd2a8796bfe086a501c57226c42739dcf8ad323e7493ad51e38f"
+        }
+      ]
+    },
+    "horizontal": {
+      "cost": 3475.629439396553,
+      "seam": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "oracle": "python-recurrence",
+      "arrays": {
+        "path": "testcases/expected/IMG-11-horizontal.oracle.zlib",
+        "sha256": "30d3d211a7f73cb4108e0633113b8bcf9c340adc7c98fd77517db96915bfb825",
+        "bytes": 280
+      },
+      "rounds": [
+        {
+          "width": 16,
+          "height": 11,
+          "cost": 3475.629439396553,
+          "seam": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "rgbaSha256": "85fa35ce6a78e2c40cbebc7e322a67d015268372563e6cefc0cdfd004f5f9175",
+          "maskSha256": "86d2cf5b090f43ee54d8f7c1dcf746a853951191457ff6dac96269a9d24860b9"
+        },
+        {
+          "width": 16,
+          "height": 10,
+          "cost": 3475.629439396553,
+          "seam": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "rgbaSha256": "c65c9308a577a33162519fc2faaa878732dd6c992039ff80e4f30b6645a60f4a",
+          "maskSha256": "b393978842a0fa3d3e1470196f098f473f9678e72463cb65ec4ab5581856c2e4"
+        },
+        {
+          "width": 16,
+          "height": 9,
+          "cost": 3475.629439396553,
+          "seam": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          "rgbaSha256": "61ada5c54fdbb78926f7108d1c5495bd23212f8e579bb5cf7d4c0a86d0a25601",
+          "maskSha256": "81c611f35bff79491538b2f7cf201c7597a661a5c549633541c62bdc8af1613f"
+        }
+      ]
+    }
+  }
+}
