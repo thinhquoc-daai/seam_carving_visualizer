@@ -22,8 +22,26 @@ Thumbs.db
 
 # Generated report previews and temporary browser downloads
 docs/build/
+.work/
+submission/
 qa/results/downloads/
 qa/results/vite*.txt
 qa/results/*-first-attempt.json
 qa/results/ui-progress.json
 qa/results/testcase_experiment_bundle.zip
+
+# Video production tools and source material; keep media/video_demo.mp4
+/tools/video/
+/media/voice_demo.mp3
+/media/voice_demo_full.mp3
+/media/demo_bao_ve_pixel.mp4
+/media/thuyet_minh_day_du.md
+/media/thuyet_minh_bo_sung.md
+/media/README.md
+
+# Video production screenshots, teaching boards and validation records
+/docs/assets/full_voice_demo/
+/docs/assets/markdown_voice_demo/
+/docs/assets/video_demo/
+/docs/assets/brush_eraser_demo/
+/docs/assets/protection_demo/

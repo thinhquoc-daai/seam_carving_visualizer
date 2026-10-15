@@ -1,6 +1,6 @@
 # Bộ dữ liệu thử nghiệm bàn giao
 
-Bộ này chứa 26 dataset và các file UI bổ sung. Dữ liệu được tạo bằng `qa/generate.py`, có seed và SHA-256; xem [thiết kế kiểm thử](../docs/test_plan.md), [danh mục testcase](../docs/testcase_catalog.md) và [hướng dẫn chạy](../qa/README.md).
+Bộ này chứa 26 dataset và các file UI bổ sung. Dữ liệu được tạo bằng `qa/generate.py`, có seed và SHA-256; xem [thiết kế kiểm thử](../docs/testing/test_plan.md), [danh mục testcase](../docs/testing/testcase_catalog.md) và [hướng dẫn chạy](../qa/README.md).
 
 ## Định dạng
 

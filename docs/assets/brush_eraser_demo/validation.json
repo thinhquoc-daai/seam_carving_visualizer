@@ -1,0 +1,407 @@
+{
+  "date": "2026-10-14",
+  "status": "PASS",
+  "method": "Chrome CDP screencast with actual pointer press/move/release",
+  "frameSamples": 88,
+  "allRGBUnchanged": true,
+  "canvasSize": [
+    4,
+    5
+  ],
+  "noRuntimeExceptions": true,
+  "noPresetMaskAssignment": true,
+  "segments": [
+    {
+      "label": "Công cụ Cọ vẽ và Tẩy · cỡ cọ 1 pixel",
+      "blockId": 29,
+      "start": 0.09299999999348074,
+      "end": 11.671000000002095,
+      "state": {
+        "input": {
+          "width": 4,
+          "height": 5,
+          "direction": "vertical",
+          "protected": 0
+        },
+        "batch": {
+          "phase": "dp",
+          "steps": 20,
+          "dpDone": 0,
+          "energyDone": 20,
+          "traceDone": 0,
+          "cost": null,
+          "lastEvent": null
+        },
+        "canvas": [
+          4,
+          5
+        ],
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "history": 0,
+        "errors": []
+      },
+      "mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seam": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "rgbUnchanged": true,
+      "video": ".work/brush_eraser_video/tool-01.mp4",
+      "sha256": "9261f09fe139019a2fead7f06de6ec6e8d69b9426efce7a0263b7a4829467315",
+      "frames": 348
+    },
+    {
+      "label": "Cọ vẽ: giữ chuột và kéo · 2 pixel bảo vệ",
+      "blockId": 30,
+      "start": 11.75,
+      "end": 22.48399999999674,
+      "state": {
+        "input": {
+          "width": 4,
+          "height": 5,
+          "direction": "vertical",
+          "protected": 2
+        },
+        "batch": {
+          "phase": "dp",
+          "steps": 20,
+          "dpDone": 0,
+          "energyDone": 20,
+          "traceDone": 0,
+          "cost": null,
+          "lastEvent": null
+        },
+        "canvas": [
+          4,
+          5
+        ],
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "history": 0,
+        "errors": []
+      },
+      "mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seam": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "rgbUnchanged": true,
+      "video": ".work/brush_eraser_video/tool-02.mp4",
+      "sha256": "df4e9e532eaa04c269539e912c6ffb1e0e671d2ca8db80b74f8086766828ff01",
+      "frames": 323
+    },
+    {
+      "label": "Chạy DP: seam tránh vùng vừa tô",
+      "blockId": 31,
+      "start": 22.578000000008615,
+      "end": 33.530999999988126,
+      "state": {
+        "input": {
+          "width": 4,
+          "height": 5,
+          "direction": "vertical",
+          "protected": 2
+        },
+        "batch": {
+          "phase": "done",
+          "steps": 46,
+          "dpDone": 20,
+          "energyDone": 20,
+          "traceDone": 5,
+          "cost": 1305.1548232175312,
+          "lastEvent": {
+            "kind": "trace",
+            "x": 2,
+            "y": 0,
+            "value": 329.60430822427065,
+            "chosen": null,
+            "candidates": []
+          }
+        },
+        "canvas": [
+          4,
+          5
+        ],
+        "workflow": "Đã tìm seam · Đã xóa 0/0 seam",
+        "history": 0,
+        "errors": []
+      },
+      "mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seam": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "rgbUnchanged": true,
+      "video": ".work/brush_eraser_video/tool-03.mp4",
+      "sha256": "33b81fc24542e57b579534e430e104f71bb13afc583fad139dc9e88bf2701068",
+      "frames": 329
+    },
+    {
+      "label": "Tẩy: kéo trên một phần vùng bảo vệ",
+      "blockId": 32,
+      "start": 33.60899999999674,
+      "end": 46.35899999999674,
+      "state": {
+        "input": {
+          "width": 4,
+          "height": 5,
+          "direction": "vertical",
+          "protected": 1
+        },
+        "batch": {
+          "phase": "dp",
+          "steps": 20,
+          "dpDone": 0,
+          "energyDone": 20,
+          "traceDone": 0,
+          "cost": null,
+          "lastEvent": null
+        },
+        "canvas": [
+          4,
+          5
+        ],
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "history": 0,
+        "errors": []
+      },
+      "mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seam": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "rgbUnchanged": true,
+      "video": ".work/brush_eraser_video/tool-04.mp4",
+      "sha256": "1ea3cd2e7543d59b79e6e39b81434c3a3176976fcd153707605c3057951e8289",
+      "frames": 383
+    },
+    {
+      "label": "Chạy lại DP: pixel đã tẩy được mở lại",
+      "blockId": 33,
+      "start": 46.421000000002095,
+      "end": 59.23399999999674,
+      "state": {
+        "input": {
+          "width": 4,
+          "height": 5,
+          "direction": "vertical",
+          "protected": 1
+        },
+        "batch": {
+          "phase": "done",
+          "steps": 46,
+          "dpDone": 20,
+          "energyDone": 20,
+          "traceDone": 5,
+          "cost": 1255.342965895559,
+          "lastEvent": {
+            "kind": "trace",
+            "x": 3,
+            "y": 0,
+            "value": 279.15228818693214,
+            "chosen": null,
+            "candidates": []
+          }
+        },
+        "canvas": [
+          4,
+          5
+        ],
+        "workflow": "Đã tìm seam · Đã xóa 0/0 seam",
+        "history": 0,
+        "errors": []
+      },
+      "mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seam": [
+        3,
+        3,
+        2,
+        2,
+        1
+      ],
+      "rgbUnchanged": true,
+      "video": ".work/brush_eraser_video/tool-05.mp4",
+      "sha256": "6f78a11634b34983019da6c55ef9c56f9c9fedbee94bcdee8e15520171618f50",
+      "frames": 385
+    },
+    {
+      "label": "Xóa mask: gỡ toàn bộ vùng bảo vệ",
+      "blockId": 34,
+      "start": 59.328000000008615,
+      "end": 70.95300000000861,
+      "state": {
+        "input": {
+          "width": 4,
+          "height": 5,
+          "direction": "vertical",
+          "protected": 0
+        },
+        "batch": {
+          "phase": "dp",
+          "steps": 20,
+          "dpDone": 0,
+          "energyDone": 20,
+          "traceDone": 0,
+          "cost": null,
+          "lastEvent": null
+        },
+        "canvas": [
+          4,
+          5
+        ],
+        "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
+        "history": 0,
+        "errors": []
+      },
+      "mask": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seam": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "rgbUnchanged": true,
+      "video": ".work/brush_eraser_video/tool-06.mp4",
+      "sha256": "bccfe5573297185c31699f9ac04e411c42cd672f76480c3747a4c491295b1840",
+      "frames": 349
+    }
+  ]
+}

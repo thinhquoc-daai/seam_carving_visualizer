@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "pages": 47,
+  "nativeWordEquations": 9,
+  "tables": 23,
+  "bodyFigures": 8,
+  "coverLogoPreserved": true,
+  "exampleArithmetic": "MATCH",
+  "exampleSeam": [
+    3,
+    3,
+    2,
+    2,
+    1
+  ],
+  "sourceFingerprints": "MATCH",
+  "applicationTestsRerun": false,
+  "storedQADate": "2026-10-06",
+  "contentRevisionDate": "2026-10-12",
+  "professionalPromptsLabeled": true,
+  "studentPreviewAndModelNamesConfirmed": true,
+  "narrationWhitespaceUnits": 1609,
+  "narrationSha256": "c82a67093eeabc1d18c96a3db544625b2e64ac44b75aeb3de1ef04a2a67163af",
+  "estimatedMinutesAt130to150": [
+    10.73,
+    12.38
+  ],
+  "visualReviewComplete": true,
+  "visualReviewStatus": "PASS",
+  "visuallyReviewedPages": "1-47, 110dpi PDFium renders",
+  "outOfPageGlyphs": [],
+  "sourceSha256": "68edfb40e8f1c9d797abcdefa194c6c7dfccd8790c04b24e1568c870a43da36d",
+  "pdfSha256": "7d339c0392ee58e700cf45804fc29a2d2fecf3b3bde8edea5c937c4e5ca5238a",
+  "reviewMethod": "Native Microsoft Word export with TOC update; PDFium 110dpi; PDF bounds; stored algorithm example",
+  "narrationRevisionFocus": [
+    "Actual UI action order and displayed state",
+    "Construction history linked to related workflows",
+    "Real image test_01.jpg, full vertical shrinking and visual comparison"
+  ],
+  "narrationChecks": {
+    "spokenTextOnly": "PASS",
+    "uiSequenceComparedWithDocs": "MATCH; real image workflow recorded in run.json",
+    "exampleEnergyFromRGB": "MATCH",
+    "verticalSeamAndArithmetic": "MATCH",
+    "horizontalSeam": "MATCH",
+    "protectedPixelAndBlockedRow": "MATCH",
+    "applicationTestsRerun": false,
+    "realImageExperiment": "docs/assets/real_image_demo/run.json",
+    "realImageUiWorkflowExecuted": true,
+    "all128RealImageSeamsReferenceCheck": "MATCH",
+    "historicalQASuiteRerun": false,
+    "scope": "Current narration hash; original experiment narration hash remains historical."
+  },
+  "brokenMarkdownLinks": [],
+  "actualSourceAudioDurationSeconds": 496.58775,
+  "actualVideoDurationSeconds": 496.6,
+  "currentFiles": {
+    "word": "docs/report/report.docx",
+    "pdf": "docs/report/report.pdf",
+    "markdown": "docs/report/report.md",
+    "narration": "media/thuyet_minh_bo_sung.md",
+    "audio": "media/voice_demo.mp3",
+    "video": "media/video_demo.mp4"
+  }
+}

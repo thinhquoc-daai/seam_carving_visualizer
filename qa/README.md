@@ -45,6 +45,8 @@ Khi các lượt chạy kết thúc:
 npm.cmd run qa:report
 ```
 
+Lệnh này cập nhật tài liệu từ kết quả đã lưu và kiểm tra fingerprint. Chỉ tạo ZIP tổng hợp khi gọi `python qa/report.py --bundle`; bộ nộp sạch dùng `python tools/package_submission.py`.
+
 ## 3. Cấu trúc và đầu ra
 
 | Đường dẫn | Nội dung |
@@ -59,7 +61,7 @@ npm.cmd run qa:report
 | `qa/results/instruction-trace.json` | Trace thao tác thật trên ca IMG-04 |
 | `qa/results/ui.json`, `screenshots`, `downloads` | Kết quả trình duyệt, ảnh chụp và PNG xuất |
 | `qa/results/gates.json`, `unit.json`, `*.log` | Typecheck, Vitest, build và log |
-| `docs/test_plan.md`, `docs/testcase_catalog.md`, `docs/evaluation.md` | Thiết kế kiểm thử, danh mục ca và đánh giá |
+| `docs/testing/test_plan.md`, `docs/testing/testcase_catalog.md`, `docs/testing/evaluation.md` | Thiết kế kiểm thử, danh mục ca và đánh giá |
 
 `ui-progress.json` là checkpoint tiến độ, không phải báo cáo thành công hoàn chỉnh. `ui-first-attempt.json` và log lỗi đầu ghi nhận lượt bị môi trường Vite gián đoạn; trạng thái chốt lấy từ `ui.json` và được kiểm tra fingerprint trong `qa:report`.
 
