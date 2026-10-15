@@ -1,0 +1,6 @@
+faster-whisper==1.2.1
+av==19.0.1
+imageio-ffmpeg==0.6.0
+websocket-client==1.9.2
+numpy==2.5.3
+Pillow==12.3.0

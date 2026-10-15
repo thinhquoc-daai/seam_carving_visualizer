@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "format": "Captioned sequence of actual UI checkpoint screenshots; no audio",
+  "date": "2026-10-13",
+  "durationSeconds": 72,
+  "decodedFrames": 2160,
+  "video": "media/demo_bao_ve_pixel.mp4",
+  "sha256": "5e32205f14ebe4d9a98d9615d457a6b731b6c034c4b39dabd21a4098a70bdbbc",
+  "originalVideoUnmodified": true,
+  "timeline": [
+    {
+      "start": 0,
+      "duration": 12,
+      "heading": "1. Chạy DP khi chưa có mask",
+      "caption": "Seam [3,3,2,2,1] đi qua (2,2); tổng năng lượng 1255,343.",
+      "screenshot": "01-baseline.png",
+      "sha256": "8c78106c31f4269ec20aa8494c3323f8fcd03d9fa0de451bd9f65487eaa97f30"
+    },
+    {
+      "start": 12,
+      "duration": 14,
+      "heading": "2. Bảo vệ pixel (2,2), chạy lại cùng ảnh",
+      "caption": "Seam đổi thành [2,1,0,0,1], tránh pixel bảo vệ; cost 1305,155.",
+      "screenshot": "02-protected.png",
+      "sha256": "db9720a009350a2a4016f2a271b0bdb412dd907be458692dcaa6f65d9838a914"
+    },
+    {
+      "start": 26,
+      "duration": 12,
+      "heading": "DP loại pixel bảo vệ khỏi đường đi",
+      "caption": "Ô hồng (2,2): D = ∞, E vẫn là 201,0. Mask không đổi màu RGB nguồn.",
+      "screenshot": "07-protected-table.png",
+      "sha256": "1307cab75f47dfa033466b93a67601b1fd8a4cd29b613293589e8d5ed37deda8"
+    },
+    {
+      "start": 38,
+      "duration": 14,
+      "heading": "3. Xóa seam được chọn; kiểm tra pixel giữ lại",
+      "caption": "Ảnh 4 × 5 → 3 × 5. Pixel chuyển tới (1,2), giữ RGBA (23,43,20,255) và mask.",
+      "screenshot": "03-retained.png",
+      "sha256": "792e611c62b3b15a24e44fc4b75c887b7e29faf692d3c31f30e511ed85d99ba1"
+    },
+    {
+      "start": 52,
+      "duration": 10,
+      "heading": "4. Bảo vệ cả hàng 2",
+      "caption": "Mọi seam dọc phải qua hàng này: không có đường hợp lệ; ảnh giữ 4 × 5.",
+      "screenshot": "04-blocked.png",
+      "sha256": "197102d5e943f83ea38f4a7d01420d3d7a58918862253a9d64bffef2f87be7a8"
+    },
+    {
+      "start": 62,
+      "duration": 10,
+      "heading": "Bảng D xác nhận đường đi bị chặn",
+      "caption": "Hàng 2 và các trạng thái phía sau có D = ∞. Không xóa pixel bảo vệ.",
+      "screenshot": "08-blocked-table.png",
+      "sha256": "25c58b1486fa51f950cd5c53db46442dfad3686e58bec7c805d5d47b9fb20b20"
+    }
+  ],
+  "browserChecks": {
+    "baselineSeam": [
+      3,
+      3,
+      2,
+      2,
+      1
+    ],
+    "protectedSeam": [
+      2,
+      1,
+      0,
+      0,
+      1
+    ],
+    "protectedPixel": [
+      2,
+      2
+    ],
+    "afterRemoval": [
+      3,
+      5
+    ],
+    "retainedPixel": [
+      1,
+      2
+    ],
+    "retainedRgbaAndMask": true,
+    "blockedRow": 2,
+    "consoleErrors": 0
+  },
+  "regressionTests": {
+    "passed": 37,
+    "total": 37,
+    "command": "npm.cmd test -- --exclude submission/**"
+  },
+  "build": "PASS",
+  "applicationSourceSha256": {
+    "src/App.tsx": "037acafb61ee3a821f0d1bd8cff204595ad20c4a0c0ff85f6be3eece6722f02c",
+    "src/Comparison.tsx": "21b91b3acd052e531135c745717559f15c6da1b57c016053e1e951c01dcd4d84",
+    "src/core.test.ts": "d4fcc4c6514a26c7e11a7c4be69e3ae1cec9f13c647dc387f0a73d87e17fa231",
+    "src/core.ts": "8741ad1a017b4f8823f62031d453df4a95b00c75f9b9a9d0a29f3c5e161a3e58",
+    "src/decision.test.ts": "9e145bc681bac7888bd3a6f0466f8f9694920d5bb4c4046ea741d8499b8fdf57",
+    "src/DecisionStep.tsx": "6e7c59bf2067b2602932a585ce529289a50d73d7733f980afb99b39d2de85d24",
+    "src/execution.test.ts": "3aa6b78a3998a8a5f50430986993fd34aff503074cb1c2323a1253ad22ca8f7b",
+    "src/geometry.test.ts": "461e0b71a5495d2aeb0a542f6b3ad0ebcabd31904b8b81eaaf693a6fcb537f96",
+    "src/geometry.ts": "5310057976d4d6def770ed1293dadfa58066bba4215c7fb79f833451bed79b94",
+    "src/ImageLearningLab.tsx": "f4b652a9214252900e63d48bce1294c77590376f7041f2e09ea7e4a8bb5f2158",
+    "src/learningSession.test.ts": "d9fb177dbfc7453a84f66a510713c1041011ea1c34f694c3b0d794dc1b78e2bc",
+    "src/learningSession.ts": "8dd5774a7c92d0f969eb07f45522e97a5f7ec4d9d9f18c4948531ce797935300",
+    "src/lessonWorker.ts": "25e3902176730261e8251837b56bbf5b92ba3d0ccec1cc90a09e541e132d6d1c",
+    "src/main.tsx": "7cc7752538b32147d2882076b3664f8166361ac77f892029005c7be420095f3c",
+    "src/ProtectionDemo.tsx": "d09b1c7911b2468412a16b6bcc5317424892782138b4faa708ce37daa6e3999b",
+    "src/sourceTrace.test.ts": "948f594e30ced2f1a83365652c531f390571b961c809e83ef9be13f34416af46",
+    "src/sourceTrace.ts": "9866eb246dc55fe74db2d54765d2a2cf8ea10f814e18c760b6a00a91a81cc794",
+    "vite.config.ts": "46d1d196b0d94d1ba3f8885a5a0bf8f052190d0147ea454a213f6d16c81eb28e"
+  }
+}

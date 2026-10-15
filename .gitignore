@@ -22,6 +22,8 @@ Thumbs.db
 
 # Generated report previews and temporary browser downloads
 docs/build/
+.work/
+submission/
 qa/results/downloads/
 qa/results/vite*.txt
 qa/results/*-first-attempt.json

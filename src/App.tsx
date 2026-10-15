@@ -8,6 +8,7 @@
 } from "react";
 import { removeSeam, type Direction, type Raster } from "./core";
 import Comparison from "./Comparison";
+import ProtectionDemo, { type ProtectionMode } from "./ProtectionDemo";
 import { canvasPixel, fitScale, viewportDisplayRect } from "./geometry";
 import ImageLearningLab, {
   type LessonFocus,
@@ -360,6 +361,7 @@ export default function App() {
   const [view,setView]=useState<View>({image:true,energy:false,mask:true,seam:true});
   const [workflow,setWorkflow]=useState<Workflow|null>(null),[history,setHistory]=useState<RemovalRecord[]>([]);
   const [runRequest,setRunRequest]=useState(0),[stopRequest,setStopRequest]=useState(0);
+  const [protectionSource,setProtectionSource]=useState<Raster|null>(null);
   const workflowRef=useRef<Workflow|null>(null);
   const updateWorkflow=useCallback((next:Workflow|null)=>{workflowRef.current=next;setWorkflow(next);},[]);
   const stopWorkflow=useCallback(()=>{generation.current++;updateWorkflow(null);setStopRequest(v=>v+1);},[updateWorkflow]);
@@ -418,6 +420,7 @@ export default function App() {
   function download(){if(!image)return;const canvas=document.createElement("canvas");canvas.width=image.width;canvas.height=image.height;canvas.getContext("2d")!.putImageData(new ImageData(new Uint8ClampedArray(image.data),image.width,image.height),0,0);canvas.toBlob(blob=>{if(!blob)return;const url=URL.createObjectURL(blob),link=document.createElement("a");link.href=url;link.download="seam-carving.png";link.click();window.setTimeout(()=>URL.revokeObjectURL(url),1000);},"image/png");}
   const loadSource=useCallback(async(src:string,label:string)=>{
     stopWorkflow();
+    setProtectionSource(null);
     const token=++generation.current;
     setLoading(true);setError("");setNotice("");
     try{
@@ -431,6 +434,7 @@ export default function App() {
       const raster:Raster={width,height,data:ctx.getImageData(0,0,width,height).data,mask:new Uint8Array(width*height)};
       currentRef.current=raster;setImage(raster);setOriginal(raster);setHistory([]);setTarget(Math.max(1,(directionRef.current==="vertical"?width:height)-20));setName(label);setLive(null);setPreview(null);setFocus(null);setViewport(null);setZoom(1);
       if(scale<1)setNotice(`Ảnh làm việc ${width} × ${height}; tọa độ và mọi giá trị DP dùng các pixel của ảnh này.`);
+      return raster;
     }catch(problem){if(token===generation.current)setError(problem instanceof Error?problem.message:"Không thể mở ảnh.");}
     finally{if(token===generation.current)setLoading(false);}
   },[stopWorkflow]);
@@ -440,7 +444,28 @@ export default function App() {
     if(file.size>12*1024*1024){setError("Giới hạn ảnh 12 MB.");return;}
     const url=URL.createObjectURL(file);void loadSource(url,file.name).finally(()=>URL.revokeObjectURL(url));
   }
-  function changeDirection(next:Direction){stopWorkflow();directionRef.current=next;setDirection(next);setTarget(Math.max(1,(next==="vertical"?image?.width??1:image?.height??1)-20));setPreview(null);setLive(null);setError("");}
+  async function openProtectionDemo(){
+    const raster=await loadSource("/samples/protection.png","Ví dụ bảo vệ điểm ảnh · IMG-05");
+    if(!raster)return;
+    directionRef.current="vertical";setDirection("vertical");setProtectionSource(raster);
+    setBrush(1);setInspectMode(true);setView({image:true,energy:false,mask:true,seam:true});
+  }
+  function runProtectionDemo(mode:ProtectionMode){
+    if(!protectionSource||locked)return;
+    stopWorkflow();
+    const mask=new Uint8Array(protectionSource.width*protectionSource.height);
+    if(mode==="protected"||mode==="remove")mask[2*protectionSource.width+2]=1;
+    if(mode==="blocked")mask.fill(1,2*protectionSource.width,3*protectionSource.width);
+    const raster={...protectionSource,mask};
+    currentRef.current=raster;setImage(raster);setOriginal(protectionSource);
+    directionRef.current="vertical";setDirection("vertical");setTarget(3);
+    setPreview(null);setLive(null);setHistory([]);setError("");setFocus({image:raster,x:2,y:2});
+    setInspectMode(true);setZoom(1);setView({image:true,energy:false,mask:true,seam:true});
+    updateWorkflow({mode:mode==="remove"?"one":"preview",phase:"computing",paused:false,
+      goal:mode==="remove"?3:4,total:mode==="remove"?1:0,completed:0});
+    setRunRequest(v=>v+1);
+  }
+  function changeDirection(next:Direction){stopWorkflow();setProtectionSource(null);directionRef.current=next;setDirection(next);setTarget(Math.max(1,(next==="vertical"?image?.width??1:image?.height??1)-20));setPreview(null);setLive(null);setError("");}
   const replaceMask=useCallback((mask:Uint8Array)=>{
     const current=currentRef.current;if(!current)return;
     updateWorkflow(null);const next={...current,mask};currentRef.current=next;setImage(next);setPreview(null);setLive(null);setError("");
@@ -464,10 +489,14 @@ export default function App() {
               <span className="field-label">Ảnh mẫu</span><div className="sample-list">{samples.map(sample=><button key={sample.name} onClick={()=>void loadSource(sample.file,sample.name)} className={name===sample.name?"selected":""}><img className="sample-thumb" src={sample.file} alt=""/><span><strong>{sample.name}</strong><small>{sample.note}</small></span></button>)}</div>
               {image&&<p className="meta-line">{image.width} × {image.height} pixel đầu vào</p>}
             </details>
+            <button className="protection-launch" disabled={locked} onClick={()=>void openProtectionDemo()}>Ví dụ bảo vệ điểm ảnh</button>
           </aside>
           {notice&&<p className="notice" role="status">{notice}</p>}
           {error&&<p className="error" role="alert">{error}</p>}
           <div className="main-panel">
+            {protectionSource&&<ProtectionDemo source={protectionSource} image={direction==="vertical"?image:null}
+              result={direction==="vertical"?preview:null} phase={live?.image===image?live.phase:undefined}
+              disabled={locked} onRun={runProtectionDemo}/>}
             <div className="image-workspace"><div className="panel display-panel">
               <div className="display-head"><div><span className="eyebrow">ẢNH ĐANG XỬ LÝ</span><h3>{name||"Chọn ảnh để bắt đầu"}</h3></div><span className={`status ${error||live?.phase==="blocked"?"status-error":""}`}>{status}</span></div>
               <div className="dp-image-controls"><div className="segmented trace-config" aria-label="Hướng DP"><button className={direction==="vertical"?"active":""} disabled={!image||locked} onClick={()=>changeDirection("vertical")}>DP dọc</button><button className={direction==="horizontal"?"active":""} disabled={!image||locked} onClick={()=>changeDirection("horizontal")}>DP ngang</button></div><div className="zoom-tools"><button aria-label="Thu nhỏ ảnh hiển thị" disabled={!image||zoom<=.5} onClick={()=>setZoom(v=>Math.max(.5,v/1.5))}>−</button><button className="zoom-reset" title="Vừa khung" disabled={!image} onClick={()=>setZoom(1)}>{Math.round(zoom*100)}%</button><button aria-label="Phóng to ảnh hiển thị" disabled={!image||zoom>=8} onClick={()=>setZoom(v=>Math.min(8,v*1.5))}>+</button></div></div>

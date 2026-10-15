@@ -1,0 +1,76 @@
+{
+  "markdownLinks": {
+    "status": "PASS",
+    "broken": []
+  },
+  "historicalSourceAndHarnessFingerprints": "PASS",
+  "testcaseFiles": {
+    "status": "PASS",
+    "checked": 193,
+    "datasets": 26
+  },
+  "referencedPngExports": "PASS",
+  "pythonSyntax": "PASS",
+  "date": "2026-10-12",
+  "status": "PASS",
+  "applicationSourceChanged": false,
+  "typecheck": "PASS",
+  "unitTests": {
+    "passed": 37,
+    "total": 37
+  },
+  "productionBuild": "PASS",
+  "cleanSourceInstall": "PASS",
+  "cleanSourceTypecheck": "PASS",
+  "cleanSourceUnitTests": {
+    "passed": 37,
+    "total": 37
+  },
+  "cleanSourceBuild": "PASS",
+  "historicalQaDate": "2026-10-06",
+  "historicalBenchmarkAnd33UiSuiteRerun": false,
+  "report": {
+    "pages": 47,
+    "visualReview": "PASS",
+    "nativeWordExport": "PASS"
+  },
+  "videoAndAudioUnmodified": true,
+  "retainedVideoFrames": 3077,
+  "cleanup": {
+    "npmCacheBytes": 198898812,
+    "inactiveChromeProfileBytes": 371933832,
+    "generatedQaZipBytes": 26573250
+  },
+  "archive": "D:/algorithm_26410118/project_archive/2026-10-12_organization",
+  "browserSmoke": {
+    "sample": [
+      640,
+      400
+    ],
+    "IMG05CostRounded": 1255.3,
+    "afterVerticalDeletion": [
+      3,
+      5
+    ],
+    "realImageFromNewLocation": [
+      640,
+      426
+    ],
+    "scope": "Preview in production app; not a rerun of all historical UI cases."
+  },
+  "cleanSourceBrowserPreview": {
+    "status": "PASS",
+    "url": "http://127.0.0.1:5174/",
+    "sampleSize": [
+      640,
+      400
+    ],
+    "IMG05Size": [
+      4,
+      5
+    ],
+    "IMG05CostRounded": 1255.3,
+    "tracePixels": 5,
+    "screenshot": "docs/assets/organization-preview.png"
+  }
+}

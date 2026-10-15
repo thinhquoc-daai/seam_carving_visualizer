@@ -6,7 +6,10 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'qa/results'
 def read(path):return json.loads((ROOT/path).read_text(encoding='utf-8'))
-def write(path,text):(ROOT/path).write_text(text+'\n',encoding='utf-8')
+def write(path,text):
+    if path.startswith('docs/testing/'):
+        text=text.replace('../qa/', '../../qa/').replace('../testcases/', '../../testcases/').replace('(development_ai_report.md)', '(../development/development_ai_report.md)')
+    (ROOT/path).write_text(text+'\n',encoding='utf-8')
 def sha(path):return hashlib.sha256((ROOT/path).read_bytes()).hexdigest()
 manifest=read('testcases/manifest.json');correct=read('qa/results/correctness.json');bench=read('qa/results/benchmark.json');ui=read('qa/results/ui.json');gates=read('qa/results/gates.json');unit=read('qa/results/unit.json')
 for report in [correct,bench]:
@@ -49,10 +52,10 @@ Tiền điều kiện chung: Vite và Chrome riêng đang chạy; fixture không
 
 Quy tắc dung sai, oracle, bất biến và ma trận yêu cầu ở [test_plan.md](test_plan.md). Kết quả máy đọc ở `qa/results/correctness.json` và `ui.json`. MAN-01…MAN-04 chưa chạy; không cộng vào số PASS. Kiểm thử Chrome ở 390 pixel chỉ kiểm tra responsive, chưa đại diện cho thiết bị cảm ứng.
 '''
-write('docs/testcase_catalog.md',catalog)
+write('docs/testing/testcase_catalog.md',catalog)
 write('testcases/README.md','''# Bộ dữ liệu thử nghiệm bàn giao
 
-Bộ này chứa 26 dataset và các file UI bổ sung. Dữ liệu được tạo bằng `qa/generate.py`, có seed và SHA-256; xem [thiết kế kiểm thử](../docs/test_plan.md), [danh mục testcase](../docs/testcase_catalog.md) và [hướng dẫn chạy](../qa/README.md).
+Bộ này chứa 26 dataset và các file UI bổ sung. Dữ liệu được tạo bằng `qa/generate.py`, có seed và SHA-256; xem [thiết kế kiểm thử](../docs/testing/test_plan.md), [danh mục testcase](../docs/testing/testcase_catalog.md) và [hướng dẫn chạy](../qa/README.md).
 
 ## Định dạng
 
@@ -180,8 +183,8 @@ Xem [thiết kế](test_plan.md), [danh mục](testcase_catalog.md), [hướng d
 
 **Công bố công cụ:** Bộ sinh dữ liệu, script QA và tài liệu đánh giá được trợ lý Codex hỗ trợ xây dựng và thực hiện trong workspace theo yêu cầu của sinh viên. Kết quả trên là dữ liệu chạy thực tế, chưa phải hoạt động kiểm thử độc lập do sinh viên tự thực hiện hoặc một đội QA bên ngoài chứng nhận.
 '''
-write('docs/evaluation.md',evaluation)
-write('docs/verification.md',f'''# Xác minh bản có bộ QA chuẩn hóa
+write('docs/testing/evaluation.md',evaluation)
+write('docs/testing/verification.md',f'''# Xác minh bản có bộ QA chuẩn hóa
 
 Mốc kết quả: {env['timestamp']} (UTC).
 
@@ -196,17 +199,19 @@ Chi tiết hiện tại nằm trong [evaluation.md](evaluation.md), [test_plan.m
 
 MAN-01…MAN-04 chưa chạy. Chưa đo FPS, peak memory, cảm ứng thật hoặc các trình duyệt khác; không coi kết quả tự động là xác nhận toàn bộ bộ nộp hoàn thiện.
 ''')
+import sys
 bundle=OUT/'testcase_experiment_bundle.zip'
-files=[]
-for folder in [ROOT/'testcases',ROOT/'qa']:
-    for p in folder.rglob('*'):
-        if p.is_file() and '__pycache__' not in p.parts and p!=bundle and 'downloads' not in p.parts and p.name not in ['vite.pid','inspect_rescale.py']:
-            files.append(p)
-files.extend(ROOT/'docs'/name for name in ['test_plan.md','testcase_catalog.md','evaluation.md','verification.md'])
-for result in ui['checks']:
-    exported=result.get('observed',{}).get('file')
-    if exported and (ROOT/exported).is_file():files.append(ROOT/exported)
-with zipfile.ZipFile(bundle,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
-    for p in sorted(set(files)):z.write(p,p.relative_to(ROOT).as_posix())
-print(json.dumps({'status':'PASS' if passed else 'FAIL','source_and_fixture_fingerprints':'MATCH','catalogDatasets':len(manifest['cases']),'bundleBytes':bundle.stat().st_size,'documents':['docs/test_plan.md','docs/testcase_catalog.md','docs/evaluation.md']},ensure_ascii=False))
+if '--bundle' in sys.argv:
+    files=[]
+    for folder in [ROOT/'testcases',ROOT/'qa']:
+        for p in folder.rglob('*'):
+            if p.is_file() and '__pycache__' not in p.parts and p!=bundle and 'downloads' not in p.parts and p.name not in ['vite.pid','inspect_rescale.py']:
+                files.append(p)
+    files.extend(ROOT/'docs/testing'/name for name in ['test_plan.md','testcase_catalog.md','evaluation.md','verification.md'])
+    for result in ui['checks']:
+        exported=result.get('observed',{}).get('file')
+        if exported and (ROOT/exported).is_file():files.append(ROOT/exported)
+    with zipfile.ZipFile(bundle,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+        for p in sorted(set(files)):z.write(p,p.relative_to(ROOT).as_posix())
+print(json.dumps({'status':'PASS' if passed else 'FAIL','source_and_fixture_fingerprints':'MATCH','catalogDatasets':len(manifest['cases']),'bundleBytes':bundle.stat().st_size if '--bundle' in sys.argv else None,'documents':['docs/testing/test_plan.md','docs/testing/testcase_catalog.md','docs/testing/evaluation.md']},ensure_ascii=False))
 raise SystemExit(0 if passed else 1)

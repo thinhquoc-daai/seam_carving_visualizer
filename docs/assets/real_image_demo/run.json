@@ -1,0 +1,2610 @@
+{
+  "experimentDate": "2026-10-11",
+  "selection": {
+    "selectedFile": "test_01.jpg",
+    "absolutePath": "D:\\algorithm_26410118\\seam_carving_visualizer\\docs\\test_img\\test_01.jpg",
+    "candidates": [
+      "test_01.jpg",
+      "test_02.jpg",
+      "test_03.jpg"
+    ],
+    "selectionMethod": "PowerShell Get-Random once",
+    "date": "2026-10-11"
+  },
+  "sourceImage": {
+    "filename": "test_01.jpg",
+    "dimensions": [
+      740,
+      493
+    ],
+    "detectedFormat": "AVIF",
+    "sha256": "e2e0e6aae35378085195e3cd16eb5c11640069fc8f7e9ad2c801aa3b78ed8480",
+    "uploadedAsProvided": true
+  },
+  "workingImage": {
+    "dimensions": [
+      640,
+      426
+    ],
+    "energyPrepared": 272640,
+    "dpInitiallyDone": 0
+  },
+  "firstSeam": {
+    "cost": 4643.4131872672415,
+    "roundedCostOnUI": 4643.4,
+    "length": 426,
+    "columns": [
+      628,
+      629,
+      629,
+      628,
+      627,
+      628,
+      628,
+      629,
+      629,
+      630,
+      630,
+      629,
+      628,
+      628,
+      627,
+      626,
+      625,
+      624,
+      623,
+      622,
+      621,
+      620,
+      619,
+      618,
+      617,
+      616,
+      615,
+      614,
+      613,
+      612,
+      611,
+      612,
+      611,
+      611,
+      612,
+      613,
+      613,
+      612,
+      612,
+      612,
+      611,
+      610,
+      609,
+      609,
+      608,
+      609,
+      608,
+      607,
+      606,
+      607,
+      606,
+      605,
+      605,
+      604,
+      604,
+      603,
+      602,
+      601,
+      600,
+      601,
+      600,
+      601,
+      602,
+      603,
+      604,
+      605,
+      605,
+      606,
+      607,
+      608,
+      609,
+      609,
+      610,
+      611,
+      610,
+      610,
+      611,
+      610,
+      611,
+      612,
+      613,
+      614,
+      614,
+      614,
+      614,
+      615,
+      616,
+      617,
+      616,
+      615,
+      614,
+      615,
+      615,
+      615,
+      615,
+      616,
+      617,
+      618,
+      618,
+      619,
+      620,
+      621,
+      620,
+      619,
+      619,
+      619,
+      620,
+      621,
+      620,
+      619,
+      618,
+      618,
+      619,
+      620,
+      621,
+      620,
+      621,
+      620,
+      619,
+      619,
+      619,
+      619,
+      618,
+      619,
+      620,
+      621,
+      622,
+      623,
+      623,
+      623,
+      624,
+      624,
+      624,
+      623,
+      623,
+      623,
+      624,
+      625,
+      625,
+      626,
+      627,
+      628,
+      629,
+      630,
+      631,
+      631,
+      630,
+      631,
+      631,
+      632,
+      633,
+      632,
+      633,
+      634,
+      635,
+      634,
+      635,
+      635,
+      636,
+      637,
+      638,
+      637,
+      636,
+      635,
+      635,
+      636,
+      636,
+      637,
+      636,
+      635,
+      634,
+      635,
+      636,
+      637,
+      637,
+      638,
+      637,
+      636,
+      637,
+      636,
+      637,
+      638,
+      637,
+      636,
+      635,
+      634,
+      633,
+      632,
+      631,
+      630,
+      629,
+      628,
+      627,
+      627,
+      628,
+      629,
+      630,
+      629,
+      630,
+      631,
+      632,
+      633,
+      633,
+      632,
+      631,
+      632,
+      633,
+      633,
+      633,
+      633,
+      632,
+      631,
+      630,
+      629,
+      628,
+      628,
+      627,
+      626,
+      626,
+      626,
+      627,
+      626,
+      625,
+      625,
+      625,
+      626,
+      626,
+      626,
+      626,
+      626,
+      627,
+      626,
+      627,
+      628,
+      629,
+      628,
+      628,
+      627,
+      627,
+      626,
+      626,
+      625,
+      624,
+      623,
+      622,
+      621,
+      621,
+      620,
+      619,
+      618,
+      617,
+      616,
+      615,
+      614,
+      613,
+      612,
+      611,
+      610,
+      609,
+      608,
+      607,
+      606,
+      606,
+      606,
+      605,
+      604,
+      603,
+      602,
+      601,
+      602,
+      603,
+      604,
+      605,
+      606,
+      606,
+      605,
+      604,
+      603,
+      603,
+      603,
+      604,
+      604,
+      604,
+      605,
+      605,
+      605,
+      606,
+      605,
+      604,
+      603,
+      604,
+      605,
+      604,
+      604,
+      605,
+      604,
+      604,
+      605,
+      605,
+      604,
+      604,
+      604,
+      605,
+      606,
+      607,
+      608,
+      609,
+      610,
+      609,
+      608,
+      609,
+      610,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      617,
+      616,
+      616,
+      615,
+      614,
+      615,
+      616,
+      616,
+      616,
+      615,
+      616,
+      615,
+      614,
+      613,
+      613,
+      614,
+      613,
+      614,
+      614,
+      615,
+      615,
+      615,
+      614,
+      613,
+      612,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      617,
+      618,
+      618,
+      617,
+      618,
+      617,
+      617,
+      618,
+      619,
+      620,
+      621,
+      620,
+      621,
+      620,
+      619,
+      620,
+      621,
+      621,
+      622,
+      623,
+      624,
+      625,
+      626,
+      625,
+      626,
+      627,
+      628,
+      629,
+      630,
+      631,
+      632,
+      633,
+      634,
+      635,
+      635,
+      635,
+      636,
+      637,
+      638,
+      638,
+      638,
+      637,
+      638,
+      638,
+      638,
+      638,
+      638,
+      637,
+      636,
+      635,
+      635,
+      636,
+      635,
+      634,
+      633,
+      634,
+      635,
+      635,
+      635,
+      634,
+      633,
+      632,
+      632,
+      633,
+      633,
+      633,
+      634,
+      633,
+      632,
+      631,
+      630,
+      631,
+      630,
+      629,
+      628
+    ],
+    "columnRange": [
+      600,
+      638
+    ],
+    "protectedPixels": 0,
+    "matchesReferenceSeamAndCost": true
+  },
+  "afterOneDeletion": {
+    "dimensions": [
+      639,
+      426
+    ],
+    "rgbaSha256": "c4479be9616377f5a79599ee39f05c3f0f0eaf0ddaa4aff0332dd1c2683a0704",
+    "matchesReferencePixels": true,
+    "observedEnergyDone": 272214,
+    "observedDpDone": 0
+  },
+  "targetTask": {
+    "startDimensions": [
+      639,
+      426
+    ],
+    "targetDimensions": [
+      512,
+      426
+    ],
+    "taskDeletions": 127,
+    "historyEntries": 127,
+    "totalDeletionsIncludingPreviousSingleSeam": 128,
+    "widthReductionFromWorkingInputPercent": 20,
+    "finalEnergyPrepared": 218112,
+    "finalDpDone": 0,
+    "maskProtectedPixels": 0,
+    "finalRgbaSha256": "abec985a05dbd7ba9dcf2fbd9b78ece41a3cb456b9e1504cc40ca8bdc583ed7f"
+  },
+  "pauseResume": {
+    "paused": {
+      "workflow": "Đã tạm dừng · Đã xóa 32/127 seam",
+      "dpDone": 53248,
+      "width": 607
+    },
+    "stable": {
+      "workflow": "Đã tạm dừng · Đã xóa 32/127 seam",
+      "dpDone": 53248,
+      "width": 607,
+      "resume": [
+        {
+          "text": "Tiếp tục",
+          "disabled": false
+        }
+      ]
+    }
+  },
+  "validation": {
+    "all128SeamsReferenceOptimalCostAndPath": "MATCH",
+    "finalPixelsAfterReplayingAllDeletions": "MATCH",
+    "history127Iterations": "MATCH",
+    "pauseStateStable": "PASS",
+    "pngExportPixelsAndDimensions": "MATCH",
+    "comparisonDimensions": "MATCH"
+  },
+  "rounds": [
+    {
+      "overallDeletion": 1,
+      "taskIteration": null,
+      "before": [
+        640,
+        426
+      ],
+      "after": [
+        639,
+        426
+      ],
+      "cost": 4643.4131872672415,
+      "energyAndDpPixels": 272640,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 2,
+      "taskIteration": 1,
+      "before": [
+        639,
+        426
+      ],
+      "after": [
+        638,
+        426
+      ],
+      "cost": 4892.658267298552,
+      "energyAndDpPixels": 272214,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 3,
+      "taskIteration": 2,
+      "before": [
+        638,
+        426
+      ],
+      "after": [
+        637,
+        426
+      ],
+      "cost": 4905.8759984327635,
+      "energyAndDpPixels": 271788,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 4,
+      "taskIteration": 3,
+      "before": [
+        637,
+        426
+      ],
+      "after": [
+        636,
+        426
+      ],
+      "cost": 5052.979678491823,
+      "energyAndDpPixels": 271362,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 5,
+      "taskIteration": 4,
+      "before": [
+        636,
+        426
+      ],
+      "after": [
+        635,
+        426
+      ],
+      "cost": 5118.12073555827,
+      "energyAndDpPixels": 270936,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 6,
+      "taskIteration": 5,
+      "before": [
+        635,
+        426
+      ],
+      "after": [
+        634,
+        426
+      ],
+      "cost": 5137.362857786297,
+      "energyAndDpPixels": 270510,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 7,
+      "taskIteration": 6,
+      "before": [
+        634,
+        426
+      ],
+      "after": [
+        633,
+        426
+      ],
+      "cost": 5213.6391957324295,
+      "energyAndDpPixels": 270084,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 8,
+      "taskIteration": 7,
+      "before": [
+        633,
+        426
+      ],
+      "after": [
+        632,
+        426
+      ],
+      "cost": 5257.372775607387,
+      "energyAndDpPixels": 269658,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 9,
+      "taskIteration": 8,
+      "before": [
+        632,
+        426
+      ],
+      "after": [
+        631,
+        426
+      ],
+      "cost": 5316.218750062104,
+      "energyAndDpPixels": 269232,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 10,
+      "taskIteration": 9,
+      "before": [
+        631,
+        426
+      ],
+      "after": [
+        630,
+        426
+      ],
+      "cost": 5343.799605282398,
+      "energyAndDpPixels": 268806,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 11,
+      "taskIteration": 10,
+      "before": [
+        630,
+        426
+      ],
+      "after": [
+        629,
+        426
+      ],
+      "cost": 5353.126620272622,
+      "energyAndDpPixels": 268380,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 12,
+      "taskIteration": 11,
+      "before": [
+        629,
+        426
+      ],
+      "after": [
+        628,
+        426
+      ],
+      "cost": 5446.782150615,
+      "energyAndDpPixels": 267954,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 13,
+      "taskIteration": 12,
+      "before": [
+        628,
+        426
+      ],
+      "after": [
+        627,
+        426
+      ],
+      "cost": 5471.793316395613,
+      "energyAndDpPixels": 267528,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 14,
+      "taskIteration": 13,
+      "before": [
+        627,
+        426
+      ],
+      "after": [
+        626,
+        426
+      ],
+      "cost": 5477.156298570441,
+      "energyAndDpPixels": 267102,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 15,
+      "taskIteration": 14,
+      "before": [
+        626,
+        426
+      ],
+      "after": [
+        625,
+        426
+      ],
+      "cost": 5508.883118141134,
+      "energyAndDpPixels": 266676,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 16,
+      "taskIteration": 15,
+      "before": [
+        625,
+        426
+      ],
+      "after": [
+        624,
+        426
+      ],
+      "cost": 5518.111900747942,
+      "energyAndDpPixels": 266250,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 17,
+      "taskIteration": 16,
+      "before": [
+        624,
+        426
+      ],
+      "after": [
+        623,
+        426
+      ],
+      "cost": 5556.864949475479,
+      "energyAndDpPixels": 265824,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 18,
+      "taskIteration": 17,
+      "before": [
+        623,
+        426
+      ],
+      "after": [
+        622,
+        426
+      ],
+      "cost": 5602.449520829605,
+      "energyAndDpPixels": 265398,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 19,
+      "taskIteration": 18,
+      "before": [
+        622,
+        426
+      ],
+      "after": [
+        621,
+        426
+      ],
+      "cost": 5631.878458939589,
+      "energyAndDpPixels": 264972,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 20,
+      "taskIteration": 19,
+      "before": [
+        621,
+        426
+      ],
+      "after": [
+        620,
+        426
+      ],
+      "cost": 5643.1483800707365,
+      "energyAndDpPixels": 264546,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 21,
+      "taskIteration": 20,
+      "before": [
+        620,
+        426
+      ],
+      "after": [
+        619,
+        426
+      ],
+      "cost": 5644.4531042278995,
+      "energyAndDpPixels": 264120,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 22,
+      "taskIteration": 21,
+      "before": [
+        619,
+        426
+      ],
+      "after": [
+        618,
+        426
+      ],
+      "cost": 5699.883138791925,
+      "energyAndDpPixels": 263694,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 23,
+      "taskIteration": 22,
+      "before": [
+        618,
+        426
+      ],
+      "after": [
+        617,
+        426
+      ],
+      "cost": 5731.3009408433,
+      "energyAndDpPixels": 263268,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 24,
+      "taskIteration": 23,
+      "before": [
+        617,
+        426
+      ],
+      "after": [
+        616,
+        426
+      ],
+      "cost": 5732.111516437589,
+      "energyAndDpPixels": 262842,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 25,
+      "taskIteration": 24,
+      "before": [
+        616,
+        426
+      ],
+      "after": [
+        615,
+        426
+      ],
+      "cost": 5751.659551480151,
+      "energyAndDpPixels": 262416,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 26,
+      "taskIteration": 25,
+      "before": [
+        615,
+        426
+      ],
+      "after": [
+        614,
+        426
+      ],
+      "cost": 5778.7905953583395,
+      "energyAndDpPixels": 261990,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 27,
+      "taskIteration": 26,
+      "before": [
+        614,
+        426
+      ],
+      "after": [
+        613,
+        426
+      ],
+      "cost": 5805.609040104812,
+      "energyAndDpPixels": 261564,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 28,
+      "taskIteration": 27,
+      "before": [
+        613,
+        426
+      ],
+      "after": [
+        612,
+        426
+      ],
+      "cost": 5815.068303228761,
+      "energyAndDpPixels": 261138,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 29,
+      "taskIteration": 28,
+      "before": [
+        612,
+        426
+      ],
+      "after": [
+        611,
+        426
+      ],
+      "cost": 5854.41350517459,
+      "energyAndDpPixels": 260712,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 30,
+      "taskIteration": 29,
+      "before": [
+        611,
+        426
+      ],
+      "after": [
+        610,
+        426
+      ],
+      "cost": 5909.120806661858,
+      "energyAndDpPixels": 260286,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 31,
+      "taskIteration": 30,
+      "before": [
+        610,
+        426
+      ],
+      "after": [
+        609,
+        426
+      ],
+      "cost": 5940.133649529823,
+      "energyAndDpPixels": 259860,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 32,
+      "taskIteration": 31,
+      "before": [
+        609,
+        426
+      ],
+      "after": [
+        608,
+        426
+      ],
+      "cost": 5944.160565937786,
+      "energyAndDpPixels": 259434,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 33,
+      "taskIteration": 32,
+      "before": [
+        608,
+        426
+      ],
+      "after": [
+        607,
+        426
+      ],
+      "cost": 5944.609196024429,
+      "energyAndDpPixels": 259008,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 34,
+      "taskIteration": 33,
+      "before": [
+        607,
+        426
+      ],
+      "after": [
+        606,
+        426
+      ],
+      "cost": 5968.981795577535,
+      "energyAndDpPixels": 258582,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 35,
+      "taskIteration": 34,
+      "before": [
+        606,
+        426
+      ],
+      "after": [
+        605,
+        426
+      ],
+      "cost": 6022.009189355779,
+      "energyAndDpPixels": 258156,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 36,
+      "taskIteration": 35,
+      "before": [
+        605,
+        426
+      ],
+      "after": [
+        604,
+        426
+      ],
+      "cost": 6072.372064100336,
+      "energyAndDpPixels": 257730,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 37,
+      "taskIteration": 36,
+      "before": [
+        604,
+        426
+      ],
+      "after": [
+        603,
+        426
+      ],
+      "cost": 6086.216587614946,
+      "energyAndDpPixels": 257304,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 38,
+      "taskIteration": 37,
+      "before": [
+        603,
+        426
+      ],
+      "after": [
+        602,
+        426
+      ],
+      "cost": 6104.529215725867,
+      "energyAndDpPixels": 256878,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 39,
+      "taskIteration": 38,
+      "before": [
+        602,
+        426
+      ],
+      "after": [
+        601,
+        426
+      ],
+      "cost": 6133.190307844387,
+      "energyAndDpPixels": 256452,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 40,
+      "taskIteration": 39,
+      "before": [
+        601,
+        426
+      ],
+      "after": [
+        600,
+        426
+      ],
+      "cost": 6174.408515834992,
+      "energyAndDpPixels": 256026,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 41,
+      "taskIteration": 40,
+      "before": [
+        600,
+        426
+      ],
+      "after": [
+        599,
+        426
+      ],
+      "cost": 6186.857274442201,
+      "energyAndDpPixels": 255600,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 42,
+      "taskIteration": 41,
+      "before": [
+        599,
+        426
+      ],
+      "after": [
+        598,
+        426
+      ],
+      "cost": 6180.207961825667,
+      "energyAndDpPixels": 255174,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 43,
+      "taskIteration": 42,
+      "before": [
+        598,
+        426
+      ],
+      "after": [
+        597,
+        426
+      ],
+      "cost": 6187.349980743061,
+      "energyAndDpPixels": 254748,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 44,
+      "taskIteration": 43,
+      "before": [
+        597,
+        426
+      ],
+      "after": [
+        596,
+        426
+      ],
+      "cost": 6210.743200288294,
+      "energyAndDpPixels": 254322,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 45,
+      "taskIteration": 44,
+      "before": [
+        596,
+        426
+      ],
+      "after": [
+        595,
+        426
+      ],
+      "cost": 6266.391309301613,
+      "energyAndDpPixels": 253896,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 46,
+      "taskIteration": 45,
+      "before": [
+        595,
+        426
+      ],
+      "after": [
+        594,
+        426
+      ],
+      "cost": 6270.657186336474,
+      "energyAndDpPixels": 253470,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 47,
+      "taskIteration": 46,
+      "before": [
+        594,
+        426
+      ],
+      "after": [
+        593,
+        426
+      ],
+      "cost": 6293.973731373754,
+      "energyAndDpPixels": 253044,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 48,
+      "taskIteration": 47,
+      "before": [
+        593,
+        426
+      ],
+      "after": [
+        592,
+        426
+      ],
+      "cost": 6309.9357209029195,
+      "energyAndDpPixels": 252618,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 49,
+      "taskIteration": 48,
+      "before": [
+        592,
+        426
+      ],
+      "after": [
+        591,
+        426
+      ],
+      "cost": 6318.545685806987,
+      "energyAndDpPixels": 252192,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 50,
+      "taskIteration": 49,
+      "before": [
+        591,
+        426
+      ],
+      "after": [
+        590,
+        426
+      ],
+      "cost": 6391.472765231725,
+      "energyAndDpPixels": 251766,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 51,
+      "taskIteration": 50,
+      "before": [
+        590,
+        426
+      ],
+      "after": [
+        589,
+        426
+      ],
+      "cost": 6394.268803645172,
+      "energyAndDpPixels": 251340,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 52,
+      "taskIteration": 51,
+      "before": [
+        589,
+        426
+      ],
+      "after": [
+        588,
+        426
+      ],
+      "cost": 6401.035526861423,
+      "energyAndDpPixels": 250914,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 53,
+      "taskIteration": 52,
+      "before": [
+        588,
+        426
+      ],
+      "after": [
+        587,
+        426
+      ],
+      "cost": 6412.186007579126,
+      "energyAndDpPixels": 250488,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 54,
+      "taskIteration": 53,
+      "before": [
+        587,
+        426
+      ],
+      "after": [
+        586,
+        426
+      ],
+      "cost": 6435.387237120013,
+      "energyAndDpPixels": 250062,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 55,
+      "taskIteration": 54,
+      "before": [
+        586,
+        426
+      ],
+      "after": [
+        585,
+        426
+      ],
+      "cost": 6444.793730649444,
+      "energyAndDpPixels": 249636,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 56,
+      "taskIteration": 55,
+      "before": [
+        585,
+        426
+      ],
+      "after": [
+        584,
+        426
+      ],
+      "cost": 6458.8892597995355,
+      "energyAndDpPixels": 249210,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 57,
+      "taskIteration": 56,
+      "before": [
+        584,
+        426
+      ],
+      "after": [
+        583,
+        426
+      ],
+      "cost": 6475.1801742344,
+      "energyAndDpPixels": 248784,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 58,
+      "taskIteration": 57,
+      "before": [
+        583,
+        426
+      ],
+      "after": [
+        582,
+        426
+      ],
+      "cost": 6498.0667619441765,
+      "energyAndDpPixels": 248358,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 59,
+      "taskIteration": 58,
+      "before": [
+        582,
+        426
+      ],
+      "after": [
+        581,
+        426
+      ],
+      "cost": 6508.148855689333,
+      "energyAndDpPixels": 247932,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 60,
+      "taskIteration": 59,
+      "before": [
+        581,
+        426
+      ],
+      "after": [
+        580,
+        426
+      ],
+      "cost": 6514.829620076263,
+      "energyAndDpPixels": 247506,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 61,
+      "taskIteration": 60,
+      "before": [
+        580,
+        426
+      ],
+      "after": [
+        579,
+        426
+      ],
+      "cost": 6522.442491100744,
+      "energyAndDpPixels": 247080,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 62,
+      "taskIteration": 61,
+      "before": [
+        579,
+        426
+      ],
+      "after": [
+        578,
+        426
+      ],
+      "cost": 6545.494138917568,
+      "energyAndDpPixels": 246654,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 63,
+      "taskIteration": 62,
+      "before": [
+        578,
+        426
+      ],
+      "after": [
+        577,
+        426
+      ],
+      "cost": 6578.425779462397,
+      "energyAndDpPixels": 246228,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 64,
+      "taskIteration": 63,
+      "before": [
+        577,
+        426
+      ],
+      "after": [
+        576,
+        426
+      ],
+      "cost": 6598.318663683917,
+      "energyAndDpPixels": 245802,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 65,
+      "taskIteration": 64,
+      "before": [
+        576,
+        426
+      ],
+      "after": [
+        575,
+        426
+      ],
+      "cost": 6512.962291817557,
+      "energyAndDpPixels": 245376,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 66,
+      "taskIteration": 65,
+      "before": [
+        575,
+        426
+      ],
+      "after": [
+        574,
+        426
+      ],
+      "cost": 6603.441035962055,
+      "energyAndDpPixels": 244950,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 67,
+      "taskIteration": 66,
+      "before": [
+        574,
+        426
+      ],
+      "after": [
+        573,
+        426
+      ],
+      "cost": 6607.158902102927,
+      "energyAndDpPixels": 244524,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 68,
+      "taskIteration": 67,
+      "before": [
+        573,
+        426
+      ],
+      "after": [
+        572,
+        426
+      ],
+      "cost": 6637.750244838367,
+      "energyAndDpPixels": 244098,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 69,
+      "taskIteration": 68,
+      "before": [
+        572,
+        426
+      ],
+      "after": [
+        571,
+        426
+      ],
+      "cost": 6655.055732513304,
+      "energyAndDpPixels": 243672,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 70,
+      "taskIteration": 69,
+      "before": [
+        571,
+        426
+      ],
+      "after": [
+        570,
+        426
+      ],
+      "cost": 6671.332055649083,
+      "energyAndDpPixels": 243246,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 71,
+      "taskIteration": 70,
+      "before": [
+        570,
+        426
+      ],
+      "after": [
+        569,
+        426
+      ],
+      "cost": 6707.904008175736,
+      "energyAndDpPixels": 242820,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 72,
+      "taskIteration": 71,
+      "before": [
+        569,
+        426
+      ],
+      "after": [
+        568,
+        426
+      ],
+      "cost": 6750.96278168495,
+      "energyAndDpPixels": 242394,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 73,
+      "taskIteration": 72,
+      "before": [
+        568,
+        426
+      ],
+      "after": [
+        567,
+        426
+      ],
+      "cost": 6778.666265326328,
+      "energyAndDpPixels": 241968,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 74,
+      "taskIteration": 73,
+      "before": [
+        567,
+        426
+      ],
+      "after": [
+        566,
+        426
+      ],
+      "cost": 6802.5909451740945,
+      "energyAndDpPixels": 241542,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 75,
+      "taskIteration": 74,
+      "before": [
+        566,
+        426
+      ],
+      "after": [
+        565,
+        426
+      ],
+      "cost": 6815.15648659957,
+      "energyAndDpPixels": 241116,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 76,
+      "taskIteration": 75,
+      "before": [
+        565,
+        426
+      ],
+      "after": [
+        564,
+        426
+      ],
+      "cost": 6839.20530874735,
+      "energyAndDpPixels": 240690,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 77,
+      "taskIteration": 76,
+      "before": [
+        564,
+        426
+      ],
+      "after": [
+        563,
+        426
+      ],
+      "cost": 6843.696984313662,
+      "energyAndDpPixels": 240264,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 78,
+      "taskIteration": 77,
+      "before": [
+        563,
+        426
+      ],
+      "after": [
+        562,
+        426
+      ],
+      "cost": 6892.073766121456,
+      "energyAndDpPixels": 239838,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 79,
+      "taskIteration": 78,
+      "before": [
+        562,
+        426
+      ],
+      "after": [
+        561,
+        426
+      ],
+      "cost": 6898.890093806336,
+      "energyAndDpPixels": 239412,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 80,
+      "taskIteration": 79,
+      "before": [
+        561,
+        426
+      ],
+      "after": [
+        560,
+        426
+      ],
+      "cost": 6901.746956098661,
+      "energyAndDpPixels": 238986,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 81,
+      "taskIteration": 80,
+      "before": [
+        560,
+        426
+      ],
+      "after": [
+        559,
+        426
+      ],
+      "cost": 6946.412171806419,
+      "energyAndDpPixels": 238560,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 82,
+      "taskIteration": 81,
+      "before": [
+        559,
+        426
+      ],
+      "after": [
+        558,
+        426
+      ],
+      "cost": 6950.752408886027,
+      "energyAndDpPixels": 238134,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 83,
+      "taskIteration": 82,
+      "before": [
+        558,
+        426
+      ],
+      "after": [
+        557,
+        426
+      ],
+      "cost": 6934.481428111487,
+      "energyAndDpPixels": 237708,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 84,
+      "taskIteration": 83,
+      "before": [
+        557,
+        426
+      ],
+      "after": [
+        556,
+        426
+      ],
+      "cost": 7008.074596653684,
+      "energyAndDpPixels": 237282,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 85,
+      "taskIteration": 84,
+      "before": [
+        556,
+        426
+      ],
+      "after": [
+        555,
+        426
+      ],
+      "cost": 7046.6987132518425,
+      "energyAndDpPixels": 236856,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 86,
+      "taskIteration": 85,
+      "before": [
+        555,
+        426
+      ],
+      "after": [
+        554,
+        426
+      ],
+      "cost": 7047.383001444615,
+      "energyAndDpPixels": 236430,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 87,
+      "taskIteration": 86,
+      "before": [
+        554,
+        426
+      ],
+      "after": [
+        553,
+        426
+      ],
+      "cost": 7087.400144853419,
+      "energyAndDpPixels": 236004,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 88,
+      "taskIteration": 87,
+      "before": [
+        553,
+        426
+      ],
+      "after": [
+        552,
+        426
+      ],
+      "cost": 7060.530360759792,
+      "energyAndDpPixels": 235578,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 89,
+      "taskIteration": 88,
+      "before": [
+        552,
+        426
+      ],
+      "after": [
+        551,
+        426
+      ],
+      "cost": 7127.038748895712,
+      "energyAndDpPixels": 235152,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 90,
+      "taskIteration": 89,
+      "before": [
+        551,
+        426
+      ],
+      "after": [
+        550,
+        426
+      ],
+      "cost": 7096.161141312865,
+      "energyAndDpPixels": 234726,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 91,
+      "taskIteration": 90,
+      "before": [
+        550,
+        426
+      ],
+      "after": [
+        549,
+        426
+      ],
+      "cost": 7136.772951871825,
+      "energyAndDpPixels": 234300,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 92,
+      "taskIteration": 91,
+      "before": [
+        549,
+        426
+      ],
+      "after": [
+        548,
+        426
+      ],
+      "cost": 7137.260881010662,
+      "energyAndDpPixels": 233874,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 93,
+      "taskIteration": 92,
+      "before": [
+        548,
+        426
+      ],
+      "after": [
+        547,
+        426
+      ],
+      "cost": 7163.007375500556,
+      "energyAndDpPixels": 233448,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 94,
+      "taskIteration": 93,
+      "before": [
+        547,
+        426
+      ],
+      "after": [
+        546,
+        426
+      ],
+      "cost": 7221.974469512642,
+      "energyAndDpPixels": 233022,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 95,
+      "taskIteration": 94,
+      "before": [
+        546,
+        426
+      ],
+      "after": [
+        545,
+        426
+      ],
+      "cost": 7228.091555892301,
+      "energyAndDpPixels": 232596,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 96,
+      "taskIteration": 95,
+      "before": [
+        545,
+        426
+      ],
+      "after": [
+        544,
+        426
+      ],
+      "cost": 7233.452181451342,
+      "energyAndDpPixels": 232170,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 97,
+      "taskIteration": 96,
+      "before": [
+        544,
+        426
+      ],
+      "after": [
+        543,
+        426
+      ],
+      "cost": 7271.646233127742,
+      "energyAndDpPixels": 231744,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 98,
+      "taskIteration": 97,
+      "before": [
+        543,
+        426
+      ],
+      "after": [
+        542,
+        426
+      ],
+      "cost": 7296.617159174481,
+      "energyAndDpPixels": 231318,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 99,
+      "taskIteration": 98,
+      "before": [
+        542,
+        426
+      ],
+      "after": [
+        541,
+        426
+      ],
+      "cost": 7315.1874876831525,
+      "energyAndDpPixels": 230892,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 100,
+      "taskIteration": 99,
+      "before": [
+        541,
+        426
+      ],
+      "after": [
+        540,
+        426
+      ],
+      "cost": 7319.915109798421,
+      "energyAndDpPixels": 230466,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 101,
+      "taskIteration": 100,
+      "before": [
+        540,
+        426
+      ],
+      "after": [
+        539,
+        426
+      ],
+      "cost": 7322.4832877364415,
+      "energyAndDpPixels": 230040,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 102,
+      "taskIteration": 101,
+      "before": [
+        539,
+        426
+      ],
+      "after": [
+        538,
+        426
+      ],
+      "cost": 7329.9238177747175,
+      "energyAndDpPixels": 229614,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 103,
+      "taskIteration": 102,
+      "before": [
+        538,
+        426
+      ],
+      "after": [
+        537,
+        426
+      ],
+      "cost": 7362.059873732943,
+      "energyAndDpPixels": 229188,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 104,
+      "taskIteration": 103,
+      "before": [
+        537,
+        426
+      ],
+      "after": [
+        536,
+        426
+      ],
+      "cost": 7383.214489022416,
+      "energyAndDpPixels": 228762,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 105,
+      "taskIteration": 104,
+      "before": [
+        536,
+        426
+      ],
+      "after": [
+        535,
+        426
+      ],
+      "cost": 7425.501527405429,
+      "energyAndDpPixels": 228336,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 106,
+      "taskIteration": 105,
+      "before": [
+        535,
+        426
+      ],
+      "after": [
+        534,
+        426
+      ],
+      "cost": 7448.902095443912,
+      "energyAndDpPixels": 227910,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 107,
+      "taskIteration": 106,
+      "before": [
+        534,
+        426
+      ],
+      "after": [
+        533,
+        426
+      ],
+      "cost": 7457.053604039429,
+      "energyAndDpPixels": 227484,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 108,
+      "taskIteration": 107,
+      "before": [
+        533,
+        426
+      ],
+      "after": [
+        532,
+        426
+      ],
+      "cost": 7503.1856467542575,
+      "energyAndDpPixels": 227058,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 109,
+      "taskIteration": 108,
+      "before": [
+        532,
+        426
+      ],
+      "after": [
+        531,
+        426
+      ],
+      "cost": 7528.27621128069,
+      "energyAndDpPixels": 226632,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 110,
+      "taskIteration": 109,
+      "before": [
+        531,
+        426
+      ],
+      "after": [
+        530,
+        426
+      ],
+      "cost": 7534.998949695253,
+      "energyAndDpPixels": 226206,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 111,
+      "taskIteration": 110,
+      "before": [
+        530,
+        426
+      ],
+      "after": [
+        529,
+        426
+      ],
+      "cost": 7557.768169024592,
+      "energyAndDpPixels": 225780,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 112,
+      "taskIteration": 111,
+      "before": [
+        529,
+        426
+      ],
+      "after": [
+        528,
+        426
+      ],
+      "cost": 7605.304395321627,
+      "energyAndDpPixels": 225354,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 113,
+      "taskIteration": 112,
+      "before": [
+        528,
+        426
+      ],
+      "after": [
+        527,
+        426
+      ],
+      "cost": 7615.795887829561,
+      "energyAndDpPixels": 224928,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 114,
+      "taskIteration": 113,
+      "before": [
+        527,
+        426
+      ],
+      "after": [
+        526,
+        426
+      ],
+      "cost": 7614.590484377362,
+      "energyAndDpPixels": 224502,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 115,
+      "taskIteration": 114,
+      "before": [
+        526,
+        426
+      ],
+      "after": [
+        525,
+        426
+      ],
+      "cost": 7639.365339222662,
+      "energyAndDpPixels": 224076,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 116,
+      "taskIteration": 115,
+      "before": [
+        525,
+        426
+      ],
+      "after": [
+        524,
+        426
+      ],
+      "cost": 7654.779808497478,
+      "energyAndDpPixels": 223650,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 117,
+      "taskIteration": 116,
+      "before": [
+        524,
+        426
+      ],
+      "after": [
+        523,
+        426
+      ],
+      "cost": 7685.842193361325,
+      "energyAndDpPixels": 223224,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 118,
+      "taskIteration": 117,
+      "before": [
+        523,
+        426
+      ],
+      "after": [
+        522,
+        426
+      ],
+      "cost": 7710.713823971905,
+      "energyAndDpPixels": 222798,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 119,
+      "taskIteration": 118,
+      "before": [
+        522,
+        426
+      ],
+      "after": [
+        521,
+        426
+      ],
+      "cost": 7718.154624711067,
+      "energyAndDpPixels": 222372,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 120,
+      "taskIteration": 119,
+      "before": [
+        521,
+        426
+      ],
+      "after": [
+        520,
+        426
+      ],
+      "cost": 7754.272657260057,
+      "energyAndDpPixels": 221946,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 121,
+      "taskIteration": 120,
+      "before": [
+        520,
+        426
+      ],
+      "after": [
+        519,
+        426
+      ],
+      "cost": 7809.090703584696,
+      "energyAndDpPixels": 221520,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 122,
+      "taskIteration": 121,
+      "before": [
+        519,
+        426
+      ],
+      "after": [
+        518,
+        426
+      ],
+      "cost": 7834.324260823717,
+      "energyAndDpPixels": 221094,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 123,
+      "taskIteration": 122,
+      "before": [
+        518,
+        426
+      ],
+      "after": [
+        517,
+        426
+      ],
+      "cost": 7838.228334063232,
+      "energyAndDpPixels": 220668,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 124,
+      "taskIteration": 123,
+      "before": [
+        517,
+        426
+      ],
+      "after": [
+        516,
+        426
+      ],
+      "cost": 7853.044250728163,
+      "energyAndDpPixels": 220242,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 125,
+      "taskIteration": 124,
+      "before": [
+        516,
+        426
+      ],
+      "after": [
+        515,
+        426
+      ],
+      "cost": 7863.269194132107,
+      "energyAndDpPixels": 219816,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 126,
+      "taskIteration": 125,
+      "before": [
+        515,
+        426
+      ],
+      "after": [
+        514,
+        426
+      ],
+      "cost": 7911.954654991021,
+      "energyAndDpPixels": 219390,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 127,
+      "taskIteration": 126,
+      "before": [
+        514,
+        426
+      ],
+      "after": [
+        513,
+        426
+      ],
+      "cost": 7971.104640843518,
+      "energyAndDpPixels": 218964,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    },
+    {
+      "overallDeletion": 128,
+      "taskIteration": 127,
+      "before": [
+        513,
+        426
+      ],
+      "after": [
+        512,
+        426
+      ],
+      "cost": 7973.973077946223,
+      "energyAndDpPixels": 218538,
+      "seamPixels": 426,
+      "referenceOptimalCostAndPath": "MATCH"
+    }
+  ],
+  "observations": {
+    "firstSeamColumns": [
+      600,
+      638
+    ],
+    "quantitativeVisualQualityEvaluation": false,
+    "generalizationBeyondThisImage": false,
+    "qualitativeVisualNotes": [
+      "In this image, the person and boat are not uniformly squeezed as in scaling; the background shape changes.",
+      "These observations do not establish a quantitative quality score or results on other images."
+    ]
+  },
+  "historicalQADate": "2026-10-06",
+  "historical26DatasetSuiteRerun": false,
+  "applicationSourceModified": false,
+  "evidenceFiles": [
+    "test_01-after-one-image.png",
+    "test_01-after-one.png",
+    "test_01-comparison-crop.png",
+    "test_01-comparison-original.png",
+    "test_01-comparison-scale.png",
+    "test_01-comparison-seam.png",
+    "test_01-comparison-ui.png",
+    "test_01-energy.png",
+    "test_01-export.png",
+    "test_01-input.png",
+    "test_01-paused.png",
+    "test_01-result-ui.png",
+    "test_01-result.png",
+    "test_01-seam-energy.png",
+    "test_01-seam.png",
+    "test_01-working.png"
+  ],
+  "narrationFile": "docs/thuyet_minh_bo_sung.md",
+  "narrationSha256": "4404d15ab80f96344897a13f652c3aa188cc56d16c532694b4939ae99e276d65"
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-12",
+  "note": "Historical paths/hashes in experiment records retain their original meaning. Current locations follow this map.",
+  "paths": {
+    "docs/report.docx": "docs/report/report.docx",
+    "docs/report.pdf": "docs/report/report.pdf",
+    "docs/report.md": "docs/report/report.md",
+    "docs/report_checks.json": "docs/report/report_checks.json",
+    "docs/REQUIRES.md": "docs/reference/REQUIRES.md",
+    "docs/algorithm.md": "docs/reference/algorithm.md",
+    "docs/demo.md": "docs/reference/demo.md",
+    "docs/ai_prompt_log.md": "docs/development/ai_prompt_log.md",
+    "docs/development_ai_report.md": "docs/development/development_ai_report.md",
+    "docs/test_plan.md": "docs/testing/test_plan.md",
+    "docs/testcase_catalog.md": "docs/testing/testcase_catalog.md",
+    "docs/evaluation.md": "docs/testing/evaluation.md",
+    "docs/verification.md": "docs/testing/verification.md",
+    "docs/thuyet_minh_bo_sung.md": "media/thuyet_minh_bo_sung.md",
+    "docs/voice_demo.mp3": "media/voice_demo.mp3",
+    "docs/video_demo.mp4": "media/video_demo.mp4",
+    "docs/export_report.ps1": "tools/report/export_report.ps1",
+    "docs/validate_report.py": "tools/report/validate_report.py",
+    "docs/build_report_example.mjs": "tools/report/build_report_example.mjs",
+    "docs/capture_report_example.py": "tools/report/capture_report_example.py",
+    "docs/test_img/test_01.jpg": "testcases/real_images/test_01.jpg",
+    "docs/test_img/test_02.jpg": "testcases/real_images/test_02.jpg",
+    "docs/test_img/test_03.jpg": "testcases/real_images/test_03.jpg",
+    "docs/report_bo_sung.docx": "docs/report/report.docx",
+    "docs/report_bo_sung.pdf": "docs/report/report.pdf",
+    "docs/report_bo_sung_checks.json": "docs/report/report_checks.json"
+  }
+}

@@ -1,0 +1,1084 @@
+{
+  "status": "PASS",
+  "date": "2026-10-14",
+  "voice": "VieNeu v3 Turbo — Hải Đăng",
+  "voiceType": "Standard synthetic Vietnamese voice; not voice cloning",
+  "synthesisLocation": "Local CPU ONNX inference; narration was not sent to any TTS service",
+  "networkConnectionsBlockedDuringSynthesis": true,
+  "voiceModelFiles": [
+    {
+      "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+      "file": "vieneu_prefill.onnx",
+      "bytes": 324499,
+      "sha256": "27f8b064f6b57b5448e95d095f1959588c005d614678045c2b97ecccf3b7a0f7"
+    },
+    {
+      "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+      "file": "vieneu_decode_step.onnx",
+      "bytes": 306134,
+      "sha256": "bedc379cea61ea5d616312750d95ad3924e055856662d19187a889a5edc24ceb"
+    },
+    {
+      "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+      "file": "vieneu_acoustic_cached.onnx",
+      "bytes": 7207223,
+      "sha256": "f631e3387c788c3d8b9a5ac5df94952af5bc4c4d1049ff8a751e76a246fff2d4"
+    },
+    {
+      "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+      "file": "vieneu_backbone_shared.data",
+      "bytes": 415319040,
+      "sha256": "c7c072193db33d0542457e2612c7272c44c4279d1cafaf0aa4c379964911db2f"
+    },
+    {
+      "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+      "file": "vieneu_v3_heads.npz",
+      "bytes": 52219622,
+      "sha256": "fb22484baa424bbb775133a6e5f0d00d6299b2b256fbe3312a864b85b9aed01e"
+    },
+    {
+      "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+      "file": "config.json",
+      "bytes": 2152,
+      "sha256": "17d89d414ee302a82db7b330bf57b4cdf8541569392119c81f552178cafcb79b"
+    },
+    {
+      "repo": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+      "file": "tokenizer.json",
+      "bytes": 22320,
+      "sha256": "6cc6bcbe380b8c37bd9f2514e37c5dfa3e00e122c6e3125dae5c4afe48e39158"
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+      "file": "moss_audio_tokenizer_decode_full.onnx",
+      "bytes": 681902,
+      "sha256": "0fbbafe3fd4afa2a019af5c5ced204af6e2d1db044fa40f021525d2aee95b4ac"
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+      "file": "moss_audio_tokenizer_decode_shared.data",
+      "bytes": 44198912,
+      "sha256": "e69d52e0f4e84ca27850557ee54face46632d3a5a16c89bd246c7c408466dcad"
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+      "file": "moss_audio_tokenizer_decode_step.onnx",
+      "bytes": 351400,
+      "sha256": "9527c86a29e1837edec1f74db57d5eeaadb3a715af3382703566460afed25855"
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+      "file": "codec_browser_onnx_meta.json",
+      "bytes": 17036,
+      "sha256": "3e291c883bb7d11ff2fe8e964e3e495519760358859f35c951254c7741592731"
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+      "file": "moss_audio_tokenizer_encode.onnx",
+      "bytes": 815775,
+      "sha256": "eadea4a645abdcf98714c7aead122ee2ce7da6e080f9f80b977cd1ca8e19473a"
+    },
+    {
+      "repo": "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX",
+      "file": "moss_audio_tokenizer_encode.data",
+      "bytes": 44507136,
+      "sha256": "aa751265b2bab2887eac224484546b194875aa7494b607115439b3dc6b228a2c"
+    }
+  ],
+  "voiceModelSource": "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo",
+  "sourceNarration": "media/thuyet_minh_day_du.md",
+  "sourceAudio": "media/voice_demo_full.mp3",
+  "durationSeconds": 553.892993,
+  "frames": 16614,
+  "decodedAudioSamples": 24426681,
+  "fullVideoDecode": "PASS",
+  "fullAudioDecode": "PASS",
+  "speechBlocks": 49,
+  "everyBlockNarrated": true,
+  "originalFootage": ".work/protection_video/video_demo_before_protection.mp4",
+  "protectionFootage": "Captioned screenshots of observed real UI checkpoints",
+  "brushEraserFootage": "Recorded live pointer interactions with brush, eraser and clear mask; no preset mask assignment",
+  "timeline": [
+    {
+      "label": "Original narration paragraph 1",
+      "text": "Em chào cô. Đề tài của em là trực quan hóa quy hoạch động, hay Dynamic Programming, trong Seam Carving. Co ảnh không đều có thể làm méo hình; cắt ảnh có thể mất nội dung. Seam Carving tìm và xóa đường điểm ảnh có tổng năng lượng thấp. Demo cho thấy cách chọn đường.",
+      "sourceStart": 0,
+      "sourceEnd": 18.7,
+      "id": 0,
+      "speechText": "Em chào cô. Đề tài của em là trực quan hóa quy hoạch động, hay Dynamic Programming, trong Seam Carving. Co ảnh không đều có thể làm méo hình; cắt ảnh có thể mất nội dung. Seam Carving tìm và xóa đường điểm ảnh có tổng năng lượng thấp. Demo cho thấy cách chọn đường.",
+      "textSha256": "e21c8c75cf06ca278f720c35ffdf42a382ab43261f272928765eebbde39b8940",
+      "start": 0,
+      "duration": 14.8,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 14.53,
+      "speechSha256": "8341ce656b522c9b7365b1e0166af7415d03693277aba8e4333670fe8c1d539c"
+    },
+    {
+      "label": "Original narration paragraph 2",
+      "text": "Em chọn bài toán này vì nhìn thấy được quyết định DP trên ảnh và bảng số. Em sẽ chạy demo, giải thích thuật toán và quá trình xây dựng.",
+      "sourceStart": 18.7,
+      "sourceEnd": 26.48,
+      "id": 1,
+      "speechText": "Em chọn bài toán này vì nhìn thấy được quyết định đi pi trên ảnh và bảng số. Em sẽ chạy demo, giải thích thuật toán và quá trình xây dựng.",
+      "textSha256": "d00144e197e6a484711943a35fb367c5a080b4331cea76b56ec93ba0f3363074",
+      "start": 14.8,
+      "duration": 7.233333333333333,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 6.96,
+      "speechSha256": "62489fd08123c17ff2e733d43ef85cfa91cce24d7e1bcbaaca539333f4ad6870"
+    },
+    {
+      "label": "Original narration paragraph 3",
+      "text": "Em dùng Codex với GPT sáu chấm một Sol và GPT sáu Astra để hỗ trợ mã, kiểm thử và tài liệu. Demo dùng React, TypeScript, Vite, Canvas và Web Worker. Em luôn preview sau triển khai rồi phản hồi; trợ lý thực hiện kiểm thử tự động.",
+      "sourceStart": 26.48,
+      "sourceEnd": 45.34,
+      "id": 2,
+      "speechText": "Em dùng Codex với GPT sáu chấm một Sol và GPT sáu Astra để hỗ trợ mã, kiểm thử và tài liệu. Demo dùng React, TypeScript, Vite, Canvas và Web Worker. Em luôn preview sau triển khai rồi phản hồi; trợ lý thực hiện kiểm thử tự động.",
+      "textSha256": "8d3d383c17f2bb8235881c719146ab8374fba83f682c935f7a013e859c8dc3d9",
+      "start": 22.033333,
+      "duration": 14.9,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 14.64,
+      "speechSha256": "78b756852b516805e9d8aa8321c9d2e4c56c6fbd35287b30146a47be44ad04d2"
+    },
+    {
+      "label": "Original narration paragraph 4",
+      "text": "Em bấm Chọn từ máy, mở ảnh ví dụ số năm, bốn cột, năm hàng, rồi chọn DP dọc. Chỉ số bắt đầu từ không. Demo cũng nhận PNG, JPEG hoặc ảnh mẫu.",
+      "sourceStart": 45.34,
+      "sourceEnd": 57.12,
+      "id": 3,
+      "speechText": "Em bấm Chọn từ máy, mở ảnh ví dụ số năm, bốn cột, năm hàng, rồi chọn đi pi dọc. Chỉ số bắt đầu từ không. Demo cũng nhận PNG, JPEG hoặc ảnh mẫu.",
+      "textSha256": "d7515c781e3db545a07fe0f8bfb04aa742f7a837b47ae960dcf6f80f15a5c63e",
+      "start": 36.933333,
+      "duration": 9.233333333333333,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 8.96,
+      "speechSha256": "95805dfdeb337bf479599e71de14b2fe5bf54dbd40ac5a76fc7a6365959b6747"
+    },
+    {
+      "label": "Original narration paragraph 5",
+      "text": "Em chọn Xem pixel, bấm cột hai, hàng hai; cửa sổ RGB hiện màu tại đó. Bản đầu dùng lưới riêng, chưa giải thích pixel nào trên ảnh đang được xử lý. Em yêu cầu ảnh, màu và đường đi dùng chung dữ liệu. AI chuyển phần quan sát sang ảnh hiện tại. Em thử lại vị trí; QA đối chiếu RGB, tọa độ khi zoom. Cửa sổ nhỏ giới hạn phần quan sát, DP vẫn chạy toàn ảnh.",
+      "sourceStart": 57.12,
+      "sourceEnd": 83.74,
+      "id": 4,
+      "speechText": "Em chọn Xem pixel, bấm cột hai, hàng hai; cửa sổ đỏ, lục, lam hiện màu tại đó. Bản đầu dùng lưới riêng, chưa giải thích pixel nào trên ảnh đang được xử lý. Em yêu cầu ảnh, màu và đường đi dùng chung dữ liệu. AI chuyển phần quan sát sang ảnh hiện tại. Em thử lại vị trí; QA đối chiếu đỏ, lục, lam, tọa độ khi zoom. Cửa sổ nhỏ giới hạn phần quan sát, đi pi vẫn chạy toàn ảnh.",
+      "textSha256": "c0b2b17638bd93e35f43fd2da59b5ad2d6d3178ad39a31e91bdc5a535aa38eee",
+      "start": 46.166667,
+      "duration": 20.2,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 19.93,
+      "speechSha256": "7476fa93ad3680e6fb1e8c29e4bbc751dade3410f87055b1d676addd425684d1"
+    },
+    {
+      "label": "Original narration paragraph 6",
+      "text": "Seam dọc đi từ trên xuống dưới, mỗi hàng đúng một pixel, hai hàng liên tiếp lệch tối đa một cột. Ta cần tổng chi phí nhỏ nhất. Chọn pixel rẻ nhất từng hàng có thể không tạo được đường hợp lệ.",
+      "sourceStart": 83.74,
+      "sourceEnd": 96.14,
+      "id": 5,
+      "speechText": "Seam dọc đi từ trên xuống dưới, mỗi hàng đúng một pixel, hai hàng liên tiếp lệch tối đa một cột. Ta cần tổng chi phí nhỏ nhất. Chọn pixel rẻ nhất từng hàng có thể không tạo được đường hợp lệ.",
+      "textSha256": "c3e1b0e7deea7b8f1c8d6bcc2f29d7d0d7bca8b23e44567902943f793c8547fe",
+      "start": 66.366667,
+      "duration": 10.266666666666667,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 10.0,
+      "speechSha256": "04102566fd8f8c5eb958b17b1b9a345e21086e97cf9856d34250937ec0037d95"
+    },
+    {
+      "label": "Original narration paragraph 7",
+      "text": "Em dùng lớp Energy để xem bản đồ năng lượng, hay energy map. Chương trình lấy chênh lệch màu giữa hai láng giềng ngang và hai láng giềng dọc, bình phương trên các kênh đỏ, lục, lam, cộng rồi lấy căn. Alpha không tham gia. Năng lượng cao phản ánh thay đổi màu, chưa xác định ý nghĩa vật thể.",
+      "sourceStart": 96.14,
+      "sourceEnd": 114.9,
+      "id": 6,
+      "speechText": "Em dùng lớp Energy để xem bản đồ năng lượng, hay energy map. Chương trình lấy chênh lệch màu giữa hai láng giềng ngang và hai láng giềng dọc, bình phương trên các kênh đỏ, lục, lam, cộng rồi lấy căn. Alpha không tham gia. Năng lượng cao phản ánh thay đổi màu, chưa xác định ý nghĩa vật thể.",
+      "textSha256": "31f986636e1111fd45f87b6f0b191dc1867c360e70b531a4183a1ae415551ada",
+      "start": 76.633333,
+      "duration": 15.4,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 15.13,
+      "speechSha256": "d72bab70b973c1192f5bb453448211fe9b3c4b67382e7f652b84932bea7d01ed"
+    },
+    {
+      "label": "Original narration paragraph 8",
+      "text": "Láng giềng ở biên quấn vòng khi tính năng lượng; seam không quấn vòng. Bộ đếm năng lượng đã đủ hai mươi pixel, DP chưa xử lý ô nào. Đây là đầu vào của DP.",
+      "sourceStart": 114.9,
+      "sourceEnd": 125.58,
+      "id": 7,
+      "speechText": "Láng giềng ở biên quấn vòng khi tính năng lượng; seam không quấn vòng. Bộ đếm năng lượng đã đủ hai mươi pixel, đi pi chưa xử lý ô nào. Đây là đầu vào của đi pi.",
+      "textSha256": "7ae1ae6b2e6eb570ff393b11e98f96db2b8f75b29f309115a6592e7ffd60c1ed",
+      "start": 92.033333,
+      "duration": 8.666666666666666,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 8.4,
+      "speechSha256": "769f3fc6d058046e53f979321c2b70ba0b75d8f5728664d66c32e40fa6d40d3a"
+    },
+    {
+      "label": "Original narration paragraph 9",
+      "text": "Em chọn Từng dòng lệnh rồi bấm Bước tiếp. Khung mã sáng theo thao tác vừa chạy. Bảng chi phí tích lũy, hay cumulative cost, ký hiệu đê, lưu tổng năng lượng nhỏ nhất của đường hợp lệ từ hàng đầu đến ô đang xét. Năng lượng tính riêng một pixel; đê tính cả đoạn đường. Ảnh, mask, năng lượng, đê và parent được lưu trong các mảng.",
+      "sourceStart": 125.58,
+      "sourceEnd": 148.06,
+      "id": 8,
+      "speechText": "Em chọn Từng dòng lệnh rồi bấm Bước tiếp. Khung mã sáng theo thao tác vừa chạy. Bảng chi phí tích lũy, hay cumulative cost, ký hiệu đê, lưu tổng năng lượng nhỏ nhất của đường hợp lệ từ hàng đầu đến ô đang xét. Năng lượng tính riêng một pixel; đê tính cả đoạn đường. Ảnh, mask, năng lượng, đê và parent được lưu trong các mảng.",
+      "textSha256": "8a7415151322eac3a0b017869c1eee26698335c8c0ee958fda6affb3c5f35f70",
+      "start": 100.7,
+      "duration": 16.9,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 16.65,
+      "speechSha256": "1551b28a8b1ffb129e39b94c37f358f41ac5070685db750df4b17c687ce7999e"
+    },
+    {
+      "label": "Original narration paragraph 10",
+      "text": "Ở hàng đầu, đê bằng năng lượng vì đường chỉ có một pixel. Ở hàng sau, mỗi ô xét tối đa ba tiền nhiệm: chéo trái, thẳng trên và chéo phải. Công thức là năng lượng hiện tại cộng đê nhỏ nhất trong những tiền nhiệm hợp lệ.",
+      "sourceStart": 148.06,
+      "sourceEnd": 162.54,
+      "id": 9,
+      "speechText": "Ở hàng đầu, đê bằng năng lượng vì đường chỉ có một pixel. Ở hàng sau, mỗi ô xét tối đa ba tiền nhiệm: chéo trái, thẳng trên và chéo phải. Công thức là năng lượng hiện tại cộng đê nhỏ nhất trong những tiền nhiệm hợp lệ.",
+      "textSha256": "d3061c36775d047f991b1945b111fe9aa592bc07fa8d1f25e561eea17e9eca81",
+      "start": 117.6,
+      "duration": 12.1,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 11.84,
+      "speechSha256": "0dc01a93549ea487582e6ca90c358742d16fadca87e711a5cf68618cd10e54c6"
+    },
+    {
+      "label": "Original narration paragraph 11",
+      "text": "Ở cột đầu, ta bỏ tiền nhiệm bên trái; cột cuối bỏ phía phải. Chương trình điền từ trái sang phải, trên xuống dưới. Khi tính một ô, hàng trước đã có kết quả để đọc.",
+      "sourceStart": 162.54,
+      "sourceEnd": 173.1,
+      "id": 10,
+      "speechText": "Ở cột đầu, ta bỏ tiền nhiệm bên trái; cột cuối bỏ phía phải. Chương trình điền từ trái sang phải, trên xuống dưới. Khi tính một ô, hàng trước đã có kết quả để đọc.",
+      "textSha256": "5fa47b3c3833376327e65b81bc76489e4c972f2fb1e5236419856ba4ffc066e7",
+      "start": 129.7,
+      "duration": 8.5,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 8.24,
+      "speechSha256": "028c8dadab7316851cdde5694671804eb744ae278b31520558623912b55311b9"
+    },
+    {
+      "label": "Original narration paragraph 12",
+      "text": "Em tiếp tục Bước tiếp đến ô đầu hàng một. Hai tiền nhiệm có chi phí khoảng ba trăm chín mươi sáu phẩy chín và ba trăm tám mươi bốn. Chọn số nhỏ hơn, cộng năng lượng hai trăm chín mươi tám phẩy sáu, ta được sáu trăm tám mươi hai phẩy sáu. Em đọc số làm tròn; chương trình tính bằng giá trị đầy đủ.",
+      "sourceStart": 173.1,
+      "sourceEnd": 192.26,
+      "id": 11,
+      "speechText": "Em tiếp tục Bước tiếp đến ô đầu hàng một. Hai tiền nhiệm có chi phí khoảng ba trăm chín mươi sáu phẩy chín và ba trăm tám mươi bốn. Chọn số nhỏ hơn, cộng năng lượng hai trăm chín mươi tám phẩy sáu, ta được sáu trăm tám mươi hai phẩy sáu. Em đọc số làm tròn; chương trình tính bằng giá trị đầy đủ.",
+      "textSha256": "0452804e5d08f20d8375013ed68bac3e4edf33ff74123e69a286084424511653",
+      "start": 138.2,
+      "duration": 16.166666666666668,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 15.91,
+      "speechSha256": "a78f7e85c60aa63335d16a71f66266a9a32a7ed581d41e0924719eb78f87a607"
+    },
+    {
+      "label": "Original narration paragraph 13",
+      "text": "Em bấm Làm lại, dùng Xem pixel chọn cột hai, hàng hai, rồi bấm Xem DP chọn đường trên ảnh. Chương trình tính mười pixel trước đó, dừng ngay trước ô này. Em bấm Bước tiếp để theo dõi quyết định.",
+      "sourceStart": 192.26,
+      "sourceEnd": 206.18,
+      "id": 12,
+      "speechText": "Em bấm Làm lại, dùng Xem pixel chọn cột hai, hàng hai, rồi bấm Xem đi pi chọn đường trên ảnh. Chương trình tính mười pixel trước đó, dừng ngay trước ô này. Em bấm Bước tiếp để theo dõi quyết định.",
+      "textSha256": "db44566f4bd0ec02299447b69ed3810b45978f87ed20a68ce3fd463a4c82375f",
+      "start": 154.366667,
+      "duration": 11.0,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 10.72,
+      "speechSha256": "ee3cfdf3eb972a05e28179561de47ca817f26823e4b97f156eebb35fdb4b9756"
+    },
+    {
+      "label": "Original narration paragraph 14",
+      "text": "Tiền nhiệm trái có chi phí khoảng năm trăm tám mươi ba. Tiền nhiệm giữa, năm trăm bảy mươi bảy phẩy sáu, nhỏ hơn nên được chọn thay. Tiền nhiệm phải, bốn trăm chín mươi sáu phẩy ba, lại nhỏ hơn. Lựa chọn là cột ba, hàng một. Ta so sánh chi phí cả đường đến tiền nhiệm.",
+      "sourceStart": 206.18,
+      "sourceEnd": 223.22,
+      "id": 13,
+      "speechText": "Tiền nhiệm trái có chi phí khoảng năm trăm tám mươi ba. Tiền nhiệm giữa, năm trăm bảy mươi bảy phẩy sáu, nhỏ hơn nên được chọn thay. Tiền nhiệm phải, bốn trăm chín mươi sáu phẩy ba, lại nhỏ hơn. Lựa chọn là cột ba, hàng một. Ta so sánh chi phí cả đường đến tiền nhiệm.",
+      "textSha256": "5c6bac13c5b49f43b17adbca1fce35a8398e4beaab159c4daa920bbdd7d1d651",
+      "start": 165.366667,
+      "duration": 14.066666666666666,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 13.8,
+      "speechSha256": "0dfebcdf13bb4aedf82b08f5a507dc44e2e58b2c9ca68e261d41a443683442eb"
+    },
+    {
+      "label": "DP write checkpoint 1",
+      "text": "Đến dòng ghi đê, cộng năng lượng khoảng hai trăm linh một, ta được sáu trăm chín mươi bảy phẩy ba.",
+      "sourceStart": 223.22,
+      "sourceEnd": 229.22,
+      "id": 14,
+      "speechText": "Đến dòng ghi đê, cộng năng lượng khoảng hai trăm linh một, ta được sáu trăm chín mươi bảy phẩy ba.",
+      "textSha256": "549212d5a50d9763b12c1ad09958119fd838149228c3ad72284cb5ed91222359",
+      "start": 179.433333,
+      "duration": 4.9,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 4.64,
+      "speechSha256": "ea762269752eb3f0428421b76596f7b2ab8dc092ff5eba5a283f91e30b5feca7"
+    },
+    {
+      "label": "DP write checkpoint 2",
+      "text": "Parent vẫn chưa ghi.",
+      "sourceStart": 229.22,
+      "sourceEnd": 230.92,
+      "id": 15,
+      "speechText": "Parent vẫn chưa ghi.",
+      "textSha256": "3493e037cd0389206aba5936d3b903f2d0a09c08936645acd006efcb7ff8d83b",
+      "start": 184.333333,
+      "duration": 1.4,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 1.12,
+      "speechSha256": "83023ac2cd897c364963458f267ead1139fa5585401731ce25be693dd3cc72aa"
+    },
+    {
+      "label": "DP write checkpoint 3",
+      "text": "Em bấm thêm một bước: parent mới lưu tiền nhiệm cột ba, hàng một để dựng lại đường sau này.",
+      "sourceStart": 230.92,
+      "sourceEnd": 236.76,
+      "id": 16,
+      "speechText": "Em bấm thêm một bước: parent mới lưu tiền nhiệm cột ba, hàng một để dựng lại đường sau này.",
+      "textSha256": "a22898b0441c466cfd29cbc5e0b77faa281f7d82307b2c0afb7772f7d0f6734e",
+      "start": 185.733333,
+      "duration": 4.666666666666667,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 4.4,
+      "speechSha256": "d63d49f834a6bf614cd9bd7acc628dedab95a3563fd49789acc542d763d17dc4"
+    },
+    {
+      "label": "DP write checkpoint 4",
+      "text": "Đường vàng mới đến ô đang xét, chưa phải seam cuối.",
+      "sourceStart": 236.76,
+      "sourceEnd": 240.1,
+      "id": 17,
+      "speechText": "Đường vàng mới đến ô đang xét, chưa phải seam cuối.",
+      "textSha256": "217ceba116c248b673eb9a0b35955659d16ac26953188d1972e338b36542cdaf",
+      "start": 190.4,
+      "duration": 3.066666666666667,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 2.8,
+      "speechSha256": "e1e9c52fa3e4973c16441a9994a4f7bcdcefe2882de2ad268bc6aef554ad87fe"
+    },
+    {
+      "label": "DP write checkpoint 5",
+      "text": "Nếu chi phí hòa, chương trình giữ lựa chọn bên trái nhất.",
+      "sourceStart": 240.1,
+      "sourceEnd": 243.62,
+      "id": 18,
+      "speechText": "Nếu chi phí hòa, chương trình giữ lựa chọn bên trái nhất.",
+      "textSha256": "aa34464dd7e59f963ab7d475fcba51d7747dbe38519198173718a6001056f352",
+      "start": 193.466667,
+      "duration": 3.0,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 2.72,
+      "speechSha256": "80b9ad04ddcb607fb5b11e094cababf88607a6f05a56afa35390cc070b51804f"
+    },
+    {
+      "label": "Original narration paragraph 16",
+      "text": "Bản trước từng hiện biến quá sớm, gộp ghi đê với parent. Em yêu cầu mã, biến và bảng phản ánh thao tác vừa chạy. AI thêm điểm dừng trong lõi, sửa thời điểm hiện dữ liệu. Em preview từng bước; kiểm thử đối chiếu thứ tự. Kết quả vừa thấy là đê được ghi trước parent.",
+      "sourceStart": 243.62,
+      "sourceEnd": 262.02,
+      "id": 19,
+      "speechText": "Bản trước từng hiện biến quá sớm, gộp ghi đê với parent. Em yêu cầu mã, biến và bảng phản ánh thao tác vừa chạy. AI thêm điểm dừng trong lõi, sửa thời điểm hiện dữ liệu. Em preview từng bước; kiểm thử đối chiếu thứ tự. Kết quả vừa thấy là đê được ghi trước parent.",
+      "textSha256": "50642228d1baa3782aa45dc0a20a33303719349853dc8da2a0e973b730b916f5",
+      "start": 196.466667,
+      "duration": 14.566666666666666,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 14.29,
+      "speechSha256": "f0bec7acd3fdd6940db0d6a3d982b49a7886c9450be90ee979466e6947dfc128"
+    },
+    {
+      "label": "Original narration paragraph 17",
+      "text": "Vì sao đây là quy hoạch động? Nhiều ô dùng lại kết quả hàng trước: các bài toán con gối nhau. Nếu đường đến tiền nhiệm chưa tối ưu, thay bằng đường rẻ hơn cùng tới đó sẽ giảm tổng chi phí. Đó là cấu trúc con tối ưu. Vì vậy, ta chỉ cần lưu lời giải tốt nhất đến mỗi ô.",
+      "sourceStart": 262.02,
+      "sourceEnd": 279.4,
+      "id": 20,
+      "speechText": "Vì sao đây là quy hoạch động? Nhiều ô dùng lại kết quả hàng trước: các bài toán con gối nhau. Nếu đường đến tiền nhiệm chưa tối ưu, thay bằng đường rẻ hơn cùng tới đó sẽ giảm tổng chi phí. Đó là cấu trúc con tối ưu. Vì vậy, ta chỉ cần lưu lời giải tốt nhất đến mỗi ô.",
+      "textSha256": "5e4abc8efdc260963b26a55fca9b8fdc61eb649473d14540b52989d245bed689",
+      "start": 211.033333,
+      "duration": 14.6,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 14.32,
+      "speechSha256": "1f4d5ade1b590c83a6f89ecceff5ed740ba992e5e04c7e768fb6473354758cbc"
+    },
+    {
+      "label": "Original narration paragraph 18",
+      "text": "Số đường vét cạn có thể tăng theo hàm mũ. Lõi DP tính mỗi ô một lần, xét tối đa ba tiền nhiệm. Thời gian và bộ nhớ tỷ lệ với số pixel. Phần vẽ trên giao diện có chi phí riêng.",
+      "sourceStart": 279.4,
+      "sourceEnd": 291.78,
+      "id": 21,
+      "speechText": "Số đường vét cạn có thể tăng theo hàm mũ. Lõi đi pi tính mỗi ô một lần, xét tối đa ba tiền nhiệm. Thời gian và bộ nhớ tỷ lệ với số pixel. Phần vẽ trên giao diện có chi phí riêng.",
+      "textSha256": "6695f91d5b904025079e61e3e0008d4ce03698038926b625a572c60463f1ff3f",
+      "start": 225.633333,
+      "duration": 10.2,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 9.92,
+      "speechSha256": "bce6dd3eb6fd916fbecf0d0ccf426eb23f069c836ba5aa7eadca4f1e1b78f31a"
+    },
+    {
+      "label": "Original narration paragraph 19",
+      "text": "Em bấm Chạy lượt này, thử Tạm dừng lượt này, rồi chạy tiếp ở mức nhanh. Trạng thái vẫn tiếp tục; chỉ thao tác cuối mỗi nhịp được hiển thị.",
+      "sourceStart": 291.78,
+      "sourceEnd": 301.1,
+      "id": 22,
+      "speechText": "Em bấm Chạy lượt này, thử Tạm dừng lượt này, rồi chạy tiếp ở mức nhanh. Trạng thái vẫn tiếp tục; chỉ thao tác cuối mỗi nhịp được hiển thị.",
+      "textSha256": "c1a15b4ad7bc6c26777251b27a847749ff5b80def0e39731555f18a809ddaa49",
+      "start": 235.833333,
+      "duration": 7.233333333333333,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 6.96,
+      "speechSha256": "16413d752ed40272da7632f550513932618de11434d4d5c6801c3a5d50e1b57e"
+    },
+    {
+      "label": "Endpoint and backtracking 1",
+      "text": "Khi bảng đã điền xong, chi phí nhỏ nhất ở hàng cuối thuộc cột một: khoảng một nghìn hai trăm năm mươi lăm phẩy ba.",
+      "sourceStart": 301.1,
+      "sourceEnd": 307.78,
+      "id": 23,
+      "speechText": "Khi bảng đã điền xong, chi phí nhỏ nhất ở hàng cuối thuộc cột một: khoảng một nghìn hai trăm năm mươi lăm phẩy ba.",
+      "textSha256": "6f01220fdd4b3adaa5129a1b34de856da4875559c7416c966598c7b43cd9f46a",
+      "start": 243.066667,
+      "duration": 5.533333333333333,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 5.28,
+      "speechSha256": "1668519f3f9cb387033592b96b47104248564f63718f2d52f49beb7ecc10b1cc"
+    },
+    {
+      "label": "Endpoint and backtracking 2",
+      "text": "Truy vết ngược, hay backtracking, đọc parent qua các cột hai, hai, ba, ba.",
+      "sourceStart": 307.78,
+      "sourceEnd": 313.86,
+      "id": 24,
+      "speechText": "Truy vết ngược, hay backtracking, đọc parent qua các cột hai, hai, ba, ba.",
+      "textSha256": "6b3e14fe6d4975bb732bc33c34f53f2fc9d85c2af13a0c6fa70c824bcf2ccd8d",
+      "start": 248.6,
+      "duration": 3.8666666666666667,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 3.6,
+      "speechSha256": "963ce5994b7637b46071642cdab724d62ef777d2d26c8e5d053de07cfa7c7fca"
+    },
+    {
+      "label": "Endpoint and backtracking 3",
+      "text": "Từ trên xuống, seam đi qua cột ba, ba, hai, hai, một.",
+      "sourceStart": 313.86,
+      "sourceEnd": 318.26,
+      "id": 25,
+      "speechText": "Từ trên xuống, seam đi qua cột ba, ba, hai, hai, một.",
+      "textSha256": "a13d80370eecbc7f22327c66ac7994121b60ec301a3c7d3803b792b13eb49e46",
+      "start": 252.466667,
+      "duration": 3.1333333333333333,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 2.88,
+      "speechSha256": "a1e4d02963dffd2aff545cce8bc2216c810c185fdc9a73e2be503c1ee615b216"
+    },
+    {
+      "label": "Endpoint and backtracking 4",
+      "text": "Chi phí tới mỗi ô đã tối ưu, điểm cuối lại nhỏ nhất, nên đường này tối ưu trên ảnh hiện tại.",
+      "sourceStart": 318.26,
+      "sourceEnd": 324.4,
+      "id": 26,
+      "speechText": "Chi phí tới mỗi ô đã tối ưu, điểm cuối lại nhỏ nhất, nên đường này tối ưu trên ảnh hiện tại.",
+      "textSha256": "0a66e9adcb597dc9533ee7b69cbe4d6879fb732de03bf40909e84f87e2c3ae5d",
+      "start": 255.6,
+      "duration": 4.833333333333333,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 4.56,
+      "speechSha256": "34852f9c9ce2063c8fb14dc6842ca0b0d8f0db7a9878c5f0e4299294e244d955"
+    },
+    {
+      "label": "Original narration paragraph 21",
+      "text": "Em bấm Xóa một seam. Ảnh bốn cột còn ba cột, chiều cao giữ nguyên; vùng bảo vệ, hay mask, cũng cập nhật. Láng giềng đổi nên phải tính lại năng lượng và DP. Trước khi dùng ảnh thật, em thử thêm hướng ngang và mask.",
+      "sourceStart": 324.4,
+      "sourceEnd": 338.8,
+      "id": 27,
+      "speechText": "Em bấm Xóa một seam. Ảnh bốn cột còn ba cột, chiều cao giữ nguyên; vùng bảo vệ, hay mask, cũng cập nhật. Láng giềng đổi nên phải tính lại năng lượng và đi pi. Trước khi dùng ảnh thật, em thử thêm hướng ngang và mask.",
+      "textSha256": "22035cbd3e4f1f4799b984daea50544179e3ea0061f626dd5459ad47f200a7bc",
+      "start": 260.433333,
+      "duration": 11.466666666666667,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 11.2,
+      "speechSha256": "1c9e698196e001eeb99f645093e7c7f579aa2675f240f5adda4871c36fb5c225"
+    },
+    {
+      "label": "Original narration paragraph 22",
+      "text": "Em bấm Reset ảnh gốc: xóa mask và lịch sử, rồi chọn DP ngang và Xem một seam. Mỗi cột lấy một pixel; xóa làm giảm chiều cao. Lõi đổi vai trò hàng, cột, nhưng hiển thị tọa độ ảnh.",
+      "sourceStart": 338.8,
+      "sourceEnd": 352.72,
+      "id": 28,
+      "speechText": "Em bấm Reset ảnh gốc: xóa mask và lịch sử, rồi chọn đi pi ngang và Xem một seam. Mỗi cột lấy một pixel; xóa làm giảm chiều cao. Lõi đổi vai trò hàng, cột, nhưng hiển thị tọa độ ảnh.",
+      "textSha256": "0f4fece2e24367ca2ef1e02d5797904b0fdfd432d80584989fd4a1874aca6771",
+      "start": 271.9,
+      "duration": 11.633333333333333,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 11.36,
+      "speechSha256": "75bdb5b85569a59b3c181c52a7ec8afd12c8442b51deb1f1a5bde171da9e4d27"
+    },
+    {
+      "label": "Brush and eraser 1",
+      "text": "Đây là thao tác tạo và xóa vùng bảo vệ trực tiếp trên ảnh, không dùng nút đặt mask sẵn. Em nạp ảnh bốn cột, năm hàng, chọn hướng dọc và đặt cỡ cọ một pixel. Màu hồng sẽ cho biết vùng đang được bảo vệ.",
+      "sourceMedia": ".work/brush_eraser_video/tool-01.mp4",
+      "id": 29,
+      "speechText": "Đây là thao tác tạo và xóa vùng bảo vệ trực tiếp trên ảnh, không dùng nút đặt mask sẵn. Em nạp ảnh bốn cột, năm hàng, chọn hướng dọc và đặt cỡ cọ một pixel. Màu hồng sẽ cho biết vùng đang được bảo vệ.",
+      "textSha256": "b82986aa9239a835b0a6a4e514d2c5b95aa4d8b88fdca85f5dba31f3bcbcd228",
+      "sourceStart": 0,
+      "sourceEnd": 11.6,
+      "sourceMediaSha256": "9261f09fe139019a2fead7f06de6ec6e8d69b9426efce7a0263b7a4829467315",
+      "start": 283.533333,
+      "duration": 11.466666666666667,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 11.2,
+      "speechSha256": "a5f269baccddf3fff880644c157ee415dc679a2d6bf31e67bd61fb06fcdda26e"
+    },
+    {
+      "label": "Brush and eraser 2",
+      "text": "Em bấm Cọ vẽ, giữ chuột và kéo qua hai pixel ở cột một và cột hai của hàng hai. Khi thả chuột, vùng màu hồng được lưu vào mask. Hai pixel này đã được bảo vệ; dữ liệu màu của ảnh vẫn giữ nguyên.",
+      "sourceMedia": ".work/brush_eraser_video/tool-02.mp4",
+      "id": 30,
+      "speechText": "Em bấm Cọ vẽ, giữ chuột và kéo qua hai pixel ở cột một và cột hai của hàng hai. Khi thả chuột, vùng màu hồng được lưu vào mask. Hai pixel này đã được bảo vệ; dữ liệu màu của ảnh vẫn giữ nguyên.",
+      "textSha256": "1918fa22f18fe0151c606cbd7dddc280a4839852225bccdddbb0489f668c67f1",
+      "sourceStart": 0,
+      "sourceEnd": 10.766667,
+      "sourceMediaSha256": "df4e9e532eaa04c269539e912c6ffb1e0e671d2ca8db80b74f8086766828ff01",
+      "start": 295.0,
+      "duration": 10.666666666666666,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 10.4,
+      "speechSha256": "66e24c0197f001d0da80fb46917dd0236ac422ec7b80254eaf11de951d55573b"
+    },
+    {
+      "label": "Brush and eraser 3",
+      "text": "Em bấm Xem một seam. Quy hoạch động chạy lại với vùng vừa tô bằng cọ. Đường vàng đi qua cột không ở hàng hai và tránh cả hai pixel màu hồng. Ảnh vẫn có bốn cột, năm hàng; xem seam chưa xóa điểm ảnh.",
+      "sourceMedia": ".work/brush_eraser_video/tool-03.mp4",
+      "id": 31,
+      "speechText": "Em bấm Xem một seam. Quy hoạch động chạy lại với vùng vừa tô bằng cọ. Đường vàng đi qua cột không ở hàng hai và tránh cả hai pixel màu hồng. Ảnh vẫn có bốn cột, năm hàng; xem seam chưa xóa điểm ảnh.",
+      "textSha256": "6ad73ef701244e720e233cf15f6efed5ab093c92625ba72dae199870071a20c6",
+      "sourceStart": 0,
+      "sourceEnd": 10.966667,
+      "sourceMediaSha256": "33b81fc24542e57b579534e430e104f71bb13afc583fad139dc9e88bf2701068",
+      "start": 305.666667,
+      "duration": 10.833333333333334,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 10.56,
+      "speechSha256": "7c91b24a4c0252a80f8a5d902903622d4c519dbb7b3dfd88c3201cae601eb220"
+    },
+    {
+      "label": "Brush and eraser 4",
+      "text": "Bây giờ em bấm Tẩy và kéo trên pixel ở cột hai, hàng hai. Màu hồng tại pixel đó biến mất vì mask đã được gỡ. Pixel ở cột một vẫn được bảo vệ. Tẩy chỉ gỡ vùng bảo vệ nơi con trỏ đi qua, không xóa pixel và không sửa màu ảnh.",
+      "sourceMedia": ".work/brush_eraser_video/tool-04.mp4",
+      "id": 32,
+      "speechText": "Bây giờ em bấm Tẩy và kéo trên pixel ở cột hai, hàng hai. Màu hồng tại pixel đó biến mất vì mask đã được gỡ. Pixel ở cột một vẫn được bảo vệ. Tẩy chỉ gỡ vùng bảo vệ nơi con trỏ đi qua, không xóa pixel và không sửa màu ảnh.",
+      "textSha256": "7fe0bb1e540c055a0a7cd5e59bb3750ef5d06a9277fa17ca7482c8eeaa463546",
+      "sourceStart": 0,
+      "sourceEnd": 12.766667,
+      "sourceMediaSha256": "1ea3cd2e7543d59b79e6e39b81434c3a3176976fcd153707605c3057951e8289",
+      "start": 316.5,
+      "duration": 12.6,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 12.32,
+      "speechSha256": "0b4bc8f98a43de92aa5d2c26bf498d5e663d7e19a5f319b5a3c2575a2dc61504"
+    },
+    {
+      "label": "Brush and eraser 5",
+      "text": "Em bấm Xem một seam lần nữa. Pixel ở cột hai, hàng hai đã được mở lại, nên seam đi qua pixel này như đường ban đầu. Tổng chi phí trở về khoảng một nghìn hai trăm năm mươi lăm phẩy ba. Phần bảo vệ còn lại ở cột một vẫn được tôn trọng.",
+      "sourceMedia": ".work/brush_eraser_video/tool-05.mp4",
+      "id": 33,
+      "speechText": "Em bấm Xem một seam lần nữa. Pixel ở cột hai, hàng hai đã được mở lại, nên seam đi qua pixel này như đường ban đầu. Tổng chi phí trở về khoảng một nghìn hai trăm năm mươi lăm phẩy ba. Phần bảo vệ còn lại ở cột một vẫn được tôn trọng.",
+      "textSha256": "37f4b8a94e78b8141939319214ad58b7dfdc68cbae200b332b77196814a3d6c4",
+      "sourceStart": 0,
+      "sourceEnd": 12.833333,
+      "sourceMediaSha256": "6f78a11634b34983019da6c55ef9c56f9c9fedbee94bcdee8e15520171618f50",
+      "start": 329.1,
+      "duration": 12.733333333333333,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 12.48,
+      "speechSha256": "812d685486c56674bf9a1b0bf6a8aba8577b33b8d1360a599ced6b8abb69f78c"
+    },
+    {
+      "label": "Brush and eraser 6",
+      "text": "Cuối cùng, em bấm Xóa mask để gỡ toàn bộ vùng bảo vệ còn lại. Tẩy dùng khi chỉ muốn sửa một phần vùng đã tô; Xóa mask dùng khi muốn bỏ tất cả. Trong cả hai thao tác, ảnh nguồn vẫn giữ nguyên màu và kích thước.",
+      "sourceMedia": ".work/brush_eraser_video/tool-06.mp4",
+      "id": 34,
+      "speechText": "Cuối cùng, em bấm Xóa mask để gỡ toàn bộ vùng bảo vệ còn lại. Tẩy dùng khi chỉ muốn sửa một phần vùng đã tô; Xóa mask dùng khi muốn bỏ tất cả. Trong cả hai thao tác, ảnh nguồn vẫn giữ nguyên màu và kích thước.",
+      "textSha256": "e70e894f131558e0bb141b241e7d2a6918b39f4bee90bc0d379dc10c80de860c",
+      "sourceStart": 0,
+      "sourceEnd": 11.633333,
+      "sourceMediaSha256": "bccfe5573297185c31699f9ac04e411c42cd672f76480c3747a4c491295b1840",
+      "start": 341.833333,
+      "duration": 11.466666666666667,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 11.2,
+      "speechSha256": "64a4b3a6be63b3a899216cee2e2b8e47fe307cad9ee85c3ecd10ce3608f95fe8"
+    },
+    {
+      "label": "Original narration paragraph 24",
+      "text": "Cọ từng làm vùng DP cập nhật liên tục. AI tách nét đang vẽ, kết thúc nét mới tạo phiên tính; giữ chiều cao khung thông tin ổn định. Em thử lại, đối chiếu với QA.",
+      "sourceStart": 374.74,
+      "sourceEnd": 385.92,
+      "id": 35,
+      "speechText": "Cọ từng làm vùng đi pi cập nhật liên tục. AI tách nét đang vẽ, kết thúc nét mới tạo phiên tính; giữ chiều cao khung thông tin ổn định. Em thử lại, đối chiếu với QA.",
+      "textSha256": "97ea2c91c1fde93c5672865c538e336821b12631bb4ba26fc945793613afd539",
+      "start": 353.3,
+      "duration": 9.133333333333333,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 8.88,
+      "speechSha256": "388a97a1ceb17f9a30e93c4ffdd94f3023c6d4f93b21bfb4606f8219cbf9f6fb"
+    },
+    {
+      "label": "Protection explanation 1",
+      "text": "Em mở ví dụ bảo vệ điểm ảnh để đối chiếu cùng một ảnh trước và sau khi đặt mask. Ảnh ví dụ có bốn cột, năm hàng. Trước hết, em chạy khi chưa bảo vệ. Seam từ trên xuống đi qua các cột ba, ba, hai, hai, một; tổng năng lượng khoảng một nghìn hai trăm năm mươi lăm phẩy ba. Đường này đi qua pixel ở cột hai, hàng hai.",
+      "still": ".work/protection_video/00.png",
+      "id": 36,
+      "speechText": "Em mở ví dụ bảo vệ điểm ảnh để đối chiếu cùng một ảnh trước và sau khi đặt mask. Ảnh ví dụ có bốn cột, năm hàng. Trước hết, em chạy khi chưa bảo vệ. Seam từ trên xuống đi qua các cột ba, ba, hai, hai, một; tổng năng lượng khoảng một nghìn hai trăm năm mươi lăm phẩy ba. Đường này đi qua pixel ở cột hai, hàng hai.",
+      "textSha256": "ada651211e4fd0d26b9660bb72d9d624c8d00116e6114975792204700d99092d",
+      "start": 362.433333,
+      "duration": 16.466666666666665,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 16.21,
+      "speechSha256": "9f4c1f5deb6a172e8b0b22a6d24910d329de7919b5860d7c6ba1c3ba36905566"
+    },
+    {
+      "label": "Protection explanation 2",
+      "text": "Bây giờ em bảo vệ đúng pixel ở cột hai, hàng hai và chạy lại. Màu nguồn của ảnh vẫn giữ nguyên, chỉ mask thay đổi. Đường seam mới đi qua các cột hai, một, không, không, một và tránh pixel đã bảo vệ. Tổng chi phí tăng lên khoảng một nghìn ba trăm linh năm phẩy hai. Đây là seam tối ưu trong những đường còn hợp lệ sau khi thêm ràng buộc.",
+      "still": ".work/protection_video/01.png",
+      "id": 37,
+      "speechText": "Bây giờ em bảo vệ đúng pixel ở cột hai, hàng hai và chạy lại. Màu nguồn của ảnh vẫn giữ nguyên, chỉ mask thay đổi. Đường seam mới đi qua các cột hai, một, không, không, một và tránh pixel đã bảo vệ. Tổng chi phí tăng lên khoảng một nghìn ba trăm linh năm phẩy hai. Đây là seam tối ưu trong những đường còn hợp lệ sau khi thêm ràng buộc.",
+      "textSha256": "135848a733c410fa8e4632d80d02561c6ce8bc849e249c147b57ddc7bd606f40",
+      "start": 378.9,
+      "duration": 17.1,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 16.82,
+      "speechSha256": "ef00bb7c779753c3a69946d70244cec57a1355e5fd86716ac4482828b9eeac99"
+    },
+    {
+      "label": "Protection explanation 3",
+      "text": "Trong bảng quy hoạch động, ô được bảo vệ có chi phí đê bằng vô cùng. Năng lượng riêng của pixel vẫn khoảng hai trăm linh một. Như vậy, mask không sửa màu nguồn và không làm năng lượng biến mất; nó loại pixel này khỏi đường đi. Các ô phía sau chỉ xét những tiền nhiệm có đường hợp lệ.",
+      "still": ".work/protection_video/02.png",
+      "id": 38,
+      "speechText": "Trong bảng quy hoạch động, ô được bảo vệ có chi phí đê bằng vô cùng. Năng lượng riêng của pixel vẫn khoảng hai trăm linh một. Như vậy, mask không sửa màu nguồn và không làm năng lượng biến mất; nó loại pixel này khỏi đường đi. Các ô phía sau chỉ xét những tiền nhiệm có đường hợp lệ.",
+      "textSha256": "b2a542a8366b559e4438acf84dccf5b4d83ccb315c4f989a20dab0d00787f404",
+      "start": 396.0,
+      "duration": 14.8,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 14.53,
+      "speechSha256": "2ca435fe27b3db833bf84f81cf8715ae40805a34afcc907f09136c865f23250f"
+    },
+    {
+      "label": "Protection explanation 4",
+      "text": "Em chọn xóa seam có bảo vệ. Chiều rộng giảm từ bốn xuống ba, chiều cao vẫn là năm. Pixel được bảo vệ không bị xóa; nó chuyển từ cột hai sang cột một, vẫn ở hàng hai, vì một pixel bên trái đã bị loại. Chương trình đối chiếu dữ liệu màu và mask thật của ảnh mới với ảnh nguồn. Thông báo xác nhận cho thấy màu đỏ hai mươi ba, lục bốn mươi ba, lam hai mươi và alpha hai trăm năm mươi lăm được giữ nguyên.",
+      "still": ".work/protection_video/03.png",
+      "id": 39,
+      "speechText": "Em chọn xóa seam có bảo vệ. Chiều rộng giảm từ bốn xuống ba, chiều cao vẫn là năm. Pixel được bảo vệ không bị xóa; nó chuyển từ cột hai sang cột một, vẫn ở hàng hai, vì một pixel bên trái đã bị loại. Chương trình đối chiếu dữ liệu màu và mask thật của ảnh mới với ảnh nguồn. Thông báo xác nhận cho thấy màu đỏ hai mươi ba, lục bốn mươi ba, lam hai mươi và alpha hai trăm năm mươi lăm được giữ nguyên.",
+      "textSha256": "bc4c77c6492bb83ddfbfd3d2d97cf304076d9b36b485296534e9b585907a7ae9",
+      "start": 410.8,
+      "duration": 20.866666666666667,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 20.6,
+      "speechSha256": "9e52e92b7c1349f3747a01ceb18a5342d27aeb65f159e7e210713f6bd5271a01"
+    },
+    {
+      "label": "Protection explanation 5",
+      "text": "Tiếp theo, em bảo vệ cả hàng hai. Mọi seam dọc từ trên xuống dưới đều phải đi qua hàng này, nên không còn đường hợp lệ. Chương trình báo không có seam và giữ ảnh bốn nhân năm. Nó không bỏ qua vùng bảo vệ để cố thu nhỏ ảnh.",
+      "still": ".work/protection_video/04.png",
+      "id": 40,
+      "speechText": "Tiếp theo, em bảo vệ cả hàng hai. Mọi seam dọc từ trên xuống dưới đều phải đi qua hàng này, nên không còn đường hợp lệ. Chương trình báo không có seam và giữ ảnh bốn nhân năm. Nó không bỏ qua vùng bảo vệ để cố thu nhỏ ảnh.",
+      "textSha256": "5634fdef94978bc80abb0144555e477425d79dd369cf99f2ca90c7744a2d3c68",
+      "start": 431.666667,
+      "duration": 12.2,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 11.92,
+      "speechSha256": "06b7064ee4208d19ef9d42d92a74dd26ddded03da10b8d599f12c8f2c4a6d3e6"
+    },
+    {
+      "label": "Protection explanation 6",
+      "text": "Bảng đê cho thấy toàn bộ hàng được bảo vệ và các ô không còn đường đi phía sau đều mang giá trị vô cùng. Khi dùng ảnh riêng, người dùng có thể tô bằng cọ, xóa bằng tẩy rồi chạy lại. Tắt lớp hiển thị mask chỉ ẩn màu phủ, không gỡ bảo vệ. Các hình trong đoạn này là checkpoint thật, được giữ trên màn hình để đối chiếu từng kết quả.",
+      "still": ".work/protection_video/05.png",
+      "id": 41,
+      "speechText": "Bảng đê cho thấy toàn bộ hàng được bảo vệ và các ô không còn đường đi phía sau đều mang giá trị vô cùng. Khi dùng ảnh riêng, người dùng có thể tô bằng cọ, xóa bằng tẩy rồi chạy lại. Tắt lớp hiển thị mask chỉ ẩn màu phủ, không gỡ bảo vệ. Các hình trong đoạn này là checkpoint thật, được giữ trên màn hình để đối chiếu từng kết quả.",
+      "textSha256": "845f3a8a31ccbec8ee2d14d0f9fdf64e16c6fe4b07f77532e38a074f23123014",
+      "start": 443.866667,
+      "duration": 17.066666666666666,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 16.79,
+      "speechSha256": "a361c4185c8d0c659b6e9fab0f14316bcd03a602b737772f16973d9cba1b304f"
+    },
+    {
+      "label": "Original narration paragraph 25",
+      "text": "Em bấm Chọn từ máy, mở ảnh thử số một: người trên mũi thuyền, phía sau là nước và vách núi. Ảnh được chuẩn bị về sáu trăm bốn mươi nhân bốn trăm hai mươi sáu. Năng lượng sẵn sàng, DP chưa điền.",
+      "sourceStart": 385.92,
+      "sourceEnd": 398.68,
+      "id": 42,
+      "speechText": "Em bấm Chọn từ máy, mở ảnh thử số một: người trên mũi thuyền, phía sau là nước và vách núi. Ảnh được chuẩn bị về sáu trăm bốn mươi nhân bốn trăm hai mươi sáu. Năng lượng sẵn sàng, đi pi chưa điền.",
+      "textSha256": "e93ced63934f5a9618a54905e7e990ebb7c951efa2396715359bf056bc47e3ed",
+      "start": 460.933333,
+      "duration": 10.5,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 10.24,
+      "speechSha256": "b7f59bbed4b2deb5f7e108f8f741ac59fc223b531b21c861a8832e745ff785a2"
+    },
+    {
+      "label": "Original narration paragraph 26",
+      "text": "Em bấm Xem một seam. Đường đầu nằm gần mép phải, tổng khoảng bốn nghìn sáu trăm bốn mươi ba phẩy bốn. Mỗi hàng một pixel, tức bốn trăm hai mươi sáu pixel. Xóa một seam đưa chiều rộng xuống sáu trăm ba mươi chín.",
+      "sourceStart": 398.68,
+      "sourceEnd": 411.7,
+      "id": 43,
+      "speechText": "Em bấm Xem một seam. Đường đầu nằm gần mép phải, tổng khoảng bốn nghìn sáu trăm bốn mươi ba phẩy bốn. Mỗi hàng một pixel, tức bốn trăm hai mươi sáu pixel. Xóa một seam đưa chiều rộng xuống sáu trăm ba mươi chín.",
+      "textSha256": "24aee7625a21bc0eb7f354257822eeca8d5b5ccd60fb18e5bb33bcc97df67cc5",
+      "start": 471.433333,
+      "duration": 10.733333333333333,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 10.48,
+      "speechSha256": "5f06e48d4e6da305f7efbef63b57617e30d2263782981c1919153c7f33c92b1f"
+    },
+    {
+      "label": "Original narration paragraph 27",
+      "text": "Em đặt rộng đích năm trăm mười hai, bấm Thu nhỏ đến đích, thử Tạm dừng rồi Tiếp tục. Chiều cao giữ nguyên. Đợt này xóa một trăm hai mươi bảy seam; cộng seam trước là một trăm hai mươi tám. Mỗi lượt tính năng lượng, DP và truy vết trên ảnh mới. Hủy giữ ảnh đã xử lý.",
+      "sourceStart": 411.7,
+      "sourceEnd": 429.0,
+      "id": 44,
+      "speechText": "Em đặt rộng đích năm trăm mười hai, bấm Thu nhỏ đến đích, thử Tạm dừng rồi Tiếp tục. Chiều cao giữ nguyên. Đợt này xóa một trăm hai mươi bảy seam; cộng seam trước là một trăm hai mươi tám. Mỗi lượt tính năng lượng, đi pi và truy vết trên ảnh mới. Hủy giữ ảnh đã xử lý.",
+      "textSha256": "475f6dad6343dcda146039cb36c03500ddf599fe888185507d142c7d8930f911",
+      "start": 482.166667,
+      "duration": 13.866666666666667,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 13.6,
+      "speechSha256": "b0139ee40e2cf43cbb3608b757970dfbbbe8745557ec23d8bc8fff315d94a805"
+    },
+    {
+      "label": "Original narration paragraph 28",
+      "text": "Bản đầu chưa thể hiện rõ việc chạy lại. Em yêu cầu hiện từng chu trình cùng kích thước. AI sửa luồng và lịch sử; em preview giảm liên tiếp. Em mở Lịch sử xóa seam, rồi Tải PNG. Sau đổi bố cục, chức năng từng thiếu; em yêu cầu khôi phục và thử lại.",
+      "sourceStart": 429.0,
+      "sourceEnd": 444.0,
+      "id": 45,
+      "speechText": "Bản đầu chưa thể hiện rõ việc chạy lại. Em yêu cầu hiện từng chu trình cùng kích thước. AI sửa luồng và lịch sử; em preview giảm liên tiếp. Em mở Lịch sử xóa seam, rồi Tải PNG. Sau đổi bố cục, chức năng từng thiếu; em yêu cầu khôi phục và thử lại.",
+      "textSha256": "d505dea883e17bf846cf52cffc3091196bb939c0bea576548ab49765a3711b5f",
+      "start": 496.033333,
+      "duration": 13.766666666666667,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 13.5,
+      "speechSha256": "b71abfbabc4d98379a92288b49f3caf34f1185b6beec1d7d2fb61e293d8613cf"
+    },
+    {
+      "label": "Original narration paragraph 29",
+      "text": "Em mở bảng so sánh. Co ảnh nén đều cả người và thuyền; cắt giữa giữ tỷ lệ nhưng bỏ hai mép. Ở bản Seam Carving, người và thuyền không bị nén đều như vậy, còn nền đã đổi hình dạng. Đây là quan sát trên ảnh này, chưa phải đánh giá chất lượng định lượng.",
+      "sourceStart": 444.0,
+      "sourceEnd": 461.24,
+      "id": 46,
+      "speechText": "Em mở bảng so sánh. Co ảnh nén đều cả người và thuyền; cắt giữa giữ tỷ lệ nhưng bỏ hai mép. Ở bản Seam Carving, người và thuyền không bị nén đều như vậy, còn nền đã đổi hình dạng. Đây là quan sát trên ảnh này, chưa phải đánh giá chất lượng định lượng.",
+      "textSha256": "ed03fde64e9b6ad9ec4d1e1be07cfaec981d9f5e13d6cc693b6a1dea81f3a384",
+      "start": 509.8,
+      "duration": 13.7,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 13.44,
+      "speechSha256": "ea2a60af95ec4632a762d41005c0035db468d761624ba0a63b57cba57d1011c9"
+    },
+    {
+      "label": "Original narration paragraph 30",
+      "text": "Bộ thử nghiệm trước có hai mươi sáu đầu vào: ca thường, biên, lớn, mask, dữ liệu sai. Ca nhỏ đối chiếu vét cạn Python; ca lớn dùng cài đặt riêng. Hồ sơ sáu tháng mười ghi chín mươi bảy phép kiểm tra dữ liệu, ba mươi bảy kiểm thử đơn vị, ba mươi ba ca giao diện đạt. Ảnh thật vừa dùng là ca bổ sung.",
+      "sourceStart": 461.24,
+      "sourceEnd": 480.74,
+      "id": 47,
+      "speechText": "Bộ thử nghiệm trước có hai mươi sáu đầu vào: ca thường, biên, lớn, mask, dữ liệu sai. Ca nhỏ đối chiếu vét cạn Python; ca lớn dùng cài đặt riêng. Hồ sơ sáu tháng mười ghi chín mươi bảy phép kiểm tra dữ liệu, ba mươi bảy kiểm thử đơn vị, ba mươi ba ca giao diện đạt. Ảnh thật vừa dùng là ca bổ sung.",
+      "textSha256": "88c5e125c96a26c8ff97355198bd70c4a401ff280202845b083991900ad20c4c",
+      "start": 523.5,
+      "duration": 16.233333333333334,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 15.97,
+      "speechSha256": "34bc5deff8376e85e847bd8f7f5675f48eb39d25d21b9249ea62f21e13565e26"
+    },
+    {
+      "label": "Original narration paragraph 31",
+      "text": "DP tối ưu một seam hiện tại, chưa bảo đảm chuỗi xóa tối ưu. Một ảnh thật cũng chưa đủ đánh giá chất lượng trên mọi ảnh. Nên thử thêm nhiều dạng ảnh và đánh giá người xem có hiểu quyết định không. Sau đây em xin kết thúc phần trình bày, em cảm ơn cô đã lắng nghe và hỗ trợ.",
+      "sourceStart": 480.74,
+      "sourceEnd": 496.6,
+      "id": 48,
+      "speechText": "đi pi tối ưu một seam hiện tại, chưa bảo đảm chuỗi xóa tối ưu. Một ảnh thật cũng chưa đủ đánh giá chất lượng trên mọi ảnh. Nên thử thêm nhiều dạng ảnh và đánh giá người xem có hiểu quyết định không. Sau đây em xin kết thúc phần trình bày, em cảm ơn cô đã lắng nghe và hỗ trợ.",
+      "textSha256": "0533dbc36cf202c17bdd0e8099829c85e2a15cffb51290b6e478cef42482f53d",
+      "start": 539.733333,
+      "duration": 14.066666666666666,
+      "voice": "VieNeu v3 Turbo — Hải Đăng",
+      "speechDuration": 13.81,
+      "speechSha256": "18ae8ffacf754d3bfca8298e7872ffb01b2dc9d14bf666619678de8e09c74506"
+    }
+  ],
+  "videoSha256": "101a7b8fda90545d72fea7f1b7bee6b47dcec3815d640b56187350bc9540942c",
+  "audioSha256": "a5db2b0feeeafaec8490b003f95990ad816c2da0c97e33c1dce43286fa364764",
+  "audioSourceCorrelation": {
+    "method": "8000 Hz PCM; up to 3 s waveform per block, search ±200 ms",
+    "status": "PASS",
+    "blocksChecked": 49,
+    "minimumCorrelation": 0.948343813419342,
+    "maximumAbsOffsetSeconds": 0.121,
+    "checks": [
+      {
+        "id": 0,
+        "correlation": 0.9879223108291626,
+        "audioOffsetSeconds": 0.02325
+      },
+      {
+        "id": 1,
+        "correlation": 0.9764822125434875,
+        "audioOffsetSeconds": 0.0375
+      },
+      {
+        "id": 2,
+        "correlation": 0.9550127983093262,
+        "audioOffsetSeconds": 0.04875
+      },
+      {
+        "id": 3,
+        "correlation": 0.9981261491775513,
+        "audioOffsetSeconds": 0.056
+      },
+      {
+        "id": 4,
+        "correlation": 0.9563162922859192,
+        "audioOffsetSeconds": 0.06425
+      },
+      {
+        "id": 5,
+        "correlation": 0.9786826968193054,
+        "audioOffsetSeconds": 0.065625
+      },
+      {
+        "id": 6,
+        "correlation": 0.9923802614212036,
+        "audioOffsetSeconds": 0.085375
+      },
+      {
+        "id": 7,
+        "correlation": 0.9917411208152771,
+        "audioOffsetSeconds": 0.103375
+      },
+      {
+        "id": 8,
+        "correlation": 0.9729649424552917,
+        "audioOffsetSeconds": 0.121
+      },
+      {
+        "id": 9,
+        "correlation": 0.9900206923484802,
+        "audioOffsetSeconds": 0.02325
+      },
+      {
+        "id": 10,
+        "correlation": 0.9829081892967224,
+        "audioOffsetSeconds": 0.044
+      },
+      {
+        "id": 11,
+        "correlation": 0.9991166591644287,
+        "audioOffsetSeconds": 0.06575
+      },
+      {
+        "id": 12,
+        "correlation": 0.948343813419342,
+        "audioOffsetSeconds": 0.0835
+      },
+      {
+        "id": 13,
+        "correlation": 0.9699048399925232,
+        "audioOffsetSeconds": 0.08975
+      },
+      {
+        "id": 14,
+        "correlation": 0.9994258284568787,
+        "audioOffsetSeconds": 0.09425
+      },
+      {
+        "id": 15,
+        "correlation": 0.9998914003372192,
+        "audioOffsetSeconds": 0.116875
+      },
+      {
+        "id": 16,
+        "correlation": 0.9686563611030579,
+        "audioOffsetSeconds": 0.023125
+      },
+      {
+        "id": 17,
+        "correlation": 0.9977986812591553,
+        "audioOffsetSeconds": 0.02375
+      },
+      {
+        "id": 18,
+        "correlation": 0.9958952069282532,
+        "audioOffsetSeconds": 0.045375
+      },
+      {
+        "id": 19,
+        "correlation": 0.9977650046348572,
+        "audioOffsetSeconds": 0.064
+      },
+      {
+        "id": 20,
+        "correlation": 0.9995893836021423,
+        "audioOffsetSeconds": 0.079375
+      },
+      {
+        "id": 21,
+        "correlation": 0.9852265119552612,
+        "audioOffsetSeconds": 0.08475
+      },
+      {
+        "id": 22,
+        "correlation": 0.9999158382415771,
+        "audioOffsetSeconds": 0.1015
+      },
+      {
+        "id": 23,
+        "correlation": 0.9999574422836304,
+        "audioOffsetSeconds": 0.112875
+      },
+      {
+        "id": 24,
+        "correlation": 0.9889389276504517,
+        "audioOffsetSeconds": 0.02325
+      },
+      {
+        "id": 25,
+        "correlation": 0.963341236114502,
+        "audioOffsetSeconds": 0.034375
+      },
+      {
+        "id": 26,
+        "correlation": 0.9946780800819397,
+        "audioOffsetSeconds": 0.035625
+      },
+      {
+        "id": 27,
+        "correlation": 0.9992984533309937,
+        "audioOffsetSeconds": 0.05525
+      },
+      {
+        "id": 28,
+        "correlation": 0.9927912950515747,
+        "audioOffsetSeconds": 0.05925
+      },
+      {
+        "id": 29,
+        "correlation": 0.9891926646232605,
+        "audioOffsetSeconds": 0.059125
+      },
+      {
+        "id": 30,
+        "correlation": 0.9996634721755981,
+        "audioOffsetSeconds": 0.063125
+      },
+      {
+        "id": 31,
+        "correlation": 0.960394561290741,
+        "audioOffsetSeconds": 0.077625
+      },
+      {
+        "id": 32,
+        "correlation": 0.9905734062194824,
+        "audioOffsetSeconds": 0.088
+      },
+      {
+        "id": 33,
+        "correlation": 0.979487419128418,
+        "audioOffsetSeconds": 0.0965
+      },
+      {
+        "id": 34,
+        "correlation": 0.9850121736526489,
+        "audioOffsetSeconds": 0.110875
+      },
+      {
+        "id": 35,
+        "correlation": 0.9998807311058044,
+        "audioOffsetSeconds": 0.114875
+      },
+      {
+        "id": 36,
+        "correlation": 0.9774031639099121,
+        "audioOffsetSeconds": 0.023125
+      },
+      {
+        "id": 37,
+        "correlation": 0.9866379499435425,
+        "audioOffsetSeconds": 0.04275
+      },
+      {
+        "id": 38,
+        "correlation": 0.9787321090698242,
+        "audioOffsetSeconds": 0.055875
+      },
+      {
+        "id": 39,
+        "correlation": 0.9894640445709229,
+        "audioOffsetSeconds": 0.070125
+      },
+      {
+        "id": 40,
+        "correlation": 0.9898788928985596,
+        "audioOffsetSeconds": 0.07825
+      },
+      {
+        "id": 41,
+        "correlation": 0.9884904623031616,
+        "audioOffsetSeconds": 0.092
+      },
+      {
+        "id": 42,
+        "correlation": 0.9982151389122009,
+        "audioOffsetSeconds": 0.091875
+      },
+      {
+        "id": 43,
+        "correlation": 0.9945425391197205,
+        "audioOffsetSeconds": 0.1105
+      },
+      {
+        "id": 44,
+        "correlation": 0.9983723759651184,
+        "audioOffsetSeconds": 0.02325
+      },
+      {
+        "id": 45,
+        "correlation": 0.979914665222168,
+        "audioOffsetSeconds": 0.042
+      },
+      {
+        "id": 46,
+        "correlation": 0.9937407374382019,
+        "audioOffsetSeconds": 0.044875
+      },
+      {
+        "id": 47,
+        "correlation": 0.990810215473175,
+        "audioOffsetSeconds": 0.067875
+      },
+      {
+        "id": 48,
+        "correlation": 0.9600228071212769,
+        "audioOffsetSeconds": 0.0885
+      }
+    ]
+  },
+  "speechReview": {
+    "method": "Local Whisper small; 17 selected blocks, including all six brush/eraser and six protection blocks",
+    "status": "REVIEWED_WITH_ASR_LIMITATIONS",
+    "humanListeningReview": "NOT_PERFORMED",
+    "limitation": "ASR may misrecognize words and collapse repeated coordinates; source narration remains canonical"
+  },
+  "brushEraserEvidence": {
+    "path": "docs/assets/brush_eraser_demo/validation.json",
+    "sha256": "29337b9cad3b5a50f83db3e10e1073960d2eb9ef7e2462f9c21504c532c54a2b",
+    "sourceVideosMatch": true,
+    "maskCounts": [
+      0,
+      2,
+      2,
+      1,
+      1,
+      0
+    ]
+  },
+  "visualReview": {
+    "status": "PASS",
+    "newBrushEraserSceneIds": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "samplePosition": "65% through each new scene; pointer/state transitions inspected in source checkpoints",
+    "retainedScenes": "Existing DP and protection scenes reused from previously reviewed cached clips without content changes"
+  },
+  "statusScope": "Full decoding, correlation of all 49 audio blocks, new brush/eraser visual review; human listening review not performed"
+}
