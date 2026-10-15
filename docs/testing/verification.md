@@ -1,5 +1,14 @@
 # Xác minh bản có bộ QA chuẩn hóa
 
+## Dựng lại video theo Markdown — 15/10/2026
+
+Video hiện hành dài **705,98 giây (11 phút 46 giây)**, 21.176 frame, lời đọc đúng thứ tự **55 đoạn** của `media/thuyet_minh_day_du.md`. Hash MD trước/sau không đổi. Tất cả giọng đọc được tạo lại trên CPU cục bộ bằng cùng giọng Hải Đăng; tổng hợp và ASR offline, chặn kết nối socket. Mười bảng giải thích DP dùng ảnh chụp UI thật và ghi rõ tính chất minh họa; footage thao tác Cọ/Tẩy/Xóa mask đã quay trước đó được giữ lại, căn theo lời đọc mới.
+
+Giải mã toàn bộ hình và âm thanh đạt; đối chiếu waveform cả 55 đoạn đạt, tương quan thấp nhất 0,935, lệch tối đa 0,123 giây. ASR cục bộ đối chiếu 27 đoạn, có thể nhận sai thuật ngữ; chưa nghe duyệt thủ công. Đã rà trực quan 10 bảng DP và các checkpoint MP4: mở đầu, nạp ảnh, ghi D/parent, cọ hai pixel, tẩy còn một pixel, xóa mask, giữ pixel và chặn mọi seam. Đây là rà checkpoint, chưa xem liên tục toàn bộ video.
+
+Mốc video mới: Cọ/Tẩy/Xóa mask **07:16–08:25**, bảo vệ điểm ảnh **08:34–10:13**. [Validation hiện hành](../assets/full_voice_demo/validation.json), [đối chiếu ASR](../assets/full_voice_demo/speech-review.json), [hash bảng DP](../assets/markdown_voice_demo/manifest.json). Chỉ cập nhật sản xuất video và tài liệu liên quan; không chạy lại hay cấp lại PASS cho bộ QA ứng dụng lịch sử. Word/PDF giữ nguyên và bộ bàn giao kèm ghi chú thời lượng mới.
+
+
 ## Bổ sung demo bảo vệ — 13/10/2026
 
 Ứng dụng đã thêm ví dụ bảo vệ trên IMG-05 thật, chạy cùng Worker của ảnh đang xử lý. Kiểm tra Chrome local: seam chưa mask `[3,3,2,2,1]`, cost 1255,343; mask (2,2) cho seam `[2,1,0,0,1]`, cost 1305,155, ô D(2,2) = ∞. Xóa seam giữ RGBA và mask của pixel tại (1,2), kích thước 3 × 5. Bảo vệ cả hàng 2 báo không có seam, giữ ảnh 4 × 5. Không thấy lỗi console trong luồng này.

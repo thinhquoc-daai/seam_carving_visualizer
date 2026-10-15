@@ -7,7 +7,7 @@
 
 Word/PDF mô tả video tại mốc biên tập 8 phút 17 giây. Bộ nộp là bản để preview, chưa phải xác nhận đã nộp cho giảng viên.
 
-Ngày 14/10, video chính được dựng lại toàn bộ bằng một giọng tiếng Việt tổng hợp cục bộ, dài **9 phút 14 giây**. Phần Cọ vẽ/Tẩy/Xóa mask tại **04:44–05:53** quay thao tác thật. Phần bảo vệ điểm ảnh tại **06:02–07:41** có lời đọc đầy đủ và checkpoint thật. Word/PDF 47 trang chưa biên tập lại theo thời lượng mới; cần đọc cùng [cập nhật video](../testing/protection_demo.md), [xác minh video hiện hành](../assets/full_voice_demo/validation.json) và ghi chú VIDEO_UPDATE.txt trong bộ bàn giao.
+Ngày 15/10, video chính được dựng lại toàn bộ bằng một giọng tiếng Việt tổng hợp cục bộ, dài **11 phút 46 giây**. Lời đọc theo đúng 55 đoạn trong file MD hiện hành, gồm giải thích DP bổ sung. Phần Cọ vẽ/Tẩy/Xóa mask tại **07:16–08:25** quay thao tác thật. Phần bảo vệ điểm ảnh tại **08:34–10:13** có lời đọc đầy đủ và checkpoint thật. Word/PDF 47 trang chưa biên tập lại theo thời lượng mới; cần đọc cùng [cập nhật video](../testing/protection_demo.md), [xác minh video hiện hành](../assets/full_voice_demo/validation.json) và ghi chú VIDEO_UPDATE.txt trong bộ bàn giao.
 
 Xuất PDF trên Windows có Microsoft Word, từ thư mục gốc:
 

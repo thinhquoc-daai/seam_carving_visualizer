@@ -1,422 +1,472 @@
 {
-  "asrLocation": "Local Whisper small int8, local_files_only=True",
-  "scope": "17 selected speech blocks including all six brush/eraser and six protection blocks; signal measured for all 49 blocks",
-  "limitation": "ASR can misrecognize terminology; not a listening test or exact transcript",
+  "asrLocation": "Local Whisper small int8; network sockets blocked",
+  "coverage": [
+    {
+      "id": 0,
+      "rms": 0.11076216399669647,
+      "durationSeconds": 14.73
+    },
+    {
+      "id": 1,
+      "rms": 0.09733600914478302,
+      "durationSeconds": 7.2
+    },
+    {
+      "id": 2,
+      "rms": 0.10997125506401062,
+      "durationSeconds": 8.24
+    },
+    {
+      "id": 3,
+      "rms": 0.10240861028432846,
+      "durationSeconds": 21.32
+    },
+    {
+      "id": 4,
+      "rms": 0.10359088331460953,
+      "durationSeconds": 10.24
+    },
+    {
+      "id": 5,
+      "rms": 0.10047987103462219,
+      "durationSeconds": 16.52
+    },
+    {
+      "id": 6,
+      "rms": 0.10038963705301285,
+      "durationSeconds": 17.77
+    },
+    {
+      "id": 7,
+      "rms": 0.1047070175409317,
+      "durationSeconds": 15.16
+    },
+    {
+      "id": 8,
+      "rms": 0.10149554908275604,
+      "durationSeconds": 15.72
+    },
+    {
+      "id": 9,
+      "rms": 0.11621005088090897,
+      "durationSeconds": 8.16
+    },
+    {
+      "id": 10,
+      "rms": 0.10082712769508362,
+      "durationSeconds": 17.21
+    },
+    {
+      "id": 11,
+      "rms": 0.10737574845552444,
+      "durationSeconds": 23.26
+    },
+    {
+      "id": 12,
+      "rms": 0.1133558452129364,
+      "durationSeconds": 8.48
+    },
+    {
+      "id": 13,
+      "rms": 0.10695326328277588,
+      "durationSeconds": 15.27
+    },
+    {
+      "id": 14,
+      "rms": 0.10580579936504364,
+      "durationSeconds": 15.75
+    },
+    {
+      "id": 15,
+      "rms": 0.11308584362268448,
+      "durationSeconds": 10.24
+    },
+    {
+      "id": 16,
+      "rms": 0.10381490737199783,
+      "durationSeconds": 14.06
+    },
+    {
+      "id": 17,
+      "rms": 0.10132846236228943,
+      "durationSeconds": 4.56
+    },
+    {
+      "id": 18,
+      "rms": 0.1182641014456749,
+      "durationSeconds": 1.12
+    },
+    {
+      "id": 19,
+      "rms": 0.11090657114982605,
+      "durationSeconds": 3.84
+    },
+    {
+      "id": 20,
+      "rms": 0.09605150669813156,
+      "durationSeconds": 2.8
+    },
+    {
+      "id": 21,
+      "rms": 0.10407090932130814,
+      "durationSeconds": 2.88
+    },
+    {
+      "id": 22,
+      "rms": 0.11052759736776352,
+      "durationSeconds": 13.82
+    },
+    {
+      "id": 23,
+      "rms": 0.10793214291334152,
+      "durationSeconds": 18.81
+    },
+    {
+      "id": 24,
+      "rms": 0.10934677720069885,
+      "durationSeconds": 19.14
+    },
+    {
+      "id": 25,
+      "rms": 0.11164125800132751,
+      "durationSeconds": 24.03
+    },
+    {
+      "id": 26,
+      "rms": 0.10249674320220947,
+      "durationSeconds": 23.59
+    },
+    {
+      "id": 27,
+      "rms": 0.10382292419672012,
+      "durationSeconds": 6.64
+    },
+    {
+      "id": 28,
+      "rms": 0.10180215537548065,
+      "durationSeconds": 5.44
+    },
+    {
+      "id": 29,
+      "rms": 0.09992808103561401,
+      "durationSeconds": 3.92
+    },
+    {
+      "id": 30,
+      "rms": 0.10865914076566696,
+      "durationSeconds": 2.88
+    },
+    {
+      "id": 31,
+      "rms": 0.11134370416402817,
+      "durationSeconds": 4.48
+    },
+    {
+      "id": 32,
+      "rms": 0.10973791778087616,
+      "durationSeconds": 26.24
+    },
+    {
+      "id": 33,
+      "rms": 0.10507269948720932,
+      "durationSeconds": 11.36
+    },
+    {
+      "id": 34,
+      "rms": 0.11244691908359528,
+      "durationSeconds": 10.4
+    },
+    {
+      "id": 35,
+      "rms": 0.11527756601572037,
+      "durationSeconds": 10.56
+    },
+    {
+      "id": 36,
+      "rms": 0.09893745929002762,
+      "durationSeconds": 10.64
+    },
+    {
+      "id": 37,
+      "rms": 0.11115889996290207,
+      "durationSeconds": 10.24
+    },
+    {
+      "id": 38,
+      "rms": 0.10393352061510086,
+      "durationSeconds": 12.8
+    },
+    {
+      "id": 39,
+      "rms": 0.10325783491134644,
+      "durationSeconds": 12.16
+    },
+    {
+      "id": 40,
+      "rms": 0.11122309416532516,
+      "durationSeconds": 10.72
+    },
+    {
+      "id": 41,
+      "rms": 0.1022491380572319,
+      "durationSeconds": 8.64
+    },
+    {
+      "id": 42,
+      "rms": 0.11022935807704926,
+      "durationSeconds": 16.7
+    },
+    {
+      "id": 43,
+      "rms": 0.09855857491493225,
+      "durationSeconds": 17.23
+    },
+    {
+      "id": 44,
+      "rms": 0.11278660595417023,
+      "durationSeconds": 14.11
+    },
+    {
+      "id": 45,
+      "rms": 0.1100374311208725,
+      "durationSeconds": 20.34
+    },
+    {
+      "id": 46,
+      "rms": 0.10605549812316895,
+      "durationSeconds": 10.96
+    },
+    {
+      "id": 47,
+      "rms": 0.10668354481458664,
+      "durationSeconds": 16.99
+    },
+    {
+      "id": 48,
+      "rms": 0.11168015003204346,
+      "durationSeconds": 10.4
+    },
+    {
+      "id": 49,
+      "rms": 0.1032896563410759,
+      "durationSeconds": 11.04
+    },
+    {
+      "id": 50,
+      "rms": 0.10595183819532394,
+      "durationSeconds": 13.38
+    },
+    {
+      "id": 51,
+      "rms": 0.10613405704498291,
+      "durationSeconds": 13.41
+    },
+    {
+      "id": 52,
+      "rms": 0.10242641717195511,
+      "durationSeconds": 12.4
+    },
+    {
+      "id": 53,
+      "rms": 0.10491156578063965,
+      "durationSeconds": 16.59
+    },
+    {
+      "id": 54,
+      "rms": 0.1006472036242485,
+      "durationSeconds": 13.82
+    }
+  ],
   "reviews": [
     {
       "id": 0,
       "label": "Original narration paragraph 1",
       "expected": "Em chào cô. Đề tài của em là trực quan hóa quy hoạch động, hay Dynamic Programming, trong Seam Carving. Co ảnh không đều có thể làm méo hình; cắt ảnh có thể mất nội dung. Seam Carving tìm và xóa đường điểm ảnh có tổng năng lượng thấp. Demo cho thấy cách chọn đường.",
-      "asr": "Em chào cô, đề tài của em là trực quan hóa quy hoạch động hay dynamic programming trong sinh carving. Có ảnh không đều có thể làm méo hình, các ảnh có thể mất nội dung. Sinh carving tìm và xóa đường điểm ảnh có tổng năng lượng thấp, demo cho thấy cách chọn đường.",
-      "speechSha256": "8341ce656b522c9b7365b1e0166af7415d03693277aba8e4333670fe8c1d539c"
-    },
-    {
-      "id": 14,
-      "label": "DP write checkpoint 1",
-      "expected": "Đến dòng ghi đê, cộng năng lượng khoảng hai trăm linh một, ta được sáu trăm chín mươi bảy phẩy ba.",
-      "asr": "Đến giống ghi đe, cộng năng lượng khoảng 201 ta được 697,3.",
-      "speechSha256": "ea762269752eb3f0428421b76596f7b2ab8dc092ff5eba5a283f91e30b5feca7"
-    },
-    {
-      "id": 16,
-      "label": "DP write checkpoint 3",
-      "expected": "Em bấm thêm một bước: parent mới lưu tiền nhiệm cột ba, hàng một để dựng lại đường sau này.",
-      "asr": "Em bấm thêm một bước, parent mới lưu tiền nhiệm cuộc ba, hàng một để sự lại đường sau này.",
-      "speechSha256": "d63d49f834a6bf614cd9bd7acc628dedab95a3563fd49789acc542d763d17dc4"
-    },
-    {
-      "id": 24,
-      "label": "Endpoint and backtracking 2",
-      "expected": "Truy vết ngược, hay backtracking, đọc parent qua các cột hai, hai, ba, ba.",
-      "asr": "Chuy viết ngược hay bắt cho kinh đọc Perun qua các cụt 2233.",
-      "speechSha256": "963ce5994b7637b46071642cdab724d62ef777d2d26c8e5d053de07cfa7c7fca"
-    },
-    {
-      "id": 29,
-      "label": "Brush and eraser 1",
-      "expected": "Đây là thao tác tạo và xóa vùng bảo vệ trực tiếp trên ảnh, không dùng nút đặt mask sẵn. Em nạp ảnh bốn cột, năm hàng, chọn hướng dọc và đặt cỡ cọ một pixel. Màu hồng sẽ cho biết vùng đang được bảo vệ.",
-      "asr": "Đây là thao tác tạo và xóa vùng bảo vệ trực tiếp trên ảnh, không dùng nút đặt mát sẵn, em nạp ảnh bốn cột, 5 hàng, chọn hướng dọc và đặt cửa cõ 1 pixel. Mầu hồng sẽ cho biết vùng đang được bảo vệ.",
-      "speechSha256": "a5f269baccddf3fff880644c157ee415dc679a2d6bf31e67bd61fb06fcdda26e"
-    },
-    {
-      "id": 30,
-      "label": "Brush and eraser 2",
-      "expected": "Em bấm Cọ vẽ, giữ chuột và kéo qua hai pixel ở cột một và cột hai của hàng hai. Khi thả chuột, vùng màu hồng được lưu vào mask. Hai pixel này đã được bảo vệ; dữ liệu màu của ảnh vẫn giữ nguyên.",
-      "asr": "Em bấm cọ vẽ, giữ chuột và kéo qua 2px ở cột 1 và cột 2 của hàng 2. Khi thả chuột, vùng màu hồng được lưu vào mask, 2px này đã được bảo vệ, dữ liệu màu của ảnh vẫn giữ nguyên.",
-      "speechSha256": "66e24c0197f001d0da80fb46917dd0236ac422ec7b80254eaf11de951d55573b"
-    },
-    {
-      "id": 31,
-      "label": "Brush and eraser 3",
-      "expected": "Em bấm Xem một seam. Quy hoạch động chạy lại với vùng vừa tô bằng cọ. Đường vàng đi qua cột không ở hàng hai và tránh cả hai pixel màu hồng. Ảnh vẫn có bốn cột, năm hàng; xem seam chưa xóa điểm ảnh.",
-      "asr": "Em bấm xe 1 sim, quyền hoạch động chạy lại với vùng vừa tô bằng cộ. Đường vàng đi qua cột không ở hàng 2 và tránh cả hai pixel màu hồng. Anh vẫn có 4 cột, 5 hàng, xem sim chưa xóa điểm ảnh.",
-      "speechSha256": "7c91b24a4c0252a80f8a5d902903622d4c519dbb7b3dfd88c3201cae601eb220"
-    },
-    {
-      "id": 32,
-      "label": "Brush and eraser 4",
-      "expected": "Bây giờ em bấm Tẩy và kéo trên pixel ở cột hai, hàng hai. Màu hồng tại pixel đó biến mất vì mask đã được gỡ. Pixel ở cột một vẫn được bảo vệ. Tẩy chỉ gỡ vùng bảo vệ nơi con trỏ đi qua, không xóa pixel và không sửa màu ảnh.",
-      "asr": "Bây giờ em bấm tẩy và kéo trên pixel ở cột 2 hàng 2 mà hùng tại pixel đó biến mất vì Max đã được gỡ. Pixel ở cột 1 tuất được bảo vệ, tẩy chỉ gỡ vùng bảo vệ nơi con trò đi qua, không xóa pixel và không xửa mô ảnh.",
-      "speechSha256": "0b4bc8f98a43de92aa5d2c26bf498d5e663d7e19a5f319b5a3c2575a2dc61504"
-    },
-    {
-      "id": 33,
-      "label": "Brush and eraser 5",
-      "expected": "Em bấm Xem một seam lần nữa. Pixel ở cột hai, hàng hai đã được mở lại, nên seam đi qua pixel này như đường ban đầu. Tổng chi phí trở về khoảng một nghìn hai trăm năm mươi lăm phẩy ba. Phần bảo vệ còn lại ở cột một vẫn được tôn trọng.",
-      "asr": "Em bấm xe một xim lần nữa. Pixel ở cột 2, hàng 2 đã được mở lại nên xim đi qua pixel này như đường bắt đầu. Tổng truy phí trở về khoảng 1.255.3, phân bảo vệ còn lại ở cột 1 vẫn được tôn trọng.",
-      "speechSha256": "812d685486c56674bf9a1b0bf6a8aba8577b33b8d1360a599ced6b8abb69f78c"
-    },
-    {
-      "id": 34,
-      "label": "Brush and eraser 6",
-      "expected": "Cuối cùng, em bấm Xóa mask để gỡ toàn bộ vùng bảo vệ còn lại. Tẩy dùng khi chỉ muốn sửa một phần vùng đã tô; Xóa mask dùng khi muốn bỏ tất cả. Trong cả hai thao tác, ảnh nguồn vẫn giữ nguyên màu và kích thước.",
-      "asr": "Cuối cùng, em bấm xóa mask để gỡ toàn bộ vùng bảo vệ quan lạng. Tầy dùng khi chỉ muốn sửa một phần vùng đã tô, xóa mask dùng khi muốn bỏ tất cả. Trong cả hai thao tác, ảnh nguồn vẫn giữ nguyên màu và kích thước.",
-      "speechSha256": "64a4b3a6be63b3a899216cee2e2b8e47fe307cad9ee85c3ecd10ce3608f95fe8"
-    },
-    {
-      "id": 36,
-      "label": "Protection explanation 1",
-      "expected": "Em mở ví dụ bảo vệ điểm ảnh để đối chiếu cùng một ảnh trước và sau khi đặt mask. Ảnh ví dụ có bốn cột, năm hàng. Trước hết, em chạy khi chưa bảo vệ. Seam từ trên xuống đi qua các cột ba, ba, hai, hai, một; tổng năng lượng khoảng một nghìn hai trăm năm mươi lăm phẩy ba. Đường này đi qua pixel ở cột hai, hàng hai.",
-      "asr": "Em mở ví dụ bảo vệ điểm ảnh để đối chiếu cùng một ảnh trước và sau khi đặt mask, ảnh ví dụ có 4 cột 5 hàng. Trước hết, em chạy khi chia bảo vệ. Xin từ trên xuống đi qua các cột 3, 3, 2, 2, 1, tổng năng lượng khoảng 1.255.3. Đường này đi qua Pixel ở cột 2 hàng 2.",
-      "speechSha256": "9f4c1f5deb6a172e8b0b22a6d24910d329de7919b5860d7c6ba1c3ba36905566"
-    },
-    {
-      "id": 37,
-      "label": "Protection explanation 2",
-      "expected": "Bây giờ em bảo vệ đúng pixel ở cột hai, hàng hai và chạy lại. Màu nguồn của ảnh vẫn giữ nguyên, chỉ mask thay đổi. Đường seam mới đi qua các cột hai, một, không, không, một và tránh pixel đã bảo vệ. Tổng chi phí tăng lên khoảng một nghìn ba trăm linh năm phẩy hai. Đây là seam tối ưu trong những đường còn hợp lệ sau khi thêm ràng buộc.",
-      "asr": "Bây giờ em bảo vệ đúng pixel ở cột 2, hàng 2 và chạy lại. Móng nguồn của anh vẫn giữ nguyên chỉ mask thay đổi. Đường sim mới đi qua các cột 2, 1, 0, 1 và tránh pixel đã bảo vệ. Tổng chiếc phí tăng lên khoảng 1.305.2. Đây là sim tối yêu trong những đường còn hợp lệ sau khi thêm giang buộc.",
-      "speechSha256": "ef00bb7c779753c3a69946d70244cec57a1355e5fd86716ac4482828b9eeac99"
-    },
-    {
-      "id": 38,
-      "label": "Protection explanation 3",
-      "expected": "Trong bảng quy hoạch động, ô được bảo vệ có chi phí đê bằng vô cùng. Năng lượng riêng của pixel vẫn khoảng hai trăm linh một. Như vậy, mask không sửa màu nguồn và không làm năng lượng biến mất; nó loại pixel này khỏi đường đi. Các ô phía sau chỉ xét những tiền nhiệm có đường hợp lệ.",
-      "asr": "trong bảng quy hoạch động. Ode Bảo vệ có chi phí D bằng vô cùng. Năng lượng riêng của Pixel vẫn khoảng 201. Nhiều vậy, Mask không sửa mong nguồn và không làm năng lượng biến mất. Nó loại Pixel này khỏi đường đi. Các ố phía sau chỉ xét những tiền nhiệm có đường hợp lệ.",
-      "speechSha256": "2ca435fe27b3db833bf84f81cf8715ae40805a34afcc907f09136c865f23250f"
-    },
-    {
-      "id": 39,
-      "label": "Protection explanation 4",
-      "expected": "Em chọn xóa seam có bảo vệ. Chiều rộng giảm từ bốn xuống ba, chiều cao vẫn là năm. Pixel được bảo vệ không bị xóa; nó chuyển từ cột hai sang cột một, vẫn ở hàng hai, vì một pixel bên trái đã bị loại. Chương trình đối chiếu dữ liệu màu và mask thật của ảnh mới với ảnh nguồn. Thông báo xác nhận cho thấy màu đỏ hai mươi ba, lục bốn mươi ba, lam hai mươi và alpha hai trăm năm mươi lăm được giữ nguyên.",
-      "asr": "Em chọn xóa xim có bảo vệ, chiều rộng giảm từ 4 xuống 3, chiều cao vẫn là 5. Pixel được bảo vệ không bị xóa, nó chuyển từ cột 2 sang cột 1 vẫn ở hàng hàng, vì 1 pixel bên trái đã bị loại. Chương trình đối chiếu dữ liệu màu và mask thật của anh mới với anh nguồn. Thông báo xác nhận cho thấy màu đỏ 23, lục 43, làm 20 và an pha 255 được giữ nguyên.",
-      "speechSha256": "9e52e92b7c1349f3747a01ceb18a5342d27aeb65f159e7e210713f6bd5271a01"
-    },
-    {
-      "id": 40,
-      "label": "Protection explanation 5",
-      "expected": "Tiếp theo, em bảo vệ cả hàng hai. Mọi seam dọc từ trên xuống dưới đều phải đi qua hàng này, nên không còn đường hợp lệ. Chương trình báo không có seam và giữ ảnh bốn nhân năm. Nó không bỏ qua vùng bảo vệ để cố thu nhỏ ảnh.",
-      "asr": "Tiếp theo, em bảo vệ cả hàng 2. Mọi sim dọc từ trên xuân dưới đều phải đi qua hàng này nên không còn đường hợp lệ. Chương trình báo không có sim và giữ ảnh 4-5. Nó không bỏ qua vùng bảo vệ để cố thua nhỏ ảnh.",
-      "speechSha256": "06b7064ee4208d19ef9d42d92a74dd26ddded03da10b8d599f12c8f2c4a6d3e6"
-    },
-    {
-      "id": 41,
-      "label": "Protection explanation 6",
-      "expected": "Bảng đê cho thấy toàn bộ hàng được bảo vệ và các ô không còn đường đi phía sau đều mang giá trị vô cùng. Khi dùng ảnh riêng, người dùng có thể tô bằng cọ, xóa bằng tẩy rồi chạy lại. Tắt lớp hiển thị mask chỉ ẩn màu phủ, không gỡ bảo vệ. Các hình trong đoạn này là checkpoint thật, được giữ trên màn hình để đối chiếu từng kết quả.",
-      "asr": "Bản đe cho thấy toàn bộ hàng được bảo vệ và các ô không có đường đi phía sau đều mang giá trị vô cùng. Khi dùng ảnh riêng, người dùng có thể tố bằng cỏ, xóa bằng tẩy rồi chạy lại. Tắt lớp hiến thị mask chỉ ấn màu phủ không gỡ bảo vệ. Các hình trong đoạn này là checkpoint thật, được giữ trên màn hình để đôi chiếu từng kết quả.",
-      "speechSha256": "a361c4185c8d0c659b6e9fab0f14316bcd03a602b737772f16973d9cba1b304f"
-    },
-    {
-      "id": 48,
-      "label": "Original narration paragraph 31",
-      "expected": "DP tối ưu một seam hiện tại, chưa bảo đảm chuỗi xóa tối ưu. Một ảnh thật cũng chưa đủ đánh giá chất lượng trên mọi ảnh. Nên thử thêm nhiều dạng ảnh và đánh giá người xem có hiểu quyết định không. Sau đây em xin kết thúc phần trình bày, em cảm ơn cô đã lắng nghe và hỗ trợ.",
-      "asr": "DP tối yêu một xin hiện tại, chưa bảo đảm chuỗi xóa tối yêu. Một ảnh thật cũng chưa đủ đánh giá chất lượng trên mọi ảnh, nên thử thêm nhiều dạ ảnh và đánh giá người xem có hiểu quyết định không. Sau đây, em xin kết thúc phần trình bày. Em cảm ơn cô đã lắng nè vào hỗ trợ.",
-      "speechSha256": "18ae8ffacf754d3bfca8298e7872ffb01b2dc9d14bf666619678de8e09c74506"
-    }
-  ],
-  "coverage": [
-    {
-      "id": 0,
-      "rms": 0.11009922623634338,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 14.53
-    },
-    {
-      "id": 1,
-      "rms": 0.10469171404838562,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 6.96
-    },
-    {
-      "id": 2,
-      "rms": 0.09411894530057907,
-      "longestNearSilenceSeconds": 0.5,
-      "durationSeconds": 14.64
-    },
-    {
-      "id": 3,
-      "rms": 0.11110291630029678,
-      "longestNearSilenceSeconds": 0.1,
-      "durationSeconds": 8.96
-    },
-    {
-      "id": 4,
-      "rms": 0.10725079476833344,
-      "longestNearSilenceSeconds": 0.6000000000000001,
-      "durationSeconds": 19.93
+      "asr": "Em chào cô, đe tài của em là trực quán hòa quy hoạch động hay dynamic programming trong SimCaVin. Có ảnh không đều có thể làm méo hình, các ảnh có thể mất nội dung, SimCaVin tìm và xóa đương điểm ảnh có tổng năng lượng thấp, để mọi trò thấy cách chọn đường.",
+      "speechSha256": "129ab4c8775453cf462b342cff6a4198ef448d58aed1b9f1641acb04ba8eba4c"
     },
     {
       "id": 5,
-      "rms": 0.0996444970369339,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 10.0
+      "label": "DP explanation: Bài toán con tại từng pixel",
+      "expected": "Ở đây, DP chia việc tìm một đường xuyên suốt ảnh thành các bài toán nhỏ: tìm đường có tổng năng lượng nhỏ nhất từ hàng đầu đến từng pixel. Với pixel ở cột x, hàng y, em cần biết chi phí tốt nhất để tới đúng vị trí đó. Ghép các kết quả nhỏ theo từng hàng sẽ giúp tìm được seam tốt nhất trên toàn ảnh hiện tại.",
+      "asr": "Ở đây, Libby chưa việc tìm một đường xuyên xuất ảnh thành các bài toán nhỏ, tìm đường có tổng năng lượng nhỏ nhất từ hàng đầu đến từng Pixel. Với Pixel ở cục X, hàng Y, em cần biết chi phí tốt nhất để tới đúng vị trí đó. Gẹp các kết quả nhỏ theo từng hàng sẽ giúp tìm được xin tốt nhất trên toàn anh hiện tại.",
+      "speechSha256": "6148031530177b2e27eb4d6bb23fcc51d9531ee172e220a7aab902156bde089c"
     },
     {
       "id": 6,
-      "rms": 0.10991523414850235,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 15.13
-    },
-    {
-      "id": 7,
-      "rms": 0.10786455124616623,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 8.4
+      "label": "DP explanation: Tối ưu cả đường đi",
+      "expected": "Cách chọn tham lam chỉ nhìn pixel rẻ nhất ở bước kế tiếp có thể đi vào vùng mà những bước sau rất đắt. DP xét chi phí tích lũy của cả đoạn đường tới mỗi ô, giữ lại phương án tốt nhất cho từng vị trí rồi mới chọn điểm kết thúc. Nhờ đó, thuật toán có thể chọn một pixel năng lượng cao hơn ở một hàng nếu tổng năng lượng của cả seam thấp hơn.",
+      "asr": "Cách chọn tham lam chỉ nhìn pixel rẻ nhất ở bước kế tiếp có thể đi vào vùng mà những bước sau rất đắt. DP xe chi phí tích lý của cả đoạn đường tới mộ Âu, giữ lại phương án tốt nhất cho từng vị trí rồi mới chọn điểm kết thúc. Nhờ đó thật toán có thể chọn một pixel năng lượng cao hơn ở một hàng, nếu tổng năng lượng của cả sim thấp hơn.",
+      "speechSha256": "87713b683ec1e9a9747a1d8a171ece968f864bcb8ced7677e7c6409ff0aea95c"
     },
     {
       "id": 8,
-      "rms": 0.10571371763944626,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 16.65
-    },
-    {
-      "id": 9,
-      "rms": 0.10812944918870926,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 11.84
-    },
-    {
-      "id": 10,
-      "rms": 0.10272583365440369,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 8.24
+      "label": "DP explanation: Năng lượng và quyết định DP",
+      "expected": "Bản đồ năng lượng cung cấp tiêu chí đánh giá đường đi; DP tìm đường có tổng chi phí nhỏ nhất theo tiêu chí đó. Vì vậy, thay đổi cách tính năng lượng có thể làm seam được chọn thay đổi. Trong đồ án này, những vùng màu ít biến đổi thường có chi phí thấp hơn, còn các biên có chênh lệch màu lớn thường có chi phí cao hơn.",
+      "asr": "Bản đồ năng lượng cung cấp tiêu chí đánh giá đường đi, DP tìm đường có tổng chi phí nhỏ nhất theo tiêu chí đó. Vì vậy, thay đổi cách tính năng lượng có thể làm sim được chọn thay đổi. Trong đồ án này, những vùng màu ít biến đổi thường có chi phí thấp hơn, còn các biên có trinh lệch màu lớn, thường có chi phí cao hơn.",
+      "speechSha256": "774416b290707ff298444a5e0a60d7d1becc4f443e4275abd233fa959f2531c5"
     },
     {
       "id": 11,
-      "rms": 0.1064666137099266,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 15.91
-    },
-    {
-      "id": 12,
-      "rms": 0.10918933898210526,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 10.72
+      "label": "DP explanation: Từ ba tiền nhiệm đến một kết quả",
+      "expected": "Ở hàng đầu, với ô không bị bảo vệ, đê bằng năng lượng vì đường chỉ có một pixel. Đây là trường hợp cơ sở để bắt đầu tính. Ở mỗi hàng sau, muốn tới một pixel, seam chỉ có thể đi từ tối đa ba ô ở hàng ngay trên: chéo trái, thẳng trên hoặc chéo phải. Vì thế, đê của ô hiện tại bằng năng lượng tại ô đó cộng giá trị đê nhỏ nhất trong những tiền nhiệm hợp lệ. Khi so sánh, chương trình đọc đê của tiền nhiệm, tức chi phí cả đoạn đường đã tới đó.",
+      "asr": "Ở hàng đầu, với ốm không bị bảo vệ, đe bằng năng lượng vì đường chỉ có một pixel. Đây là trường thập cơ sở để bắt đầu tính. Ở mỗi hàng sau, muốn tới một pixel, xim chỉ có thể đi từ tối đa bao ở hàng ngay trên, cháu trái, thằng trên hoặc cháu phải. Vì thế, đe của ốm hiện tại bằng năng lượng tại ốm đó cộng giá trị đe nhỏ nhất trong những tiền nhiệm hợp lệ. Khi so sánh, chương trình độc đe của tiền nhiệm, tức chi phí cả đoạn đường đã tới đó.",
+      "speechSha256": "09f7084f6f6818597d00e3b4089eb02b92f76a976f015fd463be829147967d05"
     },
     {
       "id": 13,
-      "rms": 0.10807956755161285,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 13.8
-    },
-    {
-      "id": 14,
-      "rms": 0.10348508507013321,
-      "longestNearSilenceSeconds": 0.1,
-      "durationSeconds": 4.64
-    },
-    {
-      "id": 15,
-      "rms": 0.1150897890329361,
-      "longestNearSilenceSeconds": 0.1,
-      "durationSeconds": 1.12
-    },
-    {
-      "id": 16,
-      "rms": 0.10823463648557663,
-      "longestNearSilenceSeconds": 0.2,
-      "durationSeconds": 4.4
+      "label": "DP explanation: D lưu chi phí; parent lưu đường đi",
+      "expected": "Mảng parent ghi lại tiền nhiệm đã tạo ra chi phí nhỏ nhất ấy. Đê trả lời câu hỏi đường tốt nhất tới đây có chi phí bao nhiêu; parent trả lời đường đó đi từ đâu tới. Sau khi tính xong hàng cuối, chương trình mới chọn điểm cuối có đê nhỏ nhất rồi lần ngược parent về hàng đầu để dựng lại seam đầy đủ.",
+      "asr": "Mạc Perrin ghi lại tiền nhiệm đã tạo ra chi phí nhỏ nhất ấy. Để trả lời câu hỏi đường tốt nhất tới đây, có chi phí bao nhiêu? Perrin trả lời đường đó đi từ đâu tới. Sau khi tính xong hàng cuối, chương trình mới chọn điểm cuối có đê nhỏ nhất, rồi lần ngược Perrin về hàng đầu để dựng lại sim đầy đủ.",
+      "speechSha256": "a0a54f06748821cc201883c8115d6b5e4b50e0f3f7c2d02408170a35e854fb51"
     },
     {
       "id": 17,
-      "rms": 0.10523112118244171,
-      "longestNearSilenceSeconds": 0.1,
-      "durationSeconds": 2.8
-    },
-    {
-      "id": 18,
-      "rms": 0.09807050973176956,
-      "longestNearSilenceSeconds": 0.1,
-      "durationSeconds": 2.72
+      "label": "DP write checkpoint 1",
+      "expected": "Đến dòng ghi đê, cộng năng lượng khoảng hai trăm linh một, ta được sáu trăm chín mươi bảy phẩy ba.",
+      "asr": "Đến dòng ghi đề, cộng năng lượng khoảng 201, ta được 697,3.",
+      "speechSha256": "746cb1f47ba7ae6db2f0257acab10fc4b95d218696a239d780e49cb116464a58"
     },
     {
       "id": 19,
-      "rms": 0.10729116201400757,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 14.29
-    },
-    {
-      "id": 20,
-      "rms": 0.10809344798326492,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 14.32
-    },
-    {
-      "id": 21,
-      "rms": 0.1018047109246254,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 9.92
-    },
-    {
-      "id": 22,
-      "rms": 0.10441500693559647,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 6.96
+      "label": "DP write checkpoint 3",
+      "expected": "Em bấm thêm một bước: parent mới lưu tiền nhiệm cột ba, hàng một để dựng lại đường sau này.",
+      "asr": "Em bấm thêm một bước, Perry mới lưu tiền nhiệm cuộc ba hàng một để dựng lại đường sau này.",
+      "speechSha256": "c894fc9084182f393b12a36e579486a0cee8df391ff10492e3c9dd52a5b4df39"
     },
     {
       "id": 23,
-      "rms": 0.10112088918685913,
-      "longestNearSilenceSeconds": 0.2,
-      "durationSeconds": 5.28
+      "label": "DP explanation: Vì sao chỉ cần giữ đường tốt nhất?",
+      "expected": "Vì sao DP phù hợp với bài toán này? Trước hết, chi phí seam là tổng năng lượng của các pixel trên đường. Khi hai đường cùng tới một pixel, những cách đi tiếp hợp lệ từ pixel đó là như nhau. Đường có chi phí lớn hơn tới cùng vị trí sẽ không tạo ra kết quả tốt hơn khi nối với cùng phần đường còn lại. Vì vậy, chỉ cần giữ chi phí nhỏ nhất và một tiền nhiệm tương ứng cho mỗi ô.",
+      "asr": "Vì sao đi pi phù hợp với bài toán này? Trước hết, chi phí sim là tổng năng lượng của các pixel trên đường. Khi hai đường cùng tới một pixel, những cách đi tiếp hợp lệ từ pixel đó là như nhau. Đường có chi phí lớn hơn tại cùng vị trí sẽ không tạo ra kết quả tốt hơn khi nối với cùng phần đường có lại. Vì vậy, chỉ cần giữ chi phí nhỏ nhất và một tiền nhiệm tương ứng cho mỗi ồ.",
+      "speechSha256": "3d0a038850ce2227052bd354a15d1c7f8806e0cfb0b60c560ff517e4a9be1f6c"
     },
     {
       "id": 24,
-      "rms": 0.10355690121650696,
-      "longestNearSilenceSeconds": 0.1,
-      "durationSeconds": 3.6
+      "label": "DP explanation: Cấu trúc con tối ưu",
+      "expected": "Đó là cấu trúc con tối ưu. Nếu đoạn đường tới tiền nhiệm trên một seam tối ưu chưa phải tốt nhất, em có thể thay nó bằng đoạn rẻ hơn cùng tới tiền nhiệm đó. Đường mới vẫn nối được tới ô hiện tại, vẫn tuân thủ mask và có tổng chi phí thấp hơn, trái với giả thiết seam ban đầu là tối ưu. Lập luận này giải thích vì sao phép lấy nhỏ nhất từ các tiền nhiệm cho kết quả đúng.",
+      "asr": "Đó là câu chúc con tối yêu. Nếu đoạn đường tới tiền nhiệm trên một sim tối yêu chưa phải tốt nhất, em có thể thay nó bằng đoạn rẻ hơn cùng tới tiền nhiệm đó. Đường mới vẫn nối được tới ồ hiện tại, vẫn tuân thủ Mars và có tổng chi phi thấp hơn, trái với giả thiết sim ban đầu là tối yêu. Lập đoạn này giải thích vì sao phép lấy nhỏ nhất từ các tiền nhiệm cho kết quả đúng.",
+      "speechSha256": "9691fedc4a23b37e1d2fa1b1cf5bbc89e82ed8ab1a412173f2bfcec1c46e8d36"
     },
     {
       "id": 25,
-      "rms": 0.10004614293575287,
-      "longestNearSilenceSeconds": 0.1,
-      "durationSeconds": 2.88
+      "label": "DP explanation: Dùng lại kết quả đã tính",
+      "expected": "Bài toán còn có các bài toán con gối nhau. Một kết quả ở hàng trước có thể được nhiều ô ở hàng sau sử dụng. Thay vì tính lại tất cả các đường dẫn tới ô đó, chương trình lưu kết quả trong bảng đê để dùng lại. Các bước luôn đi sang hàng kế tiếp, nên không có vòng lặp quay về hàng cũ; thứ tự điền bảng từ trên xuống bảo đảm mọi kết quả cần dùng đã sẵn sàng. Chi phí cộng được, cấu trúc con tối ưu và khả năng dùng lại kết quả là những lý do DP phù hợp ở đây.",
+      "asr": "Bài toán còn có các bài toán con gối nhau. Một kết quả ở hàng trước có thể được nhiều ô ở hàng sau sử dụng, thay vì tính lại tất cả các đường dẫn tới ô đó, chương trình lưu kết quả trong bảng D để dùng lại. Các bước luôn đi sang hàng kế tiếp nên không có vòng lập quay về hàng cũ, thứ tự điên bảng từ trên xuống bảo đảm mọi kết quả cần dùng đã sẵn sàng, chi phí cộng được, cấu trúc con tối yêu và khả năng dùng lại kết quả là những lý do DP phù hợp ở đây.",
+      "speechSha256": "3f5c245c35d9774549f514b5ef8d2d763af7ceef7886ddb3d68a963425b5c70c"
     },
     {
       "id": 26,
-      "rms": 0.11103976517915726,
-      "longestNearSilenceSeconds": 0.1,
-      "durationSeconds": 4.56
-    },
-    {
-      "id": 27,
-      "rms": 0.10481023043394089,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 11.2
-    },
-    {
-      "id": 28,
-      "rms": 0.10232467949390411,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 11.36
+      "label": "DP explanation: Chi phí tính toán của DP",
+      "expected": "Nếu liệt kê mọi đường hợp lệ, số phương án có thể tăng theo hàm mũ theo số hàng. Với DP, mỗi ô chỉ được tính một lần và xét tối đa ba tiền nhiệm. Trên ảnh rộng W, cao H, thời gian điền bảng tỷ lệ với W nhân H; bản cài đặt này dùng bộ nhớ cùng bậc để lưu đê và parent. Truy vết seam dọc đi qua H pixel. Vì vậy, ta tìm được một seam tối ưu mà không phải thử lần lượt mọi đường. Phần vẽ trên giao diện có chi phí riêng.",
+      "asr": "Nếu liệt kê mọi đường hợp lệ, số phương án có thể tăng theo hàm mũ theo số hàng. Với DP, mỗi ô chỉ được tính một lần và xét tối đa ba tiền nhận. Trên ảnh dọng với kép, cao hát, thời gian đến bảng tỷ lệ với kép nhân hát, bàn cao thật này dùng bộ nhớ cùng bậc để lưu đê và Pairan. Trùi vết xim dọc đi qua hát Pixel, vì vậy ta tìm được một xim tối yêu mà không phải thử lân lượt mọi đường. Phần vẽ trên giao diện có chi phí riêng.",
+      "speechSha256": "76d64129b3b8c3a60dccdd9054a8f23b5eb45812a34944adb6bd1f7108e6f431"
     },
     {
       "id": 29,
-      "rms": 0.10293874889612198,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 11.2
-    },
-    {
-      "id": 30,
-      "rms": 0.10623162984848022,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 10.4
-    },
-    {
-      "id": 31,
-      "rms": 0.09915412217378616,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 10.56
+      "label": "Endpoint and backtracking 2",
+      "expected": "Truy vết ngược, hay backtracking, đọc parent qua các cột hai, hai, ba, ba.",
+      "asr": "Chuy vết ngược, hãy bắt chắc kinh, độc parent qua các tuột 2233.",
+      "speechSha256": "503e595599b1a2c24f9d19c5ed5376fb6ef1897d9544621697eb1b8b3617cb06"
     },
     {
       "id": 32,
-      "rms": 0.11481533199548721,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 12.32
-    },
-    {
-      "id": 33,
-      "rms": 0.10742198675870895,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 12.48
-    },
-    {
-      "id": 34,
-      "rms": 0.10780265182256699,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 11.2
+      "label": "DP explanation: DP ảnh hưởng thế nào đến ảnh?",
+      "expected": "Kết quả của DP quyết định cụ thể những pixel nào sẽ bị loại khi em bấm Xóa một seam. Thuật toán ưu tiên một đường liên tục có tổng năng lượng thấp, nhờ đó việc thu nhỏ có thể đi qua các vùng ít biến đổi thay vì nén đều cả ảnh. Mức độ giữ được hình dạng và nội dung còn phụ thuộc vào bản đồ năng lượng, vị trí vật thể và vùng bảo vệ. DP bảo đảm tối ưu theo chi phí đã định nghĩa; nó không tự nhận biết khuôn mặt hay vật thể quan trọng. Mask bổ sung ràng buộc của người dùng để các pixel được bảo vệ không nằm trên seam được chọn.",
+      "asr": "Kết quả của DP quyết định cụ thể những pixel nào sẽ bị loại khi âm bấm xóa một xinh. Thật toán yêu tiên một đường liên tục có tổng năng lượng thấp. Nhờ đó, việc thu nhỏ có thể đi qua các vùng ít biến đổi, thay vì nén đều cả ảnh. Mức độ giữ được hình dạng và nội dung còn vụ thuộc vào bản đồ năng lượng, vị trí vật thể và vùng bảo vệ. DP bảo đảm tố yêu theo chi phí đã định nghĩa nó không tự nhiên biết khuôn mặt hay vật thể quan trọng. Mask bổ sung rang buộc của người dùng để các pixel được bảo vệ không nằm trên xin được chọn.",
+      "speechSha256": "90fb6171245ebe847d547dd394d302b3dc290ddf0fb84f6305fde1720c0b30f7"
     },
     {
       "id": 35,
-      "rms": 0.09797163307666779,
-      "longestNearSilenceSeconds": 0.2,
-      "durationSeconds": 8.88
+      "label": "Brush and eraser 1",
+      "expected": "Đây là thao tác tạo và xóa vùng bảo vệ trực tiếp trên ảnh, không dùng nút đặt mask sẵn. Em nạp ảnh bốn cột, năm hàng, chọn hướng dọc và đặt cỡ cọ một pixel. Màu hồng sẽ cho biết vùng đang được bảo vệ.",
+      "asr": "Đây là thao tác tạo và xóa vùng bảo vệ trực tiếp trên ảnh, không dùng nút đặt mắt sẵn. Em nặp ảnh bốn cột, 5 hàng, chọn hướng dọc và đặt cửa cõ 1 pixel. Mâu hồng sẽ cho biết vùng đang được bảo vệ.",
+      "speechSha256": "0e8183130100bb82f53b62b3ccb17a948009408782910a0e12622d08f6439992"
     },
     {
       "id": 36,
-      "rms": 0.10489724576473236,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 16.21
+      "label": "Brush and eraser 2",
+      "expected": "Em bấm Cọ vẽ, giữ chuột và kéo qua hai pixel ở cột một và cột hai của hàng hai. Khi thả chuột, vùng màu hồng được lưu vào mask. Hai pixel này đã được bảo vệ; dữ liệu màu của ảnh vẫn giữ nguyên.",
+      "asr": "Em bấm cõ vẽ, giữ chuột và kéo qua 2px ở cuộc 1 và cuộc 2 của hàng 2. Khi thả chuột, vùng màu hông được lưu vào mask, 2px này đã được bảo vệ, dư liệu màu của anh vẫn dữ nguyên.",
+      "speechSha256": "b05b4ce05b95f25bd52a744264443f040ac3511edc81f56b5ee3ce149be8f0e2"
     },
     {
       "id": 37,
-      "rms": 0.0984012633562088,
-      "longestNearSilenceSeconds": 0.5,
-      "durationSeconds": 16.82
+      "label": "Brush and eraser 3",
+      "expected": "Em bấm Xem một seam. Quy hoạch động chạy lại với vùng vừa tô bằng cọ. Đường vàng đi qua cột không ở hàng hai và tránh cả hai pixel màu hồng. Ảnh vẫn có bốn cột, năm hàng; xem seam chưa xóa điểm ảnh.",
+      "asr": "Em bấm xem một sim, quý hoạch động chạy lại với vùng vừa tô bằng cậu, đường vàng đi qua cột không ở hàng 2 và tránh cả 2 pixel màu hồng. Anh vẫn có 4 cột, 5 hàng, xem sim chưa xóa điểm ảnh.",
+      "speechSha256": "ee74d2b67c018841aaa1478fa6b85b56ee5e0ae70976d85cc0d5d0314c8bf0a4"
     },
     {
       "id": 38,
-      "rms": 0.10789951682090759,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 14.53
+      "label": "Brush and eraser 4",
+      "expected": "Bây giờ em bấm Tẩy và kéo trên pixel ở cột hai, hàng hai. Màu hồng tại pixel đó biến mất vì mask đã được gỡ. Pixel ở cột một vẫn được bảo vệ. Tẩy chỉ gỡ vùng bảo vệ nơi con trỏ đi qua, không xóa pixel và không sửa màu ảnh.",
+      "asr": "Bây giờ em bấm tẩy và kéo trên pixel ở cột 2 hàng 2. Mà hông tại pixel đó biến mất vì mask đã được gỡ. Pixel ở cột 1 vẫn được bảo vệ. Tẩy chỉ gỡ vùng bảo vệ nơi con trỏ đi qua, không xóa pixel và không sửa màu ảnh.",
+      "speechSha256": "70154072915d1ef9543a7a0ca2ecb7bf0b42a1dee348607913e303405f95f8ce"
     },
     {
       "id": 39,
-      "rms": 0.10054191946983337,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 20.6
+      "label": "Brush and eraser 5",
+      "expected": "Em bấm Xem một seam lần nữa. Pixel ở cột hai, hàng hai đã được mở lại, nên seam đi qua pixel này như đường ban đầu. Tổng chi phí trở về khoảng một nghìn hai trăm năm mươi lăm phẩy ba. Phần bảo vệ còn lại ở cột một vẫn được tôn trọng.",
+      "asr": "Em bấm xem một xim lần nữa, Pixel ở Cod 2, hàng 2 đã được mở lại nên xim đi qua Pixel này như đường bàn đầu. Tổng trí phí trở về khoảng 1.255.3, phân bảo vệ còn lại ở Cod 1 vẫn được tôn trọng.",
+      "speechSha256": "3021ebba70faf531d1a769373439d54660ba3a2c3b534a10a732e71b1d519795"
     },
     {
       "id": 40,
-      "rms": 0.11156141757965088,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 11.92
-    },
-    {
-      "id": 41,
-      "rms": 0.1049233004450798,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 16.79
+      "label": "Brush and eraser 6",
+      "expected": "Cuối cùng, em bấm Xóa mask để gỡ toàn bộ vùng bảo vệ còn lại. Tẩy dùng khi chỉ muốn sửa một phần vùng đã tô; Xóa mask dùng khi muốn bỏ tất cả. Trong cả hai thao tác, ảnh nguồn vẫn giữ nguyên màu và kích thước.",
+      "asr": "Cuối cùng, em bấm xóa mask để gỡ toàn bộ vùng bảo vệ còn lại. Tây dung khi chỉ muốn sửa 1 phần vùng đạ tô, xóa mask dùng khi muốn bỏ tất cả. Trong cả 2 thao tác, anh Nguồn vẫn giữ nguyên màu và kết thức.",
+      "speechSha256": "eeaff0c16c33cc3b3fb79402477d51fb5f046355be2455249d61b9ed1f330b45"
     },
     {
       "id": 42,
-      "rms": 0.09827239066362381,
-      "longestNearSilenceSeconds": 0.2,
-      "durationSeconds": 10.24
+      "label": "Protection explanation 1",
+      "expected": "Em mở ví dụ bảo vệ điểm ảnh để đối chiếu cùng một ảnh trước và sau khi đặt mask. Ảnh ví dụ có bốn cột, năm hàng. Trước hết, em chạy khi chưa bảo vệ. Seam từ trên xuống đi qua các cột ba, ba, hai, hai, một; tổng năng lượng khoảng một nghìn hai trăm năm mươi lăm phẩy ba. Đường này đi qua pixel ở cột hai, hàng hai.",
+      "asr": "Em mở ví dụ bảo vệ điểm ảnh để đồ chiếu cùng một ảnh trước và sau khi đặt mask. ảnh ví dụ có 4 cột, 5 hàng, trước hết em chạy khi chưa bảo vệ. Xim từ trên xuống đi qua các cột 3, 3, 2, 2, 1, tổng năng lượng khoảng 1.250,3. Đường này đi qua Pixel ở cột 2, hàng 2.",
+      "speechSha256": "a891ff061c435c44e13557d37920a6308f7caa632f9fc394adb5bb382aaa47ed"
     },
     {
       "id": 43,
-      "rms": 0.11493264883756638,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 10.48
+      "label": "Protection explanation 2",
+      "expected": "Bây giờ em bảo vệ đúng pixel ở cột hai, hàng hai và chạy lại. Màu nguồn của ảnh vẫn giữ nguyên, chỉ mask thay đổi. Đường seam mới đi qua các cột hai, một, không, không, một và tránh pixel đã bảo vệ. Tổng chi phí tăng lên khoảng một nghìn ba trăm linh năm phẩy hai. Đây là seam tối ưu trong những đường còn hợp lệ sau khi thêm ràng buộc.",
+      "asr": "Bây giờ em bảo vệ đúng pixel ở cột 2, hàng 2 và chạy lại. Móng nguồn của ảnh vẫn giữ nguyên chỉ mask thay đổi. Đường sim mới đi qua các cột 2 1, 0, 1 và tránh pixel đã bảo vệ. Tòng chi phí tăng lên khoảng 1.305.2. Đây là sim tối yêu trong những đường còn hợp lệ sau khi thêm giảng buộc.",
+      "speechSha256": "7cf59e552c2b40e04cd3645ad900aa4c050d80a64de197368d64fb550dc20691"
     },
     {
       "id": 44,
-      "rms": 0.10105312615633011,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 13.6
+      "label": "Protection explanation 3",
+      "expected": "Trong bảng quy hoạch động, ô được bảo vệ có chi phí đê bằng vô cùng. Năng lượng riêng của pixel vẫn khoảng hai trăm linh một. Như vậy, mask không sửa màu nguồn và không làm năng lượng biến mất; nó loại pixel này khỏi đường đi. Các ô phía sau chỉ xét những tiền nhiệm có đường hợp lệ.",
+      "asr": "Trong bản quy hoạch động, O được bảo vệ có chi phí đe bằng vô cùng. Năng lượng riêng của Pixel vẫn khoảng 201. Như vậy, Mask không sửa màu nguồn và không làm năng lượng biến mất, nói loại Pixel này khỏi đường đi. Các ông phía sau chỉ xét những tiền nhận có đường hợp lệ.",
+      "speechSha256": "02fb07edc0163665943785b2cb37d14a58f301ff5973c5ca2117dabeee0efeb3"
     },
     {
       "id": 45,
-      "rms": 0.10562064498662949,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 13.5
+      "label": "Protection explanation 4",
+      "expected": "Em chọn xóa seam có bảo vệ. Chiều rộng giảm từ bốn xuống ba, chiều cao vẫn là năm. Pixel được bảo vệ không bị xóa; nó chuyển từ cột hai sang cột một, vẫn ở hàng hai, vì một pixel bên trái đã bị loại. Chương trình đối chiếu dữ liệu màu và mask thật của ảnh mới với ảnh nguồn. Thông báo xác nhận cho thấy màu đỏ hai mươi ba, lục bốn mươi ba, lam hai mươi và alpha hai trăm năm mươi lăm được giữ nguyên.",
+      "asr": "Em chọn xóa sim có bảo vệ. Châu rộng giảm từ 4 xuống 3, chiều cao vấn là 5. Pixel được bảo vệ không bị xóa, nó chuyển từ Cột 2 sang Cột 1. Vấn ở hàng 2, vì một pixel bên trái đã bị loại. Chương trình đối chiếu dữ liệu màu và mask thật của anh mới với ảnh nguồn. Thông báo xác nhận cho thấy màu đỏ 23, lục 43, làm 20 và an pha 255 được giữ nguyên.",
+      "speechSha256": "6b39eb44b25f7a3e84bfeba112b96fee3160ea073e786832b5a1ad2b39553cbf"
     },
     {
       "id": 46,
-      "rms": 0.10684337466955185,
-      "longestNearSilenceSeconds": 0.30000000000000004,
-      "durationSeconds": 13.44
+      "label": "Protection explanation 5",
+      "expected": "Tiếp theo, em bảo vệ cả hàng hai. Mọi seam dọc từ trên xuống dưới đều phải đi qua hàng này, nên không còn đường hợp lệ. Chương trình báo không có seam và giữ ảnh bốn nhân năm. Nó không bỏ qua vùng bảo vệ để cố thu nhỏ ảnh.",
+      "asr": "Tiếp theo, em bảo vệ cả hàng 2. Mọi sim dọc từ trên xuống dưới đều phải đi qua hàng này, nên không còn đường hợp lệ. Chương trình báo không có sim và giữ ảnh 4 nhân năm, nó không bỏ qua vùng bảo vệ để cứu thu nhỏ anh.",
+      "speechSha256": "e6ed6206b3cca012cac0af6f46f2ed89e350744810c920ce9c6c7a5759afe980"
     },
     {
       "id": 47,
-      "rms": 0.10122084617614746,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 15.97
+      "label": "Protection explanation 6",
+      "expected": "Bảng đê cho thấy toàn bộ hàng được bảo vệ và các ô không còn đường đi phía sau đều mang giá trị vô cùng. Khi dùng ảnh riêng, người dùng có thể tô bằng cọ, xóa bằng tẩy rồi chạy lại. Tắt lớp hiển thị mask chỉ ẩn màu phủ, không gỡ bảo vệ. Các hình trong đoạn này là checkpoint thật, được giữ trên màn hình để đối chiếu từng kết quả.",
+      "asr": "Bản đe cho thấy toàn bộ hàng được bảo vệ và các ô không còn đường đi phía sau đều mang giá trị vô cùng. Khi dùng ảnh riêng, người dùng có thể tô bằng cọ, xóa bằng tầy rồi chạy lại, tắt lớp hiển thị mask chỉ ẩn màu phủ không gỡ bảo vệ. Các hình trong loạn này là checkpoint thật, được giữ trên màn hình để đối chiếu từng kết quả.",
+      "speechSha256": "23433fac2d0a5ac2fe04651ead4d222e7cfa90d80284daf1e90a3bc248447370"
     },
     {
-      "id": 48,
-      "rms": 0.10188522189855576,
-      "longestNearSilenceSeconds": 0.4,
-      "durationSeconds": 13.81
+      "id": 54,
+      "label": "Original narration paragraph 31",
+      "expected": "DP tối ưu một seam hiện tại, chưa bảo đảm chuỗi xóa tối ưu. Một ảnh thật cũng chưa đủ đánh giá chất lượng trên mọi ảnh. Nên thử thêm nhiều dạng ảnh và đánh giá người xem có hiểu quyết định không. Sau đây em xin kết thúc phần trình bày, em cảm ơn cô đã lắng nghe và hỗ trợ.",
+      "asr": "đi vì tối yêu một sinh hiện tại, chưa bà đảm trụi xóa tối yêu. Một đảnh thật cũng chưa đủ đánh giá chất lượng trên mọi ảnh, nên thử thêm nhiều dạ ảnh và đánh giá người xem có hiểu quyết định không. Sau đây em xin kết thúc phần trình bày, em cảm ơn cô đã lắng nghe và hỗ trợ.",
+      "speechSha256": "d201c59102dd5ea91a1303a6a2585b9431cb5f531ff8401c9317800e35c9b350"
     }
-  ]
+  ],
+  "limitation": "ASR is supporting evidence, may misrecognize terms; human listening review was not performed"
 }

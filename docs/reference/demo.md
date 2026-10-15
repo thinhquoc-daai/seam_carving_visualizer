@@ -21,10 +21,10 @@ Bấm **Ví dụ bảo vệ điểm ảnh** ở vùng đầu vào. Ảnh PNG là
 
 Mỗi nút trên khởi tạo từ cùng ảnh gốc của ví dụ. Với ảnh của người dùng, **Cọ vẽ**, **Tẩy**, **Xóa mask** vẫn điều khiển mask thật. Lớp hiển thị **Mask** chỉ bật/tắt màu phủ, không gỡ bảo vệ.
 
-Video chính [video_demo.mp4](../../media/video_demo.mp4) trình bày đoạn này tại **06:02–07:41**, có lời đọc đầy đủ. Toàn bộ video dùng cùng một giọng tiếng Việt tổng hợp cục bộ. Hình bảo vệ là checkpoint thật có chú thích; MP3 nguồn giữ nguyên. [Lời thuyết minh](../../media/thuyet_minh_day_du.md) và [hồ sơ xác minh](../assets/full_voice_demo/validation.json).
+Video chính [video_demo.mp4](../../media/video_demo.mp4) trình bày đoạn này tại **08:34–10:13**, có lời đọc đầy đủ. Toàn bộ video dùng cùng một giọng tiếng Việt tổng hợp cục bộ. Hình bảo vệ là checkpoint thật có chú thích; MP3 nguồn giữ nguyên. [Lời thuyết minh](../../media/thuyet_minh_day_du.md) và [hồ sơ xác minh](../assets/full_voice_demo/validation.json).
 
 ## Thử chu trình thu nhỏ
 
 Trong **Thao tác ảnh**, chọn **Xem một seam** để chạy một lượt mà không xóa. Các thao tác này tự chọn 4096 pixel/nhịp; có thể đổi về từng dòng để quan sát. Chọn **Xóa một seam** hoặc nhập kích thước đích và chọn **Thu nhỏ đến đích**: quan sát DP hoàn tất, seam được giữ lại rồi xóa, kích thước giảm đúng một pixel và bảng D khởi tạo lại trên ảnh mới. Thanh quy trình phản ánh từng giai đoạn. Thử tạm dừng, tiếp tục, hủy; mở lịch sử để đối chiếu từng lượt. Mở bảng so sánh phía dưới, tải PNG hoặc reset ảnh gốc.
 
-Thao tác Cọ vẽ/Tẩy/Xóa mask được quay trực tiếp tại **04:44–05:53**, có lời đọc cùng giọng cục bộ. Xem [kịch bản và kiểm tra thao tác](../testing/brush_eraser_demo.md).
+Thao tác Cọ vẽ/Tẩy/Xóa mask được quay trực tiếp tại **07:16–08:25**, có lời đọc cùng giọng cục bộ. Xem [kịch bản và kiểm tra thao tác](../testing/brush_eraser_demo.md).
