@@ -101,7 +101,8 @@ export default function ImageLearningLab({ image, direction, canEdit, focus, onV
     if (live.x < x0 || live.x >= x0 + cols || live.y < y0 || live.y >= y0 + rows) {
       const next = focusWindowOrigin(live.x, live.y, width, height, cols, rows); setOx(next.x); setOy(next.y);
     }
-  }, [live, width, height, cols, rows, x0, y0]);
+  // Follow a new algorithm event; manual panning while paused must stay put.
+  }, [live, width, height, cols, rows]);
   const cells: { x: number; y: number; index: number; rgb: number[]; protected: boolean }[] = [];
   if (image) for (let y = y0; y < y0 + rows; y++) for (let x = x0; x < x0 + cols; x++) {
     const index = y * width + x; cells.push({ x, y, index, rgb: Array.from(image.data.slice(index * 4, index * 4 + 3)), protected: !!image.mask[index] });

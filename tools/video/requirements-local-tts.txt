@@ -1,2 +1,0 @@
-# All speech inference runs on the local CPU with the public model cached first.
-vieneu==3.8.3

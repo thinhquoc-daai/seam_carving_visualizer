@@ -1,16 +1,16 @@
 {
   "environment": {
-    "timestamp": "2026-10-06T12:50:14Z",
-    "python": "3.14.7",
+    "timestamp": "2026-10-16T15:54:41Z",
+    "python": "3.12.14",
     "chrome": {
       "protocolVersion": "1.3",
-      "product": "Chrome/154.0.8037.59",
-      "revision": "@b5a24985a2f5ed35909845221b7203c5d8995c8f",
-      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
-      "jsVersion": "15.4.80.11"
+      "product": "Chrome/155.0.8059.40",
+      "revision": "@cfaadc5a132d78e1828635aa8405a499f3e14864",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "jsVersion": "15.5.35.20"
     },
-    "url": "http://127.0.0.1:5173/",
-    "port": 9238,
+    "url": "http://127.0.0.1:5184/",
+    "port": 9244,
     "manifestSha256": "76b3b81f986d5238c8f1160e8a47aafc37d96e924b3ad2cd9bc3ca4bfe2df299",
     "uiInputSha256": {
       "testcases/images/IMG-04.png": "6d9c4bed921106cd376fc38bb6249138f4753a81ff225a55cb984923c5c99890",
@@ -23,9 +23,9 @@
       "testcases/invalid/corrupt.png": "50ed0368b883402241db50860e19ca9b5d7ab9e933c9c089c03303d09228a82c",
       "testcases/invalid/oversize.png": "5b5889cf2c442c916b1d53994ced1f8c81fc86df157ba0e74d28b7b6b28727b3"
     },
-    "harnessSha256": "fc65599781ee6cc35552ec4ea12c6e3d5ef178312a964b139c12438f4fffb30b",
+    "harnessSha256": "0139c875dee1928c1e97fa1975d9a18a738516d25590c0d42e44e6c318bc7324",
     "appSourceSha256": {
-      "App.tsx": "3c96cc6a3675aabb7beb2b0b213a77deb7ebecfd798df4e9ac3eb8814e1b0672",
+      "App.tsx": "037acafb61ee3a821f0d1bd8cff204595ad20c4a0c0ff85f6be3eece6722f02c",
       "Comparison.tsx": "21b91b3acd052e531135c745717559f15c6da1b57c016053e1e951c01dcd4d84",
       "core.test.ts": "d4fcc4c6514a26c7e11a7c4be69e3ae1cec9f13c647dc387f0a73d87e17fa231",
       "core.ts": "8741ad1a017b4f8823f62031d453df4a95b00c75f9b9a9d0a29f3c5e161a3e58",
@@ -34,20 +34,21 @@
       "execution.test.ts": "3aa6b78a3998a8a5f50430986993fd34aff503074cb1c2323a1253ad22ca8f7b",
       "geometry.test.ts": "461e0b71a5495d2aeb0a542f6b3ad0ebcabd31904b8b81eaaf693a6fcb537f96",
       "geometry.ts": "5310057976d4d6def770ed1293dadfa58066bba4215c7fb79f833451bed79b94",
-      "ImageLearningLab.tsx": "f4b652a9214252900e63d48bce1294c77590376f7041f2e09ea7e4a8bb5f2158",
+      "ImageLearningLab.tsx": "ecd3036426b92026a4979c5d6b5da18501083f44096aacfdeb58769a45a74dc7",
       "learningSession.test.ts": "d9fb177dbfc7453a84f66a510713c1041011ea1c34f694c3b0d794dc1b78e2bc",
       "learningSession.ts": "8dd5774a7c92d0f969eb07f45522e97a5f7ec4d9d9f18c4948531ce797935300",
       "lessonWorker.ts": "25e3902176730261e8251837b56bbf5b92ba3d0ccec1cc90a09e541e132d6d1c",
       "main.tsx": "7cc7752538b32147d2882076b3664f8166361ac77f892029005c7be420095f3c",
-      "product.css": "b60e3a690f1b7a097d26f54f2b1c9b24c6ae199a33c102be65d37a310188acd0",
+      "product.css": "590b7d64b39681e1b1e1f9c5f5a5f9ddcfe932627da5dde852506feab5b24da4",
+      "ProtectionDemo.tsx": "7c00424d2b7ccaec5c312c9a5956781584208b0c197d502e8006d5d5e7a59717",
       "sourceTrace.test.ts": "948f594e30ced2f1a83365652c531f390571b961c809e83ef9be13f34416af46",
       "sourceTrace.ts": "9866eb246dc55fe74db2d54765d2a2cf8ea10f814e18c760b6a00a91a81cc794",
       "style.css": "6a8f448d8e4b4bc2fb503e88d54f92e30c4e811b00efee0f339f392f30bd6481"
     }
   },
   "summary": {
-    "total": 33,
-    "passed": 33,
+    "total": 34,
+    "passed": 34,
     "failed": 0
   },
   "checks": [
@@ -68,7 +69,7 @@
         "last": null,
         "starts": 0
       },
-      "durationSeconds": 0.4733187999809161,
+      "durationSeconds": 0.46799999999348074,
       "screenshot": "qa/results/screenshots/UI-01.png"
     },
     {
@@ -88,7 +89,7 @@
         "last": null,
         "starts": 0
       },
-      "durationSeconds": 0.4902200999786146,
+      "durationSeconds": 0.48399999999674037,
       "screenshot": "qa/results/screenshots/UI-02.png"
     },
     {
@@ -108,7 +109,7 @@
         "last": null,
         "starts": 0
       },
-      "durationSeconds": 0.5541721999761648,
+      "durationSeconds": 0.48399999999674037,
       "screenshot": "qa/results/screenshots/UI-03.png"
     },
     {
@@ -128,7 +129,7 @@
         "last": null,
         "starts": 0
       },
-      "durationSeconds": 0.4864738000323996,
+      "durationSeconds": 0.4840000000258442,
       "screenshot": "qa/results/screenshots/UI-04.png"
     },
     {
@@ -159,7 +160,7 @@
         "notice": "Ảnh làm việc 640 × 480; tọa độ và mọi giá trị DP dùng các pixel của ảnh này.",
         "noticeVisible": true
       },
-      "durationSeconds": 0.8797121999668889,
+      "durationSeconds": 0.875,
       "screenshot": "qa/results/screenshots/UI-05.png"
     },
     {
@@ -173,7 +174,7 @@
         "width": 5,
         "height": 4
       },
-      "durationSeconds": 2.084390199976042,
+      "durationSeconds": 2.0469999999913853,
       "screenshot": "qa/results/screenshots/UI-06.png"
     },
     {
@@ -202,7 +203,7 @@
         },
         "starts": 1
       },
-      "durationSeconds": 0.7929565000231378,
+      "durationSeconds": 0.7809999999881256,
       "screenshot": "qa/results/screenshots/UI-07.png"
     },
     {
@@ -214,7 +215,7 @@
         "beforeSha256": "b2970fc1412d382bf8f809d0d6f8be36eb11332cb1a38d9199a5c74410ec7220",
         "energySha256": "e7e8e84bde7ddfd1255073f36d64e93cf20881cb2fd0cce00343bf10639dfa7b"
       },
-      "durationSeconds": 0.1364159999648109,
+      "durationSeconds": 0.125,
       "screenshot": "qa/results/screenshots/UI-08.png"
     },
     {
@@ -328,7 +329,7 @@
           "starts": 1
         }
       },
-      "durationSeconds": 1.2169261999661103,
+      "durationSeconds": 1.0320000000065193,
       "screenshot": "qa/results/screenshots/UI-09.png"
     },
     {
@@ -411,7 +412,7 @@
         },
         "starts": 1
       },
-      "durationSeconds": 1.4190093000070192,
+      "durationSeconds": 1.389999999984866,
       "screenshot": "qa/results/screenshots/UI-10.png"
     },
     {
@@ -559,7 +560,7 @@
           "starts": 1
         }
       },
-      "durationSeconds": 0.26265889999922365,
+      "durationSeconds": 0.20300000000861473,
       "screenshot": "qa/results/screenshots/UI-11.png"
     },
     {
@@ -619,7 +620,7 @@
         },
         "starts": 2
       },
-      "durationSeconds": 1.9782588999951258,
+      "durationSeconds": 1.9530000000086147,
       "screenshot": "qa/results/screenshots/UI-12.png"
     },
     {
@@ -633,7 +634,7 @@
         "decision": null,
         "stored": null,
         "workflow": "Sẵn sàng chạy một lượt DP hoặc thu nhỏ ảnh.",
-        "result": "Kết quả của DP\nChưa có seam hoàn tất\nTổng năng lượng tối thiểu: —",
+        "result": "Kết quả của DP\nSeam dọc: 3 pixel\nTổng năng lượng tối thiểu: 721.4",
         "mode": "4096",
         "width": 3,
         "height": 3,
@@ -655,7 +656,7 @@
         },
         "starts": 2
       },
-      "durationSeconds": 0.5037732999771833,
+      "durationSeconds": 0.5,
       "screenshot": "qa/results/screenshots/UI-13.png"
     },
     {
@@ -730,7 +731,7 @@
         },
         "starts": 2
       },
-      "durationSeconds": 1.7577655999921262,
+      "durationSeconds": 1.75,
       "screenshot": "qa/results/screenshots/UI-14.png"
     },
     {
@@ -759,7 +760,7 @@
         },
         "starts": 3
       },
-      "durationSeconds": 1.2393926000222564,
+      "durationSeconds": 1.2339999999967404,
       "screenshot": "qa/results/screenshots/UI-15.png"
     },
     {
@@ -772,7 +773,7 @@
         "protectedIndex": 51,
         "zoom": "150%"
       },
-      "durationSeconds": 1.2715818999568,
+      "durationSeconds": 1.2650000000139698,
       "screenshot": "qa/results/screenshots/UI-16.png"
     },
     {
@@ -801,7 +802,7 @@
         },
         "starts": 3
       },
-      "durationSeconds": 0.37428829999407753,
+      "durationSeconds": 0.35999999998603016,
       "screenshot": "qa/results/screenshots/UI-17.png"
     },
     {
@@ -830,7 +831,7 @@
         },
         "starts": 5
       },
-      "durationSeconds": 0.6810320999938995,
+      "durationSeconds": 0.6720000000204891,
       "screenshot": "qa/results/screenshots/UI-18.png"
     },
     {
@@ -844,7 +845,7 @@
         "workerStartsDuringStroke": 0,
         "workerStartsAfterRelease": 1
       },
-      "durationSeconds": 2.1600133000174537,
+      "durationSeconds": 2.109000000025844,
       "screenshot": "qa/results/screenshots/UI-19.png"
     },
     {
@@ -880,7 +881,7 @@
         },
         "starts": 3
       },
-      "durationSeconds": 1.7323762999731116,
+      "durationSeconds": 1.7030000000086147,
       "screenshot": "qa/results/screenshots/UI-20.png"
     },
     {
@@ -916,7 +917,7 @@
         },
         "starts": 2
       },
-      "durationSeconds": 2.039613700006157,
+      "durationSeconds": 2.014999999984866,
       "screenshot": "qa/results/screenshots/UI-21.png"
     },
     {
@@ -945,7 +946,7 @@
         },
         "starts": 4
       },
-      "durationSeconds": 1.7970497999922372,
+      "durationSeconds": 1.7809999999881256,
       "screenshot": "qa/results/screenshots/UI-22.png"
     },
     {
@@ -974,7 +975,7 @@
         },
         "starts": 7
       },
-      "durationSeconds": 3.4716764999902807,
+      "durationSeconds": 3.375,
       "screenshot": "qa/results/screenshots/UI-23.png"
     },
     {
@@ -1003,7 +1004,7 @@
         },
         "starts": 13
       },
-      "durationSeconds": 5.633250800019596,
+      "durationSeconds": 5.562000000005355,
       "screenshot": "qa/results/screenshots/UI-24.png"
     },
     {
@@ -1038,7 +1039,7 @@
           10
         ]
       },
-      "durationSeconds": 0.4716125999693759,
+      "durationSeconds": 0.4220000000204891,
       "screenshot": "qa/results/screenshots/UI-25.png"
     },
     {
@@ -1417,7 +1418,7 @@
           "starts": 4
         }
       },
-      "durationSeconds": 20.12145330000203,
+      "durationSeconds": 19.171999999991385,
       "screenshot": "qa/results/screenshots/UI-26.png"
     },
     {
@@ -1446,7 +1447,7 @@
         },
         "starts": 6
       },
-      "durationSeconds": 1.61453329998767,
+      "durationSeconds": 1.437000000005355,
       "screenshot": "qa/results/screenshots/UI-27.png"
     },
     {
@@ -1475,7 +1476,7 @@
         },
         "starts": 7
       },
-      "durationSeconds": 0.5239139000186697,
+      "durationSeconds": 0.5310000000172295,
       "screenshot": "qa/results/screenshots/UI-28.png"
     },
     {
@@ -1484,12 +1485,12 @@
       "expected": "Tệp PNG thật, kích thước bằng ảnh hiện tại",
       "status": "PASS",
       "observed": {
-        "file": "qa/results/downloads/1791290941497728900/seam-carving.png",
+        "file": "qa/results/exports/UI-29.png",
         "width": 640,
         "height": 640,
         "sha256": "70aaf550fc623c55852089912b75eb779a04a48714d2ff5abd294bd0b30881bc"
       },
-      "durationSeconds": 0.12273709999863058,
+      "durationSeconds": 0.23399999999674037,
       "screenshot": "qa/results/screenshots/UI-29.png"
     },
     {
@@ -1517,7 +1518,7 @@
           ]
         ]
       },
-      "durationSeconds": 4.282798899977934,
+      "durationSeconds": 4.282000000006519,
       "screenshot": "qa/results/screenshots/UI-30.png"
     },
     {
@@ -1541,7 +1542,7 @@
           }
         ]
       },
-      "durationSeconds": 0.33237299998290837,
+      "durationSeconds": 0.32800000000861473,
       "screenshot": "qa/results/screenshots/UI-31.png"
     },
     {
@@ -1568,12 +1569,34 @@
               0,
               0
             ],
-            "samples": 63
+            "samples": 62
           }
         ]
       },
-      "durationSeconds": 4.217957099957857,
+      "durationSeconds": 4.14000000001397,
       "screenshot": "qa/results/screenshots/UI-32.png"
+    },
+    {
+      "id": "UI-34",
+      "title": "Dịch cửa sổ khi DP dừng",
+      "expected": "Giữ vùng (5,4) khi dừng; tiếp tục theo pixel khi có sự kiện mới",
+      "status": "PASS",
+      "observed": {
+        "manualOrigin": [
+          5,
+          4
+        ],
+        "originAfterNewEvent": [
+          0,
+          0
+        ],
+        "imageSize": [
+          16,
+          12
+        ]
+      },
+      "durationSeconds": 2.687000000005355,
+      "screenshot": "qa/results/screenshots/UI-34.png"
     },
     {
       "id": "UI-33",
@@ -1583,7 +1606,7 @@
       "observed": {
         "exceptions": []
       },
-      "durationSeconds": 7.100054062902927e-06,
+      "durationSeconds": 0.0,
       "screenshot": "qa/results/screenshots/UI-33.png"
     }
   ],

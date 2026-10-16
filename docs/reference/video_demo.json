@@ -1,0 +1,346 @@
+{
+  "date": "2026-10-16",
+  "videoSha256": "380c8e14656c2058baaf422d278a069c1500922215ce6dfc13af71aa008b165c",
+  "durationSeconds": 790.198005,
+  "frames": 23704,
+  "speechBlocks": 61,
+  "voice": "VieNeu v3 Turbo — Hải Đăng",
+  "fullVideoDecode": "PASS",
+  "fullAudioDecode": "PASS",
+  "humanListeningReview": "NOT_PERFORMED",
+  "status": "PASS",
+  "videoFile": "media/video_demo.mp4",
+  "bytes": 51245754,
+  "codec": "H.264 / AAC",
+  "width": 1600,
+  "height": 1200,
+  "fps": 30,
+  "offlineSpeechSynthesis": true,
+  "originalNarrationPreserved": true,
+  "audioSourceCorrelation": {
+    "status": "PASS",
+    "blocksChecked": 61,
+    "minimumCorrelation": 0.9349513649940491,
+    "maximumOffsetSeconds": 0.123
+  },
+  "reviewScope": "Full decode and source-audio correlation; local ASR of six additional blocks and selected visual checkpoints; no continuous human listening review",
+  "chapters": [
+    {
+      "start": 0,
+      "duration": 15.033333333333333,
+      "label": "Original narration paragraph 1"
+    },
+    {
+      "start": 15.033333333333333,
+      "duration": 7.5,
+      "label": "Original narration paragraph 2"
+    },
+    {
+      "start": 22.53333333333333,
+      "duration": 8.566666666666666,
+      "label": "Original narration paragraph 4"
+    },
+    {
+      "start": 31.099999999999998,
+      "duration": 21.633333333333333,
+      "label": "Original narration paragraph 5"
+    },
+    {
+      "start": 52.733333333333334,
+      "duration": 10.566666666666666,
+      "label": "Original narration paragraph 6"
+    },
+    {
+      "start": 63.3,
+      "duration": 16.833333333333332,
+      "label": "DP explanation: Bài toán con tại từng pixel"
+    },
+    {
+      "start": 80.13333333333333,
+      "duration": 18.1,
+      "label": "DP explanation: Tối ưu cả đường đi"
+    },
+    {
+      "start": 98.23333333333332,
+      "duration": 15.466666666666667,
+      "label": "Original narration paragraph 7"
+    },
+    {
+      "start": 113.69999999999999,
+      "duration": 16.033333333333335,
+      "label": "DP explanation: Năng lượng và quyết định DP"
+    },
+    {
+      "start": 129.73333333333332,
+      "duration": 8.466666666666667,
+      "label": "Original narration paragraph 8"
+    },
+    {
+      "start": 138.2,
+      "duration": 17.533333333333335,
+      "label": "Original narration paragraph 9"
+    },
+    {
+      "start": 155.73333333333332,
+      "duration": 23.566666666666666,
+      "label": "DP explanation: Từ ba tiền nhiệm đến một kết quả"
+    },
+    {
+      "start": 179.29999999999998,
+      "duration": 8.8,
+      "label": "Original narration paragraph 11"
+    },
+    {
+      "start": 188.1,
+      "duration": 15.6,
+      "label": "DP explanation: D lưu chi phí; parent lưu đường đi"
+    },
+    {
+      "start": 203.7,
+      "duration": 16.066666666666666,
+      "label": "Original narration paragraph 12"
+    },
+    {
+      "start": 219.76666666666665,
+      "duration": 10.566666666666666,
+      "label": "Original narration paragraph 13"
+    },
+    {
+      "start": 230.33333333333331,
+      "duration": 14.366666666666667,
+      "label": "Original narration paragraph 14"
+    },
+    {
+      "start": 244.7,
+      "duration": 4.866666666666666,
+      "label": "DP write checkpoint 1"
+    },
+    {
+      "start": 249.56666666666666,
+      "duration": 1.4333333333333333,
+      "label": "DP write checkpoint 2"
+    },
+    {
+      "start": 251.0,
+      "duration": 4.166666666666667,
+      "label": "DP write checkpoint 3"
+    },
+    {
+      "start": 255.16666666666666,
+      "duration": 3.1,
+      "label": "DP write checkpoint 4"
+    },
+    {
+      "start": 258.26666666666665,
+      "duration": 3.2,
+      "label": "DP write checkpoint 5"
+    },
+    {
+      "start": 261.46666666666664,
+      "duration": 14.133333333333333,
+      "label": "Original narration paragraph 16"
+    },
+    {
+      "start": 275.59999999999997,
+      "duration": 19.133333333333333,
+      "label": "DP explanation: Vì sao chỉ cần giữ đường tốt nhất?"
+    },
+    {
+      "start": 294.7333333333333,
+      "duration": 19.466666666666665,
+      "label": "DP explanation: Cấu trúc con tối ưu"
+    },
+    {
+      "start": 314.19999999999993,
+      "duration": 24.333333333333332,
+      "label": "DP explanation: Dùng lại kết quả đã tính"
+    },
+    {
+      "start": 338.53333333333325,
+      "duration": 23.9,
+      "label": "DP explanation: Chi phí tính toán của DP"
+    },
+    {
+      "start": 362.4333333333332,
+      "duration": 6.966666666666667,
+      "label": "Original narration paragraph 19"
+    },
+    {
+      "start": 369.39999999999986,
+      "duration": 5.766666666666667,
+      "label": "Endpoint and backtracking 1"
+    },
+    {
+      "start": 375.1666666666665,
+      "duration": 4.233333333333333,
+      "label": "Endpoint and backtracking 2"
+    },
+    {
+      "start": 379.39999999999986,
+      "duration": 3.2,
+      "label": "Endpoint and backtracking 3"
+    },
+    {
+      "start": 382.59999999999985,
+      "duration": 4.8,
+      "label": "Endpoint and backtracking 4"
+    },
+    {
+      "start": 387.39999999999986,
+      "duration": 26.566666666666666,
+      "label": "DP explanation: DP ảnh hưởng thế nào đến ảnh?"
+    },
+    {
+      "start": 413.9666666666665,
+      "duration": 11.666666666666666,
+      "label": "Original narration paragraph 21"
+    },
+    {
+      "start": 425.6333333333332,
+      "duration": 10.733333333333333,
+      "label": "Original narration paragraph 22"
+    },
+    {
+      "start": 436.36666666666656,
+      "duration": 10.866666666666667,
+      "label": "Brush and eraser 1"
+    },
+    {
+      "start": 447.23333333333323,
+      "duration": 10.966666666666667,
+      "label": "Brush and eraser 2"
+    },
+    {
+      "start": 458.1999999999999,
+      "duration": 10.566666666666666,
+      "label": "Brush and eraser 3"
+    },
+    {
+      "start": 468.76666666666654,
+      "duration": 13.133333333333333,
+      "label": "Brush and eraser 4"
+    },
+    {
+      "start": 481.89999999999986,
+      "duration": 12.466666666666667,
+      "label": "Brush and eraser 5"
+    },
+    {
+      "start": 494.3666666666665,
+      "duration": 11.033333333333333,
+      "label": "Brush and eraser 6"
+    },
+    {
+      "start": 505.39999999999986,
+      "duration": 8.966666666666667,
+      "label": "Original narration paragraph 24"
+    },
+    {
+      "start": 514.3666666666666,
+      "duration": 17.0,
+      "label": "Protection explanation 1"
+    },
+    {
+      "start": 531.3666666666666,
+      "duration": 17.533333333333335,
+      "label": "Protection explanation 2"
+    },
+    {
+      "start": 548.8999999999999,
+      "duration": 14.433333333333334,
+      "label": "Protection explanation 3"
+    },
+    {
+      "start": 563.3333333333331,
+      "duration": 20.666666666666668,
+      "label": "Protection explanation 4"
+    },
+    {
+      "start": 583.9999999999998,
+      "duration": 11.266666666666667,
+      "label": "Protection explanation 5"
+    },
+    {
+      "start": 595.2666666666664,
+      "duration": 17.3,
+      "label": "Protection explanation 6"
+    },
+    {
+      "start": 612.5666666666664,
+      "duration": 10.733333333333333,
+      "label": "Original narration paragraph 25"
+    },
+    {
+      "start": 623.2999999999997,
+      "duration": 11.366666666666667,
+      "label": "Original narration paragraph 26"
+    },
+    {
+      "start": 634.6666666666664,
+      "duration": 13.7,
+      "label": "Original narration paragraph 27"
+    },
+    {
+      "start": 648.3666666666664,
+      "duration": 13.733333333333333,
+      "label": "Original narration paragraph 28"
+    },
+    {
+      "start": 662.0999999999998,
+      "duration": 12.733333333333333,
+      "label": "Original narration paragraph 29"
+    },
+    {
+      "start": 674.8333333333331,
+      "duration": 12.333333333333334,
+      "label": "Additional live controls: Zoom và ảnh mẫu"
+    },
+    {
+      "start": 687.1666666666665,
+      "duration": 12.566666666666666,
+      "label": "Additional live controls: Cỡ cọ"
+    },
+    {
+      "start": 699.7333333333332,
+      "duration": 13.533333333333333,
+      "label": "Additional live controls: Các lớp hiển thị"
+    },
+    {
+      "start": 713.2666666666665,
+      "duration": 15.2,
+      "label": "Additional live controls: Cửa sổ quan sát"
+    },
+    {
+      "start": 728.4666666666666,
+      "duration": 15.733333333333333,
+      "label": "Additional live controls: Tốc độ và biến trong lõi"
+    },
+    {
+      "start": 744.1999999999999,
+      "duration": 14.9,
+      "label": "Additional live controls: Hủy và khôi phục ảnh"
+    },
+    {
+      "start": 759.0999999999999,
+      "duration": 16.9,
+      "label": "Original narration paragraph 30"
+    },
+    {
+      "start": 775.9999999999999,
+      "duration": 14.133333333333333,
+      "label": "Original narration paragraph 31"
+    }
+  ],
+  "coverage": [
+    "upload PNG/JPEG and sample images",
+    "RGB, E, D, parent and code execution",
+    "recurrence, optimality, reuse and complexity",
+    "endpoint and backtracking",
+    "vertical/horizontal seam and removal",
+    "target resizing, pause/resume/cancel/reset",
+    "brush, eraser, clear mask and protection comparison",
+    "history, PNG export and image comparison",
+    "zoom, brush size, visible layers and observation window",
+    "speed levels and core locals"
+  ]
+}

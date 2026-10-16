@@ -2,7 +2,7 @@
 
 ## 1. Phạm vi và mốc kết quả
 
-Kết quả được tổng hợp từ các file máy đọc, không điền số liệu benchmark bằng tay. Mốc correctness/benchmark: **2026-10-06T12:51:07.202Z**; mốc UI: **2026-10-06T12:50:14Z** (UTC). Fingerprint source, manifest và input UI đã đối chiếu với bản hiện tại trước khi tạo tài liệu.
+Kết quả được tổng hợp từ các file máy đọc, không điền số liệu benchmark bằng tay. Mốc correctness/benchmark: **2026-10-16T15:57:04.650Z**; mốc UI: **2026-10-16T15:54:41Z** (UTC). Fingerprint source, manifest và input UI đã đối chiếu với bản hiện tại trước khi tạo tài liệu.
 
 Mục tiêu đánh giá: thuật toán tìm seam đúng, trạng thái từng bước trung thực, xóa seam/mask nhất quán và workflow thao tác sử dụng được. Các phép kiểm tra hình ảnh xác nhận pixel/kích thước; chưa chấm chất lượng thẩm mỹ hoặc mức độ bảo toàn ngữ nghĩa vật thể.
 
@@ -14,8 +14,8 @@ Mục tiêu đánh giá: thuật toán tìm seam đúng, trạng thái từng b�
 | CPU | Intel(R) Core(TM) Ultra 7 255H |
 | CPU logic / RAM hệ thống | 16 / 31.37 GiB |
 | Node | v24.21.0 |
-| Python QA | 3.14.7 |
-| Trình duyệt | Chrome/154.0.8037.59 |
+| Python QA | 3.12.14 |
+| Trình duyệt | Chrome/155.0.8059.40 |
 | Viewport | 1440 × 1000; 1024 × 1000; 390 × 1000, DPR 1 |
 
 Không đo peak memory của thuật toán hoặc FPS. Các dependency và công thức bộ dữ liệu được lưu trong lockfile, `qa/requirements.txt` và manifest.
@@ -30,7 +30,7 @@ Không đo peak memory của thuật toán hoặc FPS. Các dependency và công
 | Biến đổi đầu vào | 5/5 | 0 |
 | Integrity | 31/31 | 0 |
 | Tổng runner dữ liệu | 97/97 | 0 |
-| UI Chrome | 33/33 | 0 |
+| UI Chrome | 34/34 | 0 |
 | Kiểm tra thủ công MAN-01…MAN-04 | NOT_RUN | Chưa kết luận |
 
 Typecheck: PASS. Production build: PASS. Kết luận đối với **phạm vi tự động đã chạy**: **ĐẠT**. Không suy ra coverage source 100% hoặc toàn bộ bộ nộp đã hoàn thiện.
@@ -43,18 +43,18 @@ Mỗi cấu hình có 2 warm-up bị loại, 7 mẫu đo tuần tự. Bảng dù
 
 | Dataset | Hướng | Kích thước | Pixel | E | Điền D | Truy vết | Xóa | Tổng median | Tổng p95 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| PERF-32 | Dọc | 32 × 32 | 1,024 | 0.010 | 0.294 | 0.006 | 0.061 | 0.519 | 1.239 |
-| PERF-32 | Ngang | 32 × 32 | 1,024 | 0.009 | 0.266 | 0.005 | 0.067 | 0.383 | 0.701 |
-| PERF-64 | Dọc | 64 × 64 | 4,096 | 0.033 | 0.794 | 0.009 | 0.088 | 0.947 | 2.528 |
-| PERF-64 | Ngang | 64 × 64 | 4,096 | 0.044 | 0.679 | 0.008 | 0.257 | 1.123 | 1.627 |
-| PERF-128 | Dọc | 128 × 128 | 16,384 | 0.158 | 2.692 | 0.018 | 0.355 | 3.394 | 4.234 |
-| PERF-128 | Ngang | 128 × 128 | 16,384 | 0.166 | 2.512 | 0.018 | 1.194 | 4.765 | 6.293 |
-| PERF-256 | Dọc | 256 × 256 | 65,536 | 0.722 | 10.719 | 0.049 | 1.362 | 13.296 | 17.302 |
-| PERF-256 | Ngang | 256 × 256 | 65,536 | 0.485 | 10.933 | 0.032 | 3.868 | 17.221 | 19.164 |
-| IMG-15 | Dọc | 640 × 400 | 256,000 | 2.835 | 51.787 | 0.150 | 6.548 | 61.675 | 75.565 |
-| IMG-15 | Ngang | 640 × 400 | 256,000 | 3.651 | 55.116 | 0.240 | 20.566 | 102.419 | 162.932 |
-| IMG-16 | Dọc | 640 × 640 | 409,600 | 9.381 | 101.768 | 0.202 | 14.606 | 121.853 | 187.170 |
-| IMG-16 | Ngang | 640 × 640 | 409,600 | 5.633 | 100.527 | 0.210 | 33.357 | 155.353 | 187.781 |
+| PERF-32 | Dọc | 32 × 32 | 1,024 | 0.009 | 0.271 | 0.005 | 0.025 | 0.318 | 0.732 |
+| PERF-32 | Ngang | 32 × 32 | 1,024 | 0.010 | 0.251 | 0.004 | 0.071 | 0.372 | 0.584 |
+| PERF-64 | Dọc | 64 × 64 | 4,096 | 0.043 | 0.839 | 0.009 | 0.089 | 1.016 | 2.010 |
+| PERF-64 | Ngang | 64 × 64 | 4,096 | 0.031 | 0.619 | 0.007 | 0.228 | 0.996 | 1.383 |
+| PERF-128 | Dọc | 128 × 128 | 16,384 | 0.154 | 2.609 | 0.017 | 0.334 | 3.191 | 5.197 |
+| PERF-128 | Ngang | 128 × 128 | 16,384 | 0.165 | 2.597 | 0.017 | 0.961 | 4.342 | 6.462 |
+| PERF-256 | Dọc | 256 × 256 | 65,536 | 0.576 | 10.334 | 0.038 | 1.206 | 12.397 | 13.797 |
+| PERF-256 | Ngang | 256 × 256 | 65,536 | 0.478 | 9.930 | 0.028 | 3.934 | 16.040 | 20.727 |
+| IMG-15 | Dọc | 640 × 400 | 256,000 | 2.971 | 41.832 | 0.067 | 8.228 | 54.316 | 56.981 |
+| IMG-15 | Ngang | 640 × 400 | 256,000 | 2.565 | 43.739 | 0.098 | 21.965 | 72.742 | 95.776 |
+| IMG-16 | Dọc | 640 × 640 | 409,600 | 7.689 | 77.009 | 0.161 | 11.774 | 102.676 | 116.897 |
+| IMG-16 | Ngang | 640 × 640 | 409,600 | 4.194 | 70.146 | 0.146 | 29.244 | 112.751 | 131.279 |
 
 ![Thời gian điền DP đo trên nhiễu xác định](../../qa/results/dp-timing.png)
 
@@ -64,9 +64,9 @@ Biểu đồ chỉ dùng nhóm PERF cùng cách tạo nhiễu và không mask. I
 
 | Dataset | Kích thước | Số mẫu sau warm-up | Median LearningSession (ms) |
 |---|---|---:|---:|
-| PERF-64 | 64 × 64 | 5 | 3.241 |
-| PERF-256 | 256 × 256 | 5 | 50.489 |
-| IMG-15 | 640 × 400 | 5 | 184.364 |
+| PERF-64 | 64 × 64 | 5 | 3.255 |
+| PERF-256 | 256 × 256 | 5 | 48.357 |
+| IMG-15 | 640 × 400 | 5 | 175.738 |
 
 Đo phiên gồm tính E, chạy D và tạo dữ liệu snapshot theo 4096 pixel/nhịp. Không gồm truyền Worker, lịch 32/220 ms, React/Canvas, thời gian đọc của người dùng hoặc FPS. Do đó thời gian trình diễn trên UI sẽ khác thời gian lõi.
 

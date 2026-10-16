@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-16",
+  "status": "PASS",
+  "scope": "Four-folder submission, source installation/build, fixtures, final video and matching Word/PDF",
+  "typecheck": "PASS",
+  "unitTests": {
+    "passed": 37,
+    "total": 37
+  },
+  "build": "PASS",
+  "dataChecks": {
+    "total": 97,
+    "passed": 97,
+    "failed": 0
+  },
+  "chromeUiChecks": {
+    "total": 34,
+    "passed": 34,
+    "failed": 0
+  },
+  "regressionFix": "Manual viewport remains at (5,4) while paused; new algorithm event follows active pixel (UI-34)",
+  "video": {
+    "sha256": "380c8e14656c2058baaf422d278a069c1500922215ce6dfc13af71aa008b165c",
+    "durationSeconds": 790.198005,
+    "speechBlocks": 61,
+    "fullVideoDecode": "PASS",
+    "fullAudioDecode": "PASS",
+    "audioBlocksMatched": 61,
+    "humanListeningReview": "NOT_PERFORMED"
+  },
+  "sourceDelivery": {
+    "cleanNpmCi": {
+      "status": "PASS",
+      "exitCode": 0,
+      "installedPackages": 103
+    },
+    "typecheck": "PASS",
+    "unitTests": {
+      "status": "PASS",
+      "passed": 37,
+      "total": 37
+    },
+    "build": "PASS",
+    "externalFixtureLayout": {
+      "status": "PASS",
+      "datasets": 26,
+      "dataChecksPassed": 97
+    },
+    "chromeUiChecks": {
+      "total": 34,
+      "passed": 34,
+      "failed": 0
+    },
+    "verifiedOutsideOriginalRepository": true,
+    "referenceToOriginalNodeModules": false,
+    "uiRegression34": "PASS",
+    "verificationTimestampUtc": "2026-10-16T16:10:33Z"
+  },
+  "sizeLimitBytes": 400000000,
+  "distribution": "Local folder and ZIP; no external download link required for direct upload",
+  "externalSharingAccessVerified": false,
+  "limitations": [
+    "No user-comprehension study, real touch-device test, Firefox/Safari, FPS or peak-memory measurement",
+    "No continuous human listening review of the video; technical, ASR and selected visual checks performed"
+  ],
+  "report": {
+    "wordSha256": "9dbaef3076628b93874a804c1458f486ddcbeaad83405f135b542f1b252cc457",
+    "pdfSha256": "f91efd8ffcd91fde95664f5f2e7e1c42d292e3822c7060d3c94df56e51e6acc2",
+    "pages": 47,
+    "visualReview": "PASS"
+  },
+  "runtimeChangesFromBaseline": [
+    "src/ImageLearningLab.tsx",
+    "media/video_demo.mp4"
+  ],
+  "coreAlgorithmUnmodified": true,
+  "trackedFilesMatchingGitignore": 0,
+  "productionFilesUntracked": 61
+}

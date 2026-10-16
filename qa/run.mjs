@@ -1,5 +1,5 @@
 import {build} from 'vite';
-import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {readFileSync,writeFileSync,mkdirSync,existsSync} from 'node:fs';
 import {resolve,dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
@@ -7,25 +7,27 @@ import {inflateSync} from 'node:zlib';
 import os from 'node:os';
 import {performance} from 'node:perf_hooks';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..'),out=resolve(root,'qa/results');mkdirSync(out,{recursive:true});
-const manifest=JSON.parse(readFileSync(resolve(root,'testcases/manifest.json'),'utf8'));
+const dataRoot=existsSync(resolve(root,'testcases/manifest.json'))?resolve(root,'testcases'):resolve(root,'../../Testcase/testcases');
+const filePath=(relative)=>relative.startsWith('testcases/')?resolve(dataRoot,relative.slice(10)):resolve(root,relative);
+const manifest=JSON.parse(readFileSync(filePath('testcases/manifest.json'),'utf8'));
 const bundled=await build({configFile:false,logLevel:'silent',build:{write:false,minify:false,target:'es2022',lib:{entry:resolve(root,'qa/runtime.ts'),formats:['es']}}});
 const output=(Array.isArray(bundled)?bundled[0]:bundled).output.find(x=>x.type==='chunk'&&x.isEntry);
 const core=await import('data:text/javascript;base64,'+Buffer.from(output.code).toString('base64'));
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
-const fingerprint={};for(const file of ['src/core.ts','src/learningSession.ts','src/lessonWorker.ts','src/ImageLearningLab.tsx','src/App.tsx','src/DecisionStep.tsx','src/sourceTrace.ts','src/geometry.ts','src/product.css','package-lock.json','package.json','vite.config.ts','testcases/manifest.json','qa/run.mjs','qa/runtime.ts','qa/reference.py','qa/generate.py'])fingerprint[file]=hash(readFileSync(resolve(root,file)));
+const fingerprint={};for(const file of ['src/core.ts','src/learningSession.ts','src/lessonWorker.ts','src/ImageLearningLab.tsx','src/App.tsx','src/DecisionStep.tsx','src/sourceTrace.ts','src/geometry.ts','src/product.css','package-lock.json','package.json','vite.config.ts','testcases/manifest.json','qa/run.mjs','qa/runtime.ts','qa/reference.py','qa/generate.py'])fingerprint[file]=hash(readFileSync(filePath(file)));
 const environment={timestamp:new Date().toISOString(),node:process.version,os:os.type(),release:os.release(),arch:os.arch(),cpu:os.cpus()[0]?.model,logicalCpus:os.cpus().length,totalMemoryBytes:os.totalmem(),fingerprint};
 const assert=(value,message)=>{if(!value)throw Error(message)};
-function input(c){return {width:c.width,height:c.height,data:new Uint8ClampedArray(readFileSync(resolve(root,c.files.rgba.path))),mask:new Uint8Array(readFileSync(resolve(root,c.files.mask.path)))}}
-function expected(c,direction){const meta=JSON.parse(readFileSync(resolve(root,c.files.expected.path),'utf8')).directions[direction],compressed=readFileSync(resolve(root,meta.arrays.path));assert(hash(compressed)===meta.arrays.sha256,'oracle integrity');const blob=inflateSync(compressed),n=c.width*c.height;assert(blob.length===20*n,'oracle binary length');return {...meta,energy:Array.from({length:n},(_,i)=>blob.readDoubleLE(i*8)),distance:Array.from({length:n},(_,i)=>blob.readDoubleLE(n*8+i*8)),parent:Array.from({length:n},(_,i)=>blob.readInt32LE(n*16+i*4))}}
+function input(c){return {width:c.width,height:c.height,data:new Uint8ClampedArray(readFileSync(filePath(c.files.rgba.path))),mask:new Uint8Array(readFileSync(filePath(c.files.mask.path)))}}
+function expected(c,direction){const meta=JSON.parse(readFileSync(filePath(c.files.expected.path),'utf8')).directions[direction],compressed=readFileSync(filePath(meta.arrays.path));assert(hash(compressed)===meta.arrays.sha256,'oracle integrity');const blob=inflateSync(compressed),n=c.width*c.height;assert(blob.length===20*n,'oracle binary length');return {...meta,energy:Array.from({length:n},(_,i)=>blob.readDoubleLE(i*8)),distance:Array.from({length:n},(_,i)=>blob.readDoubleLE(n*8+i*8)),parent:Array.from({length:n},(_,i)=>blob.readInt32LE(n*16+i*4))}}
 function close(a,b,message){assert(a===b||Number.isFinite(a)&&Number.isFinite(b)&&Math.abs(a-b)<=1e-8+Math.abs(b)*1e-12,`${message}: ${a} != ${b}`)}
 function sameArray(a,b,message){assert(a.length===b.length,`${message}: length`);for(let i=0;i<a.length;i++)close(a[i],b[i],`${message}[${i}]`)}
 function invariant(image,energy,direction,result){if(!result)return;const length=direction==='vertical'?image.height:image.width,limit=direction==='vertical'?image.width:image.height;assert(result.seam.length===length,'seam length');let sum=0;result.seam.forEach((v,i)=>{assert(Number.isInteger(v)&&v>=0&&v<limit,'seam bounds');assert(!i||Math.abs(v-result.seam[i-1])<=1,'connectivity');const index=direction==='vertical'?i*image.width+v:v*image.width+i;assert(!image.mask[index],'protected pixel');sum+=energy[index]});close(sum,result.cost,'path energy sum')}
 const checks=[];
 function record(id,group,run){const start=performance.now();try{const details=run()??{};checks.push({id,group,status:'PASS',durationMs:performance.now()-start,...details})}catch(error){checks.push({id,group,status:'FAIL',durationMs:performance.now()-start,error:error.message})}}
 for(const c of manifest.cases){
- record(`${c.id}-FILES`,'integrity',()=>{for(const f of Object.values(c.files))assert(hash(readFileSync(resolve(root,f.path)))===f.sha256,`fixture hash ${f.path}`);return {dataset:c.id}});
+ record(`${c.id}-FILES`,'integrity',()=>{for(const f of Object.values(c.files))assert(hash(readFileSync(filePath(f.path)))===f.sha256,`fixture hash ${f.path}`);return {dataset:c.id}});
  for(const direction of ['vertical','horizontal'])record(`${c.id}-${direction}`,'correctness',()=>{
-  const image=input(c),oracle=expected(c,direction),energy=c.kind==='energy-grid'?Float64Array.from(JSON.parse(readFileSync(resolve(root,c.files.energy.path),'utf8'))):core.energyOf(image);
+  const image=input(c),oracle=expected(c,direction),energy=c.kind==='energy-grid'?Float64Array.from(JSON.parse(readFileSync(filePath(c.files.energy.path),'utf8'))):core.energyOf(image);
   sameArray(energy,oracle.energy,'E');
   const oriented=direction==='vertical'?image:core.transpose(image),oe=direction==='vertical'?energy:core.transposeValues(energy,image.width,image.height);
   const stepper=new core.DpStepper(oe,oriented.mask,oriented.width,oriented.height),actual=stepper.finish();
@@ -35,7 +37,7 @@ for(const c of manifest.cases){
   return {dataset:c.id,direction,width:c.width,height:c.height,pixels:c.width*c.height,oracle:oracle.oracle,cost:actual?.cost??null,seam:actual?.seam??null,removalRounds:oracle.rounds.length};
  });
 }
-for(const [name,file] of Object.entries(manifest.uiFiles))record('UIFILE-'+name,'integrity',()=>{assert(hash(readFileSync(resolve(root,file.path)))===file.sha256,'UI input hash');return {path:file.path}});
+for(const [name,file] of Object.entries(manifest.uiFiles))record('UIFILE-'+name,'integrity',()=>{assert(hash(readFileSync(filePath(file.path)))===file.sha256,'UI input hash');return {path:file.path}});
 for(const c of manifest.invalid)record(c.id,'invalid-core',()=>{let threw=false;try{if(c.operation==='grid')new core.DpStepper(Float64Array.from(c.energy),Uint8Array.from(c.mask),c.width,c.height);else core.removeSeam(input(manifest.cases.find(x=>x.id===c.case)),c.seam,'vertical')}catch{threw=true}assert(threw,'invalid input accepted');return {reason:c.reason}});
 const base=input(manifest.cases.find(c=>c.id==='IMG-05'));
 record('META-01','metamorphic',()=>{const e=core.energyOf(base),a=core.findSeam(base,'vertical',e),b=core.findSeam(base,'vertical',Float64Array.from(e,x=>x+7));assert(JSON.stringify(a.seam)===JSON.stringify(b.seam),'constant shift changes seam');close(b.cost,a.cost+7*base.height,'constant shift cost')});
