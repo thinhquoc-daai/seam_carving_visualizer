@@ -1,116 +1,95 @@
-"""Build a new submission with an explicit allowlist and verify every payload hash."""
+"""Create a four-folder submission using an allowlist; enforce the 400 MB limit."""
 from pathlib import Path
-import argparse,hashlib,json,shutil,os,re,zipfile,datetime
+import argparse,hashlib,json,os,re,shutil,zipfile
 ROOT=Path(__file__).resolve().parents[1]
+LIMIT=400_000_000
+LOCAL_ONLY=('tools/video/','docs/build/','docs/assets/full_voice_demo/','docs/assets/markdown_voice_demo/','docs/assets/video_demo/','docs/assets/brush_eraser_demo/','docs/assets/protection_demo/')
+ROOT_FILES=('README.md','.gitignore','index.html','package.json','package-lock.json','tsconfig.json','vite.config.ts')
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-parser=argparse.ArgumentParser();parser.add_argument('--name',default='Bo_nop_2026-10-12');args=parser.parse_args()
-assert re.fullmatch(r'[A-Za-z0-9_-]+',args.name)
-OUT=ROOT/'submission'/args.name
-assert OUT.resolve().is_relative_to((ROOT/'submission').resolve())
-if OUT.exists():raise SystemExit('Output exists; choose another --name rather than overwrite an existing package.')
-APP=OUT/'Source_code/seam_carving_visualizer'
-source_map={}
-def copy(source,target):
-    target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(source,target)
-    assert sha(source)==sha(target)
-    source_map[source.resolve()]=target.resolve()
-for name in ['src','public','qa','testcases','docs','tools']:
-    for source in (ROOT/name).rglob('*'):
-        if not source.is_file():continue
-        relative=source.relative_to(ROOT)
-        if any(x in relative.parts for x in ['__pycache__','.work','node_modules','build']):continue
-        if source.suffix in ['.pyc','.pid','.zip']:continue
-        if source.name in ['ui-progress.json','vite.stdout.txt','vite.stderr.txt']:continue
-        if name=='docs' and source.suffix in ['.docx','.pdf']:continue
-        if name=='qa' and 'downloads' in relative.parts:
-            ui=json.loads((ROOT/'qa/results/ui.json').read_text(encoding='utf-8'))
-            needed={c.get('observed',{}).get('file') for c in ui['checks']}
-            if relative.as_posix() not in needed:continue
-        copy(source,APP/relative)
-for name in ['README.md','.gitignore','index.html','package.json','package-lock.json','tsconfig.json','vite.config.ts']:
-    copy(ROOT/name,APP/name)
-for source in (ROOT/'testcases').rglob('*'):
-    if source.is_file():copy(source,OUT/'Testcase/testcases'/source.relative_to(ROOT/'testcases'))
-# The source copy is needed for the harness's existing root-relative paths.
-# Use the app copy as canonical for document links from source docs.
-for source in (ROOT/'testcases').rglob('*'):
-    if source.is_file():source_map[source.resolve()]=(APP/source.relative_to(ROOT)).resolve()
-for name in ['report.docx','report.pdf','report_checks.json']:
-    copy(ROOT/'docs/report'/name,OUT/'Report'/name)
-full_voice_path=ROOT/'docs/assets/full_voice_demo/validation.json'
-full_voice=json.loads(full_voice_path.read_text(encoding='utf-8')) if full_voice_path.exists() else None
-if full_voice:
-    assert full_voice['videoSha256']==sha(ROOT/'media/video_demo.mp4'),'Video differs from full-voice validation'
-    assert full_voice['status']=='PASS','Review full voice before packaging'
-    protection=[b for b in full_voice['timeline'] if b['label'].startswith('Protection explanation')]
-    start=protection[0]['start'];end=protection[-1]['start']+protection[-1]['duration']
-    note=(f"Cập nhật video ngày 14/10/2026: video chính Video_demo/video_demo.mp4 dài {full_voice['durationSeconds']:.2f} giây. "
-          f"Toàn bộ {full_voice['speechBlocks']} đoạn dùng cùng một giọng tiếng Việt tổng hợp cục bộ. "
-          f"Demo bảo vệ nằm tại giây {start:.2f}–{end:.2f}, có lời đọc đầy đủ; hình là checkpoint thật có chú thích. "
-          "Lời thuyết minh không được gửi tới dịch vụ TTS. Word/PDF 47 trang vẫn mô tả video nguồn 496,6 giây trước cập nhật.\n")
-    (OUT/'Report/VIDEO_UPDATE.txt').write_text(note,encoding='utf-8')
-    (OUT/'Video_demo').mkdir(parents=True,exist_ok=True)
-    (OUT/'Video_demo/README.md').write_text(note,encoding='utf-8')
-    with (OUT/'Video_demo/README.md').open('a',encoding='utf-8') as readme:
-        readme.write('Xem video_demo.mp4 cho toàn bộ demo có lời. demo_bao_ve_pixel.mp4 là bản nháp cũ 72 giây không lời, giữ để chỉnh tiếp.\n')
-        if full_voice.get('brushEraserFootage'):
-            tools=[b for b in full_voice['timeline'] if b['label'].startswith('Brush and eraser')]
-            readme.write(f"Thao tác Cọ vẽ, Tẩy và Xóa mask được quay trực tiếp tại giây {tools[0]['start']:.2f}–{tools[-1]['start']+tools[-1]['duration']:.2f}, cùng giọng thuyết minh cục bộ.\n")
-elif (ROOT/'docs/assets/video_demo/validation.json').exists():
-    video_info=json.loads((ROOT/'docs/assets/video_demo/validation.json').read_text(encoding='utf-8'))
-    if video_info.get('protectionInsert'):
-        (OUT/'Report/VIDEO_UPDATE.txt').write_text('Cập nhật video ngày 13/10/2026: video chính Video_demo/video_demo.mp4 dài 568,6 giây, đã ghép demo bảo vệ tại 06:26–07:38. Word/PDF 47 trang vẫn mô tả mốc video 496,6 giây trước khi ghép. Đoạn chèn là checkpoint thật có chú thích và không lời; phần thuyết minh trước/sau giữ đúng thứ tự.\n',encoding='utf-8')
-copy(ROOT/'media/video_demo.mp4',OUT/'Video_demo/video_demo.mp4')
-if (ROOT/'media/demo_bao_ve_pixel.mp4').exists():
-    copy(ROOT/'media/demo_bao_ve_pixel.mp4',OUT/'Video_demo/demo_bao_ve_pixel.mp4')
-    if not full_voice:
-        (OUT/'Video_demo/README.md').write_text('Video chính video_demo.mp4 đã ghép demo bảo vệ điểm ảnh tại 06:26–07:38. Clip demo_bao_ve_pixel.mp4 giữ riêng để chỉnh tiếp. Đoạn này dùng ảnh chụp checkpoint thật kèm chú thích, không có lời đọc: đối chiếu trước/sau bảo vệ, giữ pixel sau xóa và mask chặn mọi seam.\n',encoding='utf-8')
-if full_voice:
-    copy(ROOT/'media/voice_demo_full.mp3',OUT/'Video_demo/voice_demo_full.mp3')
-    copy(ROOT/'media/thuyet_minh_day_du.md',APP/'media/thuyet_minh_day_du.md')
-copy(ROOT/'media/thuyet_minh_bo_sung.md',APP/'media/thuyet_minh_bo_sung.md')
-copy(ROOT/'media/README.md',APP/'media/README.md')
-all_md=list(OUT.rglob('*.md'))
-for p in all_md:
-    if p.is_relative_to(APP):original=ROOT/p.relative_to(APP)
-    elif p.is_relative_to(OUT/'Testcase/testcases'):original=ROOT/'testcases'/p.relative_to(OUT/'Testcase/testcases')
-    else:continue
-    def fix(m):
-        url=m.group(2)
-        if url.startswith(('http:','https:','mailto:','#','data:')):return m.group(0)
-        base,sep,anchor=url.partition('#');target=(original.parent/base).resolve()
-        destination=source_map.get(target)
-        if destination is None:
-            if target==ROOT/'media/voice_demo.mp3':return m.group(1)+' (âm thanh nguồn giữ ở workspace)'
-            return m.group(0)
-        return '['+m.group(1)+']('+os.path.relpath(destination,p.parent).replace('\\','/')+(sep+anchor if sep else '')+')'
-    p.write_text(re.sub(r'\[([^\]]+)\]\(([^)]+)\)',fix,p.read_text(encoding='utf-8')),encoding='utf-8')
-(OUT/'README.md').write_text('''# Bộ bàn giao để preview
+def included(p):
+    rel=p.relative_to(ROOT)
+    return not rel.as_posix().startswith(LOCAL_ONLY) and not set(rel.parts)&{'__pycache__','node_modules','.work','build'} and p.suffix not in {'.pyc','.pid','.zip','.log'} and p.name not in {'ui-progress.json','vite.stdout.txt','vite.stderr.txt'}
+def main():
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--output',type=Path,default=ROOT.parent/'Seam_Carving_Final_2026-10-16');args=parser.parse_args()
+    out=args.output.resolve();archive=out.with_suffix('.zip')
+    if out.exists() or archive.exists():raise SystemExit('Output exists; choose a new --output instead of overwriting a delivery.')
+    if out==ROOT or ROOT.is_relative_to(out):raise SystemExit('Output must be a separate delivery folder.')
+    app=out/'Source_code/seam_carving_visualizer';mapping={}
+    def copy(source,target):
+        target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(source,target);assert sha(source)==sha(target);mapping[source.resolve()]=target.resolve()
+    report=ROOT/'docs/report';fixtures=ROOT/'testcases';video=ROOT/'media/video_demo.mp4'
+    if not (report/'report.docx').exists():report=ROOT.parent.parent/'Report'
+    if not (fixtures/'manifest.json').exists():fixtures=ROOT.parent.parent/'Testcase/testcases'
+    if not video.exists():video=ROOT.parent.parent/'Video_demo/video_demo.mp4'
+    acceptance=json.loads((ROOT/'docs/testing/final_acceptance.json').read_text(encoding='utf-8'))
+    assert acceptance['status']=='PASS','Complete clean-source acceptance before creating the final delivery'
+    checks=json.loads((report/'report_checks.json').read_text(encoding='utf-8'))
+    assert checks['status']=='PASS' and checks['visualReviewComplete'],'Review all report pages before packaging'
+    assert sha(report/'report.docx')==checks['sourceSha256'] and sha(report/'report.pdf')==checks['pdfSha256'],'Report changed after verification'
+    meta=json.loads((ROOT/'docs/reference/video_demo.json').read_text(encoding='utf-8'))
+    assert sha(video)==meta['videoSha256']
+    assert meta['fullVideoDecode']==meta['fullAudioDecode']=='PASS'
+    ui=json.loads((ROOT/'qa/results/ui.json').read_text(encoding='utf-8'))
+    needed={c.get('observed',{}).get('file') for c in ui['checks']}
+    for folder in ['src','public','qa','docs','tools']:
+        for p in (ROOT/folder).rglob('*'):
+            if not p.is_file() or not included(p):continue
+            if p.parent in [ROOT/'docs/report',ROOT/'tools/report']:continue
+            if 'downloads' in p.relative_to(ROOT).parts and p.relative_to(ROOT).as_posix() not in needed:continue
+            copy(p,app/p.relative_to(ROOT))
+    for name in ROOT_FILES:copy(ROOT/name,app/name)
+    # One canonical fixture copy; qa/paths.py and qa/run.mjs support this layout.
+    for p in fixtures.rglob('*'):
+        if p.is_file():copy(p,out/'Testcase/testcases'/p.relative_to(fixtures))
+    for name in ['report.docx','report.pdf','report.md','report_checks.json','README.md']:copy(report/name,out/'Report'/name)
+    copy(video,out/'Video_demo/video_demo.mp4')
+    copy(ROOT/'docs/reference/video_demo.json',out/'Video_demo/video_demo.json')
+    mapping[(ROOT/'docs/reference/video_demo.json').resolve()]=(app/'docs/reference/video_demo.json').resolve()
+    for original,dest in list(mapping.items()):
+        if original.suffix!='.md':continue
+        def fix(m):
+            label,url=m.groups()
+            if url.startswith(('http:','https:','mailto:','#','data:')):return m.group(0)
+            base,sep,anchor=url.partition('#');target=mapping.get((original.parent/base).resolve())
+            if target is None:return m.group(0)
+            return '['+label+']('+os.path.relpath(target,dest.parent).replace('\\','/')+(sep+anchor if sep else '')+')'
+        dest.write_text(re.sub(r'\[([^\]]+)\]\(([^)]+)\)',fix,original.read_text(encoding='utf-8')),encoding='utf-8')
+    (out/'README.md').write_text('''# Bộ bàn giao Seam Carving
 
-Source_code chứa ứng dụng, QA và dữ liệu để chạy nguyên đường dẫn. Testcase là bản dữ liệu riêng theo yêu cầu đề; các file dữ liệu và manifest có cùng hash. Report chứa Word, PDF và kết quả kiểm tra. Video_demo chứa MP4 hiện hành.
+Source_code chứa toàn bộ mã ứng dụng, unit test và công cụ kiểm thử. Video_demo chứa video cuối có lời thuyết minh tiếng Việt. Testcase chứa một bản dữ liệu duy nhất cùng expected và manifest. Report chứa Word, PDF và nội dung báo cáo để tìm kiếm.
 
-Từ Source_code/seam_carving_visualizer: chạy npm ci, npm run typecheck, npm test, npm run build; npm run dev để mở demo. Hướng dẫn QA nằm trong qa/README.md. Không có node_modules, cache, model hoặc khung hình sản xuất trong bộ này.
+Tại Source_code/seam_carving_visualizer, chạy `npm ci`, `npm run typecheck`, `npm test`, `npm run build`; chạy `npm run dev` để mở demo. Dùng `npm.cmd` nếu PowerShell chặn npm.ps1. Hướng dẫn QA ở qa/README.md; bộ QA tự tìm dữ liệu ở thư mục Testcase bên cạnh Source_code.
 
-Thông tin video hiện hành nằm trong Video_demo/README.md và Report/VIDEO_UPDATE.txt (nếu có). Thông tin cá nhân trên bìa và quyền truy cập nơi nộp cần người thực hiện xác nhận. Đây chưa phải xác nhận đã nộp bài.
+Không cần model giọng đọc, Python hay công cụ dựng video để chạy ứng dụng. Python chỉ cần khi tái chạy QA hoặc kiểm tra tài liệu. Bộ này không chứa node_modules, cache, model, MP3 rời, clip nháp hoặc khung hình sản xuất. Manifest ghi hash từng file; cả thư mục và ZIP được kiểm tra giới hạn 400.000.000 byte.
+
+Có thể nộp trực tiếp ZIP nếu hệ thống cho phép. Nếu nộp bằng link, chia sẻ quyền tải toàn bộ sản phẩm và thử bằng phiên chưa đăng nhập trước hạn nộp.
 ''',encoding='utf-8')
-(OUT/'Testcase/README.md').write_text('# Bộ testcase\n\nDữ liệu ở testcases/. Chạy QA trong ../Source_code/seam_carving_visualizer theo qa/README.md. Bản sao trong source và bản tại đây dùng cùng dữ liệu; không kèm ZIP tổng hợp trùng lặp.\n',encoding='utf-8')
-bad=[]
-for p in OUT.rglob('*.md'):
-    for url in re.findall(r'\]\(([^)]+)\)',p.read_text(encoding='utf-8')):
-        if not url.startswith(('http:','https:','mailto:','#','data:')) and not (p.parent/url.split('#')[0]).exists():bad.append((str(p.relative_to(OUT)),url))
-assert not bad,bad
-for source in (ROOT/'testcases').rglob('*'):
-    if source.is_file() and source.name!='README.md':
-        assert sha(source)==sha(APP/source.relative_to(ROOT))==sha(OUT/'Testcase/testcases'/source.relative_to(ROOT/'testcases'))
-entries=[{'path':p.relative_to(OUT).as_posix(),'bytes':p.stat().st_size,'sha256':sha(p)} for p in sorted(OUT.rglob('*')) if p.is_file()]
-assert not any(set(e['path'].split('/'))&{'.git','.work','node_modules','chrome-profile','.npm-cache','dist'} for e in entries)
-manifest={'createdDate':full_voice['date'] if full_voice else datetime.date.today().isoformat(),'status':'PREVIEW','files':entries,'totalBytes':sum(e['bytes'] for e in entries),'brokenMarkdownLinks':bad,'testcaseCopiesMatch':True}
-(OUT/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
-archive=OUT.with_suffix('.zip')
-with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
-    for p in sorted(OUT.rglob('*')):
-        if p.is_file():z.write(p,p.relative_to(OUT.parent).as_posix())
-with zipfile.ZipFile(archive) as z:
-    assert z.testzip() is None
-    for entry in entries:assert hashlib.sha256(z.read(OUT.name+'/'+entry['path'])).hexdigest()==entry['sha256']
-print(json.dumps({'directory':str(OUT),'zip':str(archive),'files':len(entries),'uncompressedMiB':round(manifest['totalBytes']/1024**2,2),'zipMiB':round(archive.stat().st_size/1024**2,2),'hashes':'PASS','links':'PASS'},ensure_ascii=False))
+    (out/'Video_demo/README.md').write_text(f"# Video demo cuối\n\nvideo_demo.mp4 dài {meta['durationSeconds']:.2f} giây, gồm {meta['speechBlocks']} đoạn bằng cùng giọng tiếng Việt tạo cục bộ. Có phần DP, công cụ bảo vệ và công cụ quan sát bổ sung. Mốc chương và SHA-256 nằm trong video_demo.json.\n",encoding='utf-8')
+    (out/'Testcase/README.md').write_text('# Bộ testcase\n\nDữ liệu ở testcases/. Có 26 dataset, dữ liệu lỗi và ảnh thử bổ sung; expected, seed và SHA-256 đi kèm. Chạy `npm run qa:run` từ ../Source_code/seam_carving_visualizer; hướng dẫn ở qa/README.md trong thư mục đó. Không cần sao chép dữ liệu vào source.\n',encoding='utf-8')
+    bad=[]
+    for p in out.rglob('*.md'):
+        for url in re.findall(r'\]\(([^)]+)\)',p.read_text(encoding='utf-8')):
+            if not url.startswith(('http:','https:','mailto:','#','data:')) and not (p.parent/url.split('#')[0]).exists():bad.append((p.relative_to(out).as_posix(),url))
+    assert not bad,bad
+    entries=[{'path':p.relative_to(out).as_posix(),'bytes':p.stat().st_size,'sha256':sha(p)} for p in sorted(out.rglob('*')) if p.is_file()]
+    assert not any('/'+bad+'/' in '/'+e['path']+'/' for e in entries for bad in ['.git','.work','node_modules','__pycache__','tools/video'])
+    assert not any(e['path'].endswith('.mp3') or e['path'].endswith('demo_bao_ve_pixel.mp4') for e in entries)
+    total=sum(e['bytes'] for e in entries);assert total<=LIMIT,('Folder exceeds 400 MB',total)
+    manifest={'date':'2026-10-16','status':'COMPLETE','limitBytes':LIMIT,'files':entries,'payloadBytes':total,'totalBytes':0,'brokenMarkdownLinks':bad,'singleFixtureCopy':True}
+    for _ in range(4):
+        (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        actual=total+(out/'manifest.json').stat().st_size
+        if manifest['totalBytes']==actual:break
+        manifest['totalBytes']=actual
+    assert actual<=LIMIT,('Folder including manifest exceeds 400 MB',actual)
+    partial=archive.with_suffix('.partial.zip')
+    with zipfile.ZipFile(partial,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
+        for p in sorted(out.rglob('*')):
+            if p.is_file():z.write(p,out.name+'/'+p.relative_to(out).as_posix())
+    assert partial.stat().st_size<=LIMIT,('ZIP exceeds 400 MB',partial.stat().st_size)
+    with zipfile.ZipFile(partial) as z:
+        assert z.testzip() is None
+        for e in entries:assert hashlib.sha256(z.read(out.name+'/'+e['path'])).hexdigest()==e['sha256']
+    partial.replace(archive)
+    print(json.dumps({'directory':str(out),'zip':str(archive),'files':len(entries),'folderBytes':actual,'zipBytes':archive.stat().st_size,'limitBytes':LIMIT,'hashes':'PASS','links':'PASS'},ensure_ascii=False))
+if __name__=='__main__':main()

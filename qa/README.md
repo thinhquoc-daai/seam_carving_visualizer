@@ -73,3 +73,7 @@ Lệnh này cập nhật tài liệu từ kết quả đã lưu và kiểm tra f
 - Oracle nhỏ vét cạn; oracle lớn là implementation Python riêng của cùng recurrence. Kết quả còn được kiểm tra bằng bất biến, biến đổi đầu vào và hash ảnh/mask sau xóa.
 - Benchmark Node đo mã thuật toán thực, không đo độ trễ Worker, lịch 32/220 ms, render UI hoặc FPS.
 - `PASS` chỉ áp dụng cho tiêu chí và dữ liệu đã chạy. Không suy ra coverage mã nguồn 100%, chất lượng thẩm mỹ hay khả năng chạy trên mọi trình duyệt.
+
+## Bố cục bộ bàn giao cuối
+
+Trong checkout, dữ liệu ở testcases/. Trong bộ bàn giao, chỉ giữ một bản ở Testcase/testcases bên cạnh Source_code; qa/paths.py và qa/run.mjs tự tìm vị trí này. Chạy các lệnh QA từ Source_code/seam_carving_visualizer như bình thường. Ca UI-34 kiểm tra dịch cửa sổ khi DP dừng và tự theo pixel khi có bước mới.

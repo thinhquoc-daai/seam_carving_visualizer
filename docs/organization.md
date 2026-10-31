@@ -1,29 +1,11 @@
-# Tổ chức project và bàn giao
+# Tổ chức repo và bộ bàn giao
 
-Ngày tổ chức: 12/10/2026. Mã ứng dụng trong src, public, QA harness, cấu hình và lockfile giữ nguyên. Tài liệu được chia theo mục đích; bộ nộp được tạo riêng, không sao chép toàn bộ workspace.
+Bản ngày 16/10/2026 giữ mã ứng dụng trong src/public, bộ QA và testcase, báo cáo, tài liệu thuật toán và bằng chứng thực nghiệm. Video cuối ở media/video_demo.mp4; metadata gọn ở docs/reference/video_demo.json.
 
-| Vùng | Nội dung |
-|---|---|
-| src, public | Thuật toán, phiên tính, Worker, giao diện và ảnh mẫu |
-| qa, testcases | Harness, oracle, dữ liệu và bằng chứng thực nghiệm |
-| docs/report | Word, PDF, Markdown và checks |
-| docs/reference | Yêu cầu, thuật toán và demo |
-| docs/development | Tường thuật xây dựng và prompt |
-| docs/testing | Thiết kế testcase, danh mục và đánh giá |
-| docs/assets | Hình, dữ liệu ví dụ, thử ảnh thật và xác minh video |
-| media | Lời nói, MP3 nguồn và MP4 hiện hành |
-| tools/report, tools/video | Công cụ sản xuất và kiểm tra |
-| .work | Dependency cục bộ, model, khung hình và file trung gian; không bàn giao |
+Công cụ dựng phim, lời thoại/âm thanh rời, clip nháp, ảnh sản xuất và model đã bỏ theo dõi khỏi Git; file trên máy được giữ để chỉnh sửa về sau. .work, node_modules, dist và submission tiếp tục được ignore. Không cần các thành phần này trong bản nộp.
 
-Các bản trước và QA cũ được lưu tại thư mục project_archive/2026-10-12_organization bên cạnh checkout. Cache npm và hai profile Chrome ghi hình không còn hoạt động đã được dọn. Khung hình video mới, ASR model và dependency dựng phim vẫn giữ trong .work để sửa tiếp. Các PNG trùng của thử nghiệm ảnh thật được giữ vì hồ sơ và công cụ tham chiếu từng tên.
+`python tools/package_submission.py --output <thu_muc_ban_giao_moi>` tạo thư mục riêng gồm Source_code, Video_demo, Testcase và Report, đồng thời tạo ZIP. Bộ testcase chỉ có một bản tại Testcase/testcases; QA trong source tự tìm dữ liệu ở vị trí này. Không sao chép model, cache, MP3, clip nháp hoặc script dựng video.
 
-Kết quả QA ngày 06/10/2026 vẫn là mốc lịch sử. Kiểm tra sau tổ chức được ghi riêng trong organization-checks.json; không đổi hash lịch sử để làm kiểm tra qua. File publisher qa/report.py đã đổi đường dẫn tài liệu; chỉ xuất ZIP QA khi truyền --bundle.
+Packager kiểm tra link tài liệu, hash từng file và CRC của ZIP; chặn cả thư mục và ZIP vượt 400.000.000 byte. Dùng `python tools/check_workspace.py` để đối chiếu các thành phần giữ lại. [Kiểm tra bản cuối](testing/final_acceptance.json) ghi kết quả cài dependency, typecheck, test, build và bộ dữ liệu trên bản đóng gói.
 
-```powershell
-python tools/check_workspace.py
-python tools/package_submission.py --name Bo_nop_2026-10-12
-```
-
-Packager dùng danh sách cho phép và kiểm tra hash toàn bộ ZIP. Bộ nộp có Source_code, Video_demo, Testcase và Report. Source chứa một bản dữ liệu để harness chạy nguyên đường dẫn; Testcase chứa bản riêng theo đề, cùng hash. Không kèm ZIP testcase tổng hợp trùng lặp. MP3 nguồn, cache, dependency đã cài và file sản xuất không thuộc bộ nộp.
-
-Video hiện hành giữ nguyên; cải thiện truy vết và cách giải thích DP là công việc tiếp theo. Bìa và quyền truy cập nơi nộp do người thực hiện xác nhận. Bộ này phục vụ preview, chưa phải xác nhận đã nộp cho giảng viên.
+Các hồ sơ lịch sử giữ mốc kiểm tra ban đầu; kết quả mới được ghi riêng. Việc nộp hoặc chia sẻ qua dịch vụ lưu trữ cần thực hiện với quyền tải toàn bộ sản phẩm trước hạn.
