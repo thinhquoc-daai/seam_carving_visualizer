@@ -1,17 +1,30 @@
 """Build the submission-facing catalog and evaluation from recorded results."""
 from pathlib import Path
-import collections,hashlib,json,zipfile
+import collections,hashlib,json,zipfile,shutil
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
+from paths import resolve_file
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'qa/results'
-def read(path):return json.loads((ROOT/path).read_text(encoding='utf-8'))
+def read(path):return json.loads(resolve_file(path).read_text(encoding='utf-8'))
 def write(path,text):
     if path.startswith('docs/testing/'):
         text=text.replace('../qa/', '../../qa/').replace('../testcases/', '../../testcases/').replace('(development_ai_report.md)', '(../development/development_ai_report.md)')
-    (ROOT/path).write_text(text+'\n',encoding='utf-8')
-def sha(path):return hashlib.sha256((ROOT/path).read_bytes()).hexdigest()
+    resolve_file(path).write_text(text+'\n',encoding='utf-8')
+def sha(path):return hashlib.sha256(resolve_file(path).read_bytes()).hexdigest()
 manifest=read('testcases/manifest.json');correct=read('qa/results/correctness.json');bench=read('qa/results/benchmark.json');ui=read('qa/results/ui.json');gates=read('qa/results/gates.json');unit=read('qa/results/unit.json')
+# Keep the verified PNG export in a stable, tracked evidence directory. The browser
+# download cache remains ignored; relocating bytes does not change the test result.
+for check in ui['checks']:
+    exported=check.get('observed',{}).get('file')
+    if exported:
+        source=ROOT/exported
+        assert sha(exported)==check['observed']['sha256']
+        target=OUT/'exports'/(check['id']+source.suffix)
+        target.parent.mkdir(parents=True,exist_ok=True)
+        if source.resolve()!=target.resolve():shutil.copy2(source,target)
+        check['observed']['file']=target.relative_to(ROOT).as_posix()
+(OUT/'ui.json').write_text(json.dumps(ui,ensure_ascii=False,indent=2),encoding='utf-8')
 for report in [correct,bench]:
     for path,digest in report['environment']['fingerprint'].items():assert sha(path)==digest,'Stale result: '+path
 for path,digest in gates['fingerprint'].items():assert sha(path)==digest,'Stale gate: '+path
@@ -203,7 +216,7 @@ import sys
 bundle=OUT/'testcase_experiment_bundle.zip'
 if '--bundle' in sys.argv:
     files=[]
-    for folder in [ROOT/'testcases',ROOT/'qa']:
+    for folder in [resolve_file('testcases/manifest.json').parent,ROOT/'qa']:
         for p in folder.rglob('*'):
             if p.is_file() and '__pycache__' not in p.parts and p!=bundle and 'downloads' not in p.parts and p.name not in ['vite.pid','inspect_rescale.py']:
                 files.append(p)
@@ -212,6 +225,8 @@ if '--bundle' in sys.argv:
         exported=result.get('observed',{}).get('file')
         if exported and (ROOT/exported).is_file():files.append(ROOT/exported)
     with zipfile.ZipFile(bundle,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as z:
-        for p in sorted(set(files)):z.write(p,p.relative_to(ROOT).as_posix())
+        for p in sorted(set(files)):
+            name=p.relative_to(ROOT).as_posix() if p.is_relative_to(ROOT) else 'testcases/'+p.relative_to(resolve_file('testcases/manifest.json').parent).as_posix()
+            z.write(p,name)
 print(json.dumps({'status':'PASS' if passed else 'FAIL','source_and_fixture_fingerprints':'MATCH','catalogDatasets':len(manifest['cases']),'bundleBytes':bundle.stat().st_size if '--bundle' in sys.argv else None,'documents':['docs/testing/test_plan.md','docs/testing/testcase_catalog.md','docs/testing/evaluation.md']},ensure_ascii=False))
 raise SystemExit(0 if passed else 1)

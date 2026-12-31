@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse,base64,hashlib,json,platform,struct,time,urllib.request,websocket,tempfile,shutil
 from reference import energy,solve
+from paths import resolve_file
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'qa'/'results';SHOTS=OUT/'screenshots';DOWNLOADS=Path(tempfile.mkdtemp(prefix='seam-qa-downloads-'));SAVEDDOWNLOADS=OUT/'downloads'/str(time.time_ns())
 for folder in [OUT,SHOTS,SAVEDDOWNLOADS]:folder.mkdir(parents=True,exist_ok=True)
 parser=argparse.ArgumentParser();parser.add_argument('--port',type=int,default=9238);parser.add_argument('--url',default='http://127.0.0.1:5173/');args=parser.parse_args()
@@ -40,7 +41,7 @@ def select(value):
 def metrics(width):
     call('Emulation.setDeviceMetricsOverride',{'width':width,'height':1000,'deviceScaleFactor':1,'mobile':False});call('Emulation.setPageScaleFactor',{'pageScaleFactor':1});time.sleep(.1)
 def raw_upload(path):
-    node=call('DOM.getDocument')['root']['nodeId'];node=call('DOM.querySelector',{'nodeId':node,'selector':'input[type=file]'})['nodeId'];call('DOM.setFileInputFiles',{'nodeId':node,'files':[str(ROOT/path)]})
+    node=call('DOM.getDocument')['root']['nodeId'];node=call('DOM.querySelector',{'nodeId':node,'selector':'input[type=file]'})['nodeId'];call('DOM.setFileInputFiles',{'nodeId':node,'files':[str(resolve_file(path))]})
 def ready():wait('[...document.querySelectorAll("button")].some(b=>b.textContent==="Xem một seam"&&!b.disabled)')
 def upload(cid):
     raw_upload(f'testcases/images/{cid}.png');time.sleep(.3);ready()
@@ -85,10 +86,10 @@ def case(cid,title,expected,run):
     results.append(result);(OUT/'ui-progress.json').write_text(json.dumps({'checks':results},ensure_ascii=False,indent=2),encoding='utf-8');print(cid,result['status'],result.get('error',''),flush=True)
 def check(value,message):assert value,message
 def ui_hash():return hashlib.sha256(bytes(js('Array.from(document.querySelector(".canvas-stage canvas").getContext("2d").getImageData(0,0,document.querySelector(".canvas-stage canvas").width,document.querySelector(".canvas-stage canvas").height).data)'))).hexdigest()
-manifest=json.loads((ROOT/'testcases/manifest.json').read_text(encoding='utf-8'))
-ui_inputs={c['files']['image']['path']:hashlib.sha256((ROOT/c['files']['image']['path']).read_bytes()).hexdigest() for c in manifest['cases'] if c['id'] in ['IMG-04','IMG-05','IMG-11','IMG-16']}
-ui_inputs.update({f['path']:hashlib.sha256((ROOT/f['path']).read_bytes()).hexdigest() for f in manifest['uiFiles'].values()})
-oracle=lambda cid,direction:json.loads((ROOT/f'testcases/expected/{cid}.json').read_text(encoding='utf-8'))['directions'][direction]
+manifest=json.loads(resolve_file('testcases/manifest.json').read_text(encoding='utf-8'))
+ui_inputs={c['files']['image']['path']:hashlib.sha256(resolve_file(c['files']['image']['path']).read_bytes()).hexdigest() for c in manifest['cases'] if c['id'] in ['IMG-04','IMG-05','IMG-11','IMG-16']}
+ui_inputs.update({f['path']:hashlib.sha256(resolve_file(f['path']).read_bytes()).hexdigest() for f in manifest['uiFiles'].values()})
+oracle=lambda cid,direction:json.loads(resolve_file(f'testcases/expected/{cid}.json').read_text(encoding='utf-8'))['directions'][direction]
 call('Runtime.enable');call('Page.enable');call('Browser.setDownloadBehavior',{'behavior':'allow','downloadPath':str(DOWNLOADS)})
 call('Page.addScriptToEvaluateOnNewDocument',{'source':'''window.__qaStarts=0;window.__qaReplies=0;window.__qaLastInput=null;window.__qaLastBatch=null;
 const post=Worker.prototype.postMessage;Worker.prototype.postMessage=function(m,...rest){if(m.action==='start'){window.__qaStarts++;window.__qaLastInput={width:m.image.width,height:m.image.height,mask:Array.from(m.image.mask),data:m.image.width*m.image.height<=4096?Array.from(m.image.data):null};this.addEventListener('message',e=>{window.__qaReplies++;const b=e.data.batch;if(b)window.__qaLastBatch={phase:b.phase,cost:b.cost,dpDone:b.dpDone,energyDone:b.energyDone,traceDone:b.traceDone,lastEvent:b.lastEvent};});}return post.call(this,m,...rest);};'''})
@@ -107,7 +108,7 @@ def jpeg_case():
     fresh();raw_upload('testcases/images/UI-JPEG.jpg');time.sleep(.35);ready();image=js('window.__qaLastInput');check((image['width'],image['height'])==(5,4),'JPEG dimensions');expected=solve(5,4,energy(5,4,image['data']),image['mask'],True);button('Xem một seam');complete();s=snapshot();check(abs(s['last']['cost']-expected['cost'])<1e-7,'JPEG DP cost');return {'cost':s['last']['cost'],'oracle':'exhaustive over browser-decoded RGB','width':5,'height':4}
 case('UI-06','JPEG và DP trên dữ liệu đã decode','Ảnh mở được, cost khớp vét cạn trên RGB của ảnh làm việc',jpeg_case)
 def real_input():
-    fresh('IMG-04');s=snapshot();check(s['source'] is None and s['last']['dpDone']==0,'DP precomputed');check(s['last']['energyDone']==9,'E not ready');check(bytes(js('window.__qaLastInput.data'))==(ROOT/'testcases/data/IMG-04.rgba').read_bytes(),'RGB input mismatch');return s
+    fresh('IMG-04');s=snapshot();check(s['source'] is None and s['last']['dpDone']==0,'DP precomputed');check(s['last']['energyDone']==9,'E not ready');check(bytes(js('window.__qaLastInput.data'))==resolve_file('testcases/data/IMG-04.rgba').read_bytes(),'RGB input mismatch');return s
 case('UI-07','Ảnh thật và khởi tạo phiên','RGB khớp input; E = 9/9, D = 0/9, chưa sáng mã',real_input)
 def energy_toggle():
     before=ui_hash();js('[...document.querySelectorAll(".view-controls label")].find(e=>e.textContent==="Energy").querySelector("input").click()');time.sleep(.1);after=ui_hash();check(before!=after,'energy unchanged');js('[...document.querySelectorAll(".view-controls label")].find(e=>e.textContent==="Energy").querySelector("input").click()');return {'beforeSha256':before,'energySha256':after}
@@ -202,7 +203,19 @@ def stable():
         fresh('IMG-11',width);js('window.__qaHeights=[];window.__qaTimer=setInterval(()=>window.__qaHeights.push(["#algorithm",".source-code",".dp-step-details"].map(s=>document.querySelector(s).getBoundingClientRect().height)),20)');button('Xem một seam');complete();js('clearInterval(window.__qaTimer)');spans=js('[0,1,2].map(i=>Math.max(...window.__qaHeights.map(h=>h[i]))-Math.min(...window.__qaHeights.map(h=>h[i])))');check(max(spans)<=1,'unstable height');observations.append({'width':width,'heightSpansPx':spans,'samples':js('window.__qaHeights.length')})
     js('document.querySelector(".learning-layout").scrollIntoView({block:"start",behavior:"instant"})');return {'intervalMs':20,'observations':observations}
 case('UI-32','Độ ổn định khung DP','Dao động chiều cao không quá 1 pixel suốt lượt chạy',stable)
+def manual_viewport():
+    def origin():return js('['+','.join('Number(document.querySelector('+json.dumps('input[aria-label="'+label+'"]')+').value)' for label in ['Cột bắt đầu','Hàng bắt đầu'])+']')
+    fresh('IMG-11');button('Xem một seam');complete()
+    set_input('input[aria-label="Cột bắt đầu"]',5);set_input('input[aria-label="Hàng bắt đầu"]',4)
+    time.sleep(.2)
+    manual=origin()
+    check(manual==[5,4],'manual viewport snapped back to last event')
+    button('Làm lại');wait('window.__qaLastBatch.dpDone===0');step()
+    followed=origin()
+    check(followed==[0,0],'new algorithm event no longer follows active pixel')
+    return {'manualOrigin':manual,'originAfterNewEvent':followed,'imageSize':[16,12]}
+case('UI-34','Dịch cửa sổ khi DP dừng','Giữ vùng (5,4) khi dừng; tiếp tục theo pixel khi có sự kiện mới',manual_viewport)
 case('UI-33','Lỗi JavaScript','Không có Runtime.exceptionThrown trong workflow',lambda:(check(not exceptions,'runtime errors'),{'exceptions':exceptions})[1])
-metadata=call('Browser.getVersion');report={'environment':{'timestamp':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'python':platform.python_version(),'chrome':metadata,'url':args.url,'port':args.port,'manifestSha256':hashlib.sha256((ROOT/'testcases/manifest.json').read_bytes()).hexdigest(),'uiInputSha256':ui_inputs,'harnessSha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'appSourceSha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT/'src').glob('*') if p.is_file()}},'summary':{'total':len(results),'passed':sum(r['status']=='PASS' for r in results),'failed':sum(r['status']=='FAIL' for r in results)},'checks':results,'runtimeExceptions':exceptions}
+metadata=call('Browser.getVersion');report={'environment':{'timestamp':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'python':platform.python_version(),'chrome':metadata,'url':args.url,'port':args.port,'manifestSha256':hashlib.sha256(resolve_file('testcases/manifest.json').read_bytes()).hexdigest(),'uiInputSha256':ui_inputs,'harnessSha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'appSourceSha256':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (ROOT/'src').glob('*') if p.is_file()}},'summary':{'total':len(results),'passed':sum(r['status']=='PASS' for r in results),'failed':sum(r['status']=='FAIL' for r in results)},'checks':results,'runtimeExceptions':exceptions}
 (OUT/'ui.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps(report['summary']),flush=True);ws.close()
 raise SystemExit(1 if report['summary']['failed'] else 0)

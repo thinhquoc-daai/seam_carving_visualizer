@@ -85,6 +85,7 @@ Tiền điều kiện chung: Vite và Chrome riêng đang chạy; fixture không
 | UI-30 | Bảng so sánh | Ảnh gốc đúng size, ba phương pháp cùng kích thước đích | PASS |
 | UI-31 | Responsive | Không tràn ngang ở 1440, 1024, 390 pixel | PASS |
 | UI-32 | Độ ổn định khung DP | Dao động chiều cao không quá 1 pixel suốt lượt chạy | PASS |
+| UI-34 | Dịch cửa sổ khi DP dừng | Giữ vùng (5,4) khi dừng; tiếp tục theo pixel khi có sự kiện mới | PASS |
 | UI-33 | Lỗi JavaScript | Không có Runtime.exceptionThrown trong workflow | PASS |
 
 ## 4. Tiêu chí so sánh và phần chưa chạy

@@ -22,7 +22,7 @@ Bản nguồn Word và bản PDF được tạo từ cùng một nội dung. S�
 
 Thuật toán DP tìm đường seam có tổng năng lượng nhỏ nhất trên ảnh hiện tại. Năng lượng RGB là đầu vào được chuẩn bị trước; việc xóa pixel được thực hiện bởi hàm removeSeam. Khi giảm nhiều pixel, ứng dụng tính lại năng lượng và chạy lại DP sau mỗi lần xóa. Mask cứng loại các pixel bảo vệ khỏi đường đi.
 
-Ví dụ xuyên suốt dùng IMG-05.png kích thước 4 × 5 từ bộ testcase. Toàn bộ 20 giá trị E, D và parent khớp oracle Python vét cạn; thao tác ghi D tại (2,2), cost cuối và dữ liệu sau xóa cũng được đối chiếu trên demo trình duyệt. Bộ QA hiện có 37 ca Vitest, 97 mục kiểm tra dữ liệu và 33 ca UI đều qua trong phạm vi đã chạy. Báo cáo phân biệt kết quả tự động với các mục cảm ứng thật, trình duyệt khác và đánh giá người dùng chưa thực hiện.
+Ví dụ xuyên suốt dùng IMG-05.png kích thước 4 × 5 từ bộ testcase. Toàn bộ 20 giá trị E, D và parent khớp oracle Python vét cạn; thao tác ghi D tại (2,2), cost cuối và dữ liệu sau xóa cũng được đối chiếu trên demo trình duyệt. Bộ QA hiện có 37 ca Vitest, 97 mục kiểm tra dữ liệu và 34 ca UI đều qua trong phạm vi đã chạy. Báo cáo phân biệt kết quả tự động với các mục cảm ứng thật, trình duyệt khác và đánh giá người dùng chưa thực hiện.
 
 Báo cáo trình bày mô hình, cấu trúc dữ liệu, thiết kế và chứng minh thuật toán, ví dụ theo từng bước, quá trình phát triển cùng AI, thiết kế thực nghiệm và đánh giá. Chương sử dụng AI ghi vấn đề phát hiện khi preview, yêu cầu đã chuẩn hóa, cách sửa và bằng chứng kiểm chứng; preview của sinh viên được phân biệt với kiểm thử tự động do trợ lý thực hiện.
 
@@ -445,7 +445,7 @@ Luồng demo đầy đủ bắt đầu từ vùng chọn đầu vào. Người d
 
 Ở vùng Thao tác ảnh, Xem một seam tính và hiển thị đường nhưng giữ nguyên kích thước. Xóa một seam áp dụng đường đã tìm; Thu nhỏ đến đích lặp trên ảnh mới đến chiều đích hoặc dừng khi không còn đường khả thi. Tạm dừng, Tiếp tục và Hủy điều khiển tác vụ nhiều seam; Hủy giữ ảnh đã xử lý tới thời điểm đó. Reset ảnh gốc khôi phục ảnh gốc, mask và lịch sử theo quy tắc đã nêu ở mục 5.2. Lịch sử xóa seam cho biết lượt, kích thước trước/sau, chi phí và bộ đếm; Tải PNG xuất ảnh hiện tại.
 
-Phần so sánh gồm ảnh gốc, Seam Carving, co giãn thông thường và cắt giữa. Nó cho phép quan sát các cách thay đổi kích thước; đây không phải phép so sánh nhiều thuật toán tìm seam hoặc một đánh giá định lượng chất lượng thị giác. Luồng demo cũng cần có một trường hợp mask chặn đường hoặc đầu vào không hợp lệ để giới thiệu cách hệ thống thông báo và giữ trạng thái. Các khả năng trên có bằng chứng UI trong bộ QA; không đồng nghĩa tất cả đã xuất hiện trong MP4 hiện có.
+Phần so sánh gồm ảnh gốc, Seam Carving, co giãn thông thường và cắt giữa. Nó cho phép quan sát các cách thay đổi kích thước; đây không phải phép so sánh nhiều thuật toán tìm seam hoặc một đánh giá định lượng chất lượng thị giác. Luồng demo cũng cần có một trường hợp mask chặn đường hoặc đầu vào không hợp lệ để giới thiệu cách hệ thống thông báo và giữ trạng thái. Video cuối đã bổ sung công cụ quan sát và trường hợp mask chặn seam; đầu vào lỗi được kiểm tra riêng trong bộ QA.
 
 ## 6 Tường thuật quá trình xây dựng demo và sử dụng AI
 
@@ -605,17 +605,17 @@ Bộ QA kiểm tra tự động trong phạm vi xác định; các mục MAN-01 
 
 ### 8.1 Môi trường và mốc đo
 
-**Bảng 16. Môi trường của lượt QA ngày 06 tháng 10 năm 2026**
+**Bảng 16. Môi trường kiểm tra lại ngày 16 tháng 10 năm 2026**
 
 | Thành phần | Ghi nhận |
 | --- | --- |
-| Mốc correctness và benchmark | 2026-10-06T12:51:07.202Z |
-| Mốc UI | 2026-10-06T12:50:14Z |
+| Mốc correctness và benchmark | 2026-10-16T15:57:04.650Z |
+| Mốc UI | 2026-10-16T15:54:41Z |
 | OS | Windows_NT 10.0.26300 / x64 |
 | CPU | Intel(R) Core(TM) Ultra 7 255H |
 | CPU logic và RAM | 16; 31.37 GiB |
 | Node | v24.21.0 |
-| Python và Chrome | 3.14.7; Chrome 154.0.8037.59 |
+| Python và Chrome | 3.12.14; Chrome/155.0.8059.40 |
 | Viewport | 1440 × 1000; 1024 × 1000; 390 × 1000; DPR 1 |
 
 ### 8.2 Kết quả tính đúng đắn và workflow
@@ -630,10 +630,10 @@ Bộ QA kiểm tra tự động trong phạm vi xác định; các mục MAN-01 
 | Kiểm tra biến đổi | 5/5 | 0 |
 | Integrity dataset và file UI | 31/31 | 0 |
 | Tổng runner dữ liệu | 97/97 | 0 |
-| UI Chrome | 33/33 | 0 |
+| UI Chrome | 34/34 | 0 |
 | MAN-01…MAN-04 | NOT_RUN | Chưa kết luận |
 
-Typecheck và production build đều PASS. Kết luận trong phạm vi tự động đã chạy là đạt. 97 mục runner không phải 97 ảnh; 52 ca hướng đã nằm trong 97, không cộng hai nhóm đó lần nữa. Số liệu này không suy ra source coverage 100% hoặc toàn bộ sản phẩm nộp đã đầy đủ.
+Kiểm tra lại ngày 16/10/2026: typecheck, 37/37 unit test, production build, 97/97 mục dữ liệu và 34/34 ca Chrome UI đều đạt. UI-34 kiểm tra dịch cửa sổ khi DP dừng và theo pixel khi có bước mới. Kết quả không đại diện source coverage 100% hoặc khảo sát người dùng.
 
 Đối chiếu kiểm tra mọi E/D/parent của 52 ca; các ca IMG có tới ba lượt xóa ở cả hai hướng, cùng seam/cost và hash RGBA/mask. Unit test bao gồm các lưới nhỏ vét cạn và thời điểm thực thi; UI kiểm tra D ghi trước parent, chuyển chế độ, tọa độ ngang, cọ, input thay đổi và nhiều lượt xóa. Ví dụ IMG-05 đã được kiểm tra lại riêng trong lượt soạn báo cáo, lưu bằng chứng docs/assets/demo-validation.json.
 
@@ -643,18 +643,18 @@ Typecheck và production build đều PASS. Kết luận trong phạm vi tự đ
 
 | Dataset | Hướng | Pixel | Điền D ms | Tổng median ms | Tổng p95 ms |
 | --- | --- | --- | --- | --- | --- |
-| PERF-32 | Dọc | 1,024 | 0.294 | 0.519 | 1.239 |
-| PERF-32 | Ngang | 1,024 | 0.266 | 0.383 | 0.701 |
-| PERF-64 | Dọc | 4,096 | 0.794 | 0.947 | 2.528 |
-| PERF-64 | Ngang | 4,096 | 0.679 | 1.123 | 1.627 |
-| PERF-128 | Dọc | 16,384 | 2.692 | 3.394 | 4.234 |
-| PERF-128 | Ngang | 16,384 | 2.512 | 4.765 | 6.293 |
-| PERF-256 | Dọc | 65,536 | 10.719 | 13.296 | 17.302 |
-| PERF-256 | Ngang | 65,536 | 10.933 | 17.221 | 19.164 |
-| IMG-15 | Dọc | 256,000 | 51.787 | 61.675 | 75.565 |
-| IMG-15 | Ngang | 256,000 | 55.116 | 102.419 | 162.932 |
-| IMG-16 | Dọc | 409,600 | 101.768 | 121.853 | 187.170 |
-| IMG-16 | Ngang | 409,600 | 100.527 | 155.353 | 187.781 |
+| PERF-32 | Dọc | 1,024 | 0.271 | 0.318 | 0.732 |
+| PERF-32 | Ngang | 1,024 | 0.251 | 0.372 | 0.584 |
+| PERF-64 | Dọc | 4,096 | 0.839 | 1.016 | 2.010 |
+| PERF-64 | Ngang | 4,096 | 0.619 | 0.996 | 1.383 |
+| PERF-128 | Dọc | 16,384 | 2.609 | 3.191 | 5.197 |
+| PERF-128 | Ngang | 16,384 | 2.597 | 4.342 | 6.462 |
+| PERF-256 | Dọc | 65,536 | 10.334 | 12.397 | 13.797 |
+| PERF-256 | Ngang | 65,536 | 9.930 | 16.040 | 20.727 |
+| IMG-15 | Dọc | 256,000 | 41.832 | 54.316 | 56.981 |
+| IMG-15 | Ngang | 256,000 | 43.739 | 72.742 | 95.776 |
+| IMG-16 | Dọc | 409,600 | 77.009 | 102.676 | 116.897 |
+| IMG-16 | Ngang | 409,600 | 70.146 | 112.751 | 131.279 |
 
 ![Hình 8. Thời gian điền D trên nhóm PERF cùng pattern và không mask](../assets/dp-timing.png)
 
@@ -664,9 +664,9 @@ Từ 32 × 32 đến 256 × 256, thời gian DP tăng cùng quy mô pixel; kết
 
 | Dataset | Kích thước | Mẫu sau warm up | Median LearningSession ms |
 | --- | --- | --- | --- |
-| PERF-64 | 64 × 64 | 5 | 3.241 |
-| PERF-256 | 256 × 256 | 5 | 50.489 |
-| IMG-15 | 640 × 400 | 5 | 184.364 |
+| PERF-64 | 64 × 64 | 5 | 3.255 |
+| PERF-256 | 256 × 256 | 5 | 48.357 |
+| IMG-15 | 640 × 400 | 5 | 175.738 |
 
 LearningSession cao hơn lõi vì có sự kiện và snapshot để quan sát. Các số đo không phải độ trễ phản hồi UI hoặc tốc độ khung hình; không cộng lịch chờ trình diễn vào thời gian thuật toán. Mẫu thô, min, max và các mốc chi tiết có trong qa/results/benchmark.json và benchmark.csv [5].
 
@@ -705,11 +705,11 @@ Hướng phát triển phù hợp mục tiêu là đánh giá người dùng có
 
 ### 8.7 Phạm vi video và tài liệu trình bày hiện có
 
-Video hiện hành là media/video_demo.mp4, sử dụng media/voice_demo.mp3, dài 496,6 giây, khoảng 8 phút 17 giây. File H.264 có kích thước 1600 × 1200, tốc độ 30 khung hình/giây và âm thanh AAC. Kiểm tra giải mã toàn bộ đạt; tương quan âm thanh giải mã với MP3 nguồn là 0,999983. File MP3 nguồn được giữ nguyên. Bằng chứng nằm trong docs/assets/video_demo/validation.json và timeline.json.
+Video hiện hành là media/video_demo.mp4, dài 790,20 giây, khoảng 13 phút 10 giây. File H.264 có kích thước 1600 × 1200, tốc độ 30 khung hình/giây và âm thanh AAC. Toàn bộ 61 đoạn dùng cùng giọng tiếng Việt Hải Đăng, tổng hợp cục bộ trên CPU; lời đọc không gửi tới dịch vụ TTS. Thời lượng, mốc nội dung và SHA-256 được ghi trong docs/reference/video_demo.json. File âm thanh rời, model và công cụ dựng phim không thuộc bộ bàn giao.
 
-Video minh họa nhập ảnh, Energy, bảng D, quyết định tại (2,2), ghi D trước parent, chọn điểm cuối, truy vết, xóa seam, chạy lại, hướng ngang, mask, điều khiển tác vụ, lịch sử, xuất PNG và so sánh. Đoạn xử lý 127 seam được tua nhanh và ghi nhãn. Hủy tác vụ là ví dụ riêng có nhãn. Đoạn so sánh dùng ảnh chụp giao diện của thử nghiệm trước trên cùng ảnh và kết quả cuối giống từng pixel. Đây là dựng video từ các thao tác và bằng chứng thật, không phải một lần quay liên tục.
+Video minh họa nhập ảnh, Energy, bảng D, quyết định tại (2,2), ghi D trước parent, chọn điểm cuối, truy vết, xóa seam, chạy lại, hướng ngang, lịch sử, xuất PNG và so sánh. Có thao tác Cọ vẽ, Tẩy, Xóa mask; đối chiếu bảo vệ pixel, giữ màu và mask sau xóa, trường hợp không có seam. Sáu đoạn ghi thao tác thật bổ sung ảnh mẫu, zoom/vừa khung, cỡ cọ, lớp hiển thị, cửa sổ RGB/D, tốc độ chạy, biến lõi, Hủy và Reset. Đoạn xử lý nhiều seam được tua nhanh có nhãn; các checkpoint bảo vệ và bảng giải thích DP được giữ để đọc, không trình bày như một lần quay liên tục.
 
-Lời thuyết minh hiện hành ở media/thuyet_minh_bo_sung.md chỉ chứa lời nói, xưng Em. Âm thanh được người thực hiện cung cấp ở media/voice_demo.mp3. Video hiện có dài 8 phút 17 giây theo âm thanh nguồn; thời lượng 10–12 phút là dự kiến soạn lời trước đó. REQUIRES.md không quy định độ dài hoặc bắt buộc lời nói. Rà soát cách trình bày còn ghi nhận truy vết chuyển nhanh, cần làm nổi bật công thức truy hồi, chốt vai trò từng giai đoạn và giữ mạch giải thích DP liền hơn. Chưa có thực nghiệm người xem để kết luận mức độ hiểu thuật toán.
+Lời đọc gốc gồm 55 đoạn theo bản Markdown người thực hiện đã chỉnh; sáu đoạn bổ sung công cụ dùng cùng giọng Việt cục bộ. Phần DP giải thích bài toán con, năng lượng E, chi phí tích lũy D, parent, công thức truy hồi, tính đúng và độ phức tạp. Khi rà video đã phát hiện cửa sổ quan sát tự trở về pixel cũ khi người dùng đổi vùng lúc DP dừng; effect chỉ theo sự kiện thuật toán mới được sửa và có ca UI-34 kiểm tra hồi quy. Các đoạn bổ sung đã được ghi lại sau sửa. Kiểm tra giải mã hình/âm thanh và rà checkpoint không thay thế đánh giá mức độ dễ hiểu của người xem; chưa có khảo sát người dùng.
 
 ## 9 Kết luận và đối chiếu yêu cầu
 
@@ -722,7 +722,7 @@ Nội dung trọng tâm của báo cáo là quá trình xây dựng demo trong c
 | Yêu cầu | Nội dung và bằng chứng |
 | --- | --- |
 | Nhập dữ liệu, theo dõi từng bước, xem output | Chương 2, 4, 5; UI input, checkpoint DP và kết quả seam/ảnh. |
-| Bìa và mục lục | Giữ thông tin bìa từ Word em đã điền; mục lục cập nhật khi xuất PDF. Ngày trên bìa cần hoàn tất. |
+| Bìa và mục lục | Bìa giữ thông tin sinh viên; ngày hoàn thiện 16/10/2026. Mục lục cập nhật khi xuất PDF. |
 | Lý do thực sự chọn đề tài, nguồn gốc và ứng dụng | Mục 1.1–1.2; lý do lựa chọn dựa trên sự phù hợp của DP với Seam Carving, nguồn gốc và ứng dụng có tài liệu tham khảo [1–2]. |
 | Phát biểu, input/output, ràng buộc, ví dụ | Chương 2; ảnh/mask/hướng, miền kích thước và các output IMG-05. |
 | Cấu trúc dữ liệu, ý tưởng, thuật toán, độ phức tạp, nguồn tham khảo | Chương 3 và tài liệu tham khảo; đối chiếu src/core.ts. |
@@ -731,14 +731,14 @@ Nội dung trọng tâm của báo cáo là quá trình xây dựng demo trong c
 | Công cụ AI, công đoạn, prompt, kết quả, vấn đề và vai trò sinh viên | Chương 6, phụ lục B và ai_prompt_log.md; nêu model, prompt đã chuẩn hóa, preview của sinh viên và kiểm thử của trợ lý. |
 | Thiết kế testcase và thực nghiệm | Chương 7, manifest, test_plan.md và testcase_catalog.md; seed, kích thước, biên, oracle và cách đo. |
 | Đánh giá kết quả, thời gian, trực quan, hạn chế và hướng phát triển | Chương 8; kết quả QA đã lưu, các mục NOT_RUN và giới hạn benchmark. |
-| Source code, video, testcase và report nguồn/PDF | Các thành phần có trong bộ nộp để preview; cấu trúc ở mục 9.1. Quyền truy cập nơi nộp cần người thực hiện xác nhận. |
-| Video giới thiệu đầy đủ hệ thống | media/video_demo.mp4 minh họa các luồng chính; hồ sơ kiểm tra tại docs/assets/video_demo. Còn cần cải thiện nhịp truy vết và cách dẫn giải DP theo mục 8.7. |
+| Source code, video, testcase và report nguồn/PDF | Đủ bốn thư mục bàn giao; source chạy sau npm ci, video cuối, một bộ testcase và Word/PDF đồng bộ. ZIP kiểm tra không quá 400 MB. |
+| Video giới thiệu đầy đủ hệ thống | Video 13 phút 10 giây, 61 đoạn; DP, bảo vệ và các công cụ quan sát. Mốc nội dung trong docs/reference/video_demo.json. |
 
 ### 9.1 Tổ chức sản phẩm bàn giao
 
-Bộ nộp theo đề cần một thư mục cha với bốn thư mục con: Source code, Video demo, Bộ Testcase và Report. Source code chứa mã ứng dụng, cấu hình và dependency để chạy; Video demo chứa MP4 cuối; Bộ Testcase chứa dữ liệu, script, kết quả và hướng dẫn tái chạy; Report chứa bản nguồn Word cùng PDF xuất từ chính bản nguồn đó. Bundle testcase_experiment_bundle.zip là gói QA, không thay thế toàn bộ bốn thành phần.
+Bộ bàn giao gồm một thư mục cha và bốn thư mục con: Source_code, Video_demo, Testcase và Report. Source_code chứa toàn bộ mã ứng dụng, unit test, công cụ QA, tài liệu và file khai báo dependency; cài dependency bằng npm ci. Video_demo chứa MP4 cuối; Testcase chứa một bản dữ liệu duy nhất cùng expected và manifest; Report chứa Word, PDF và nội dung Markdown đồng bộ. Công cụ QA trong source tự tìm dữ liệu ở Testcase/testcases bên cạnh. Không cần model hay công cụ tạo giọng để chạy hệ thống.
 
-Ngày 12/10/2026, trợ lý tổ chức lại tài liệu vào docs/report, reference, development, testing; giữ hình và dữ liệu minh chứng trong docs/assets. Âm thanh và video nằm trong media, công cụ trong tools, file sản xuất trung gian trong .work. Bộ bàn giao được đóng gói bằng danh sách file cho phép thành Source_code, Video_demo, Testcase và Report; manifest ghi đường dẫn, dung lượng và SHA-256. Cache, profile trình duyệt, dependency đã cài và khung hình sản xuất không thuộc bộ nộp. Các bản lịch sử được lưu riêng ngoài checkout. Thông tin cá nhân trên bìa và quyền truy cập nơi nộp vẫn do người thực hiện xác nhận.
+Ngày 16/10/2026, trợ lý chốt bản bàn giao bằng danh sách file cho phép, loại công cụ dựng phim, MP3 rời, clip nháp, cache, model và khung hình trung gian. File sản xuất được giữ cục bộ và bỏ theo dõi khỏi Git. Manifest của bộ bàn giao ghi dung lượng và SHA-256 từng file; công cụ đóng gói kiểm tra cả thư mục và ZIP không quá 400.000.000 byte, rà liên kết và kiểm tra CRC/hash sau nén. Bộ source giải nén được dùng để chạy lại cài dependency, typecheck, unit test và build. Nếu nộp qua link, cần cấp quyền tải toàn bộ sản phẩm và kiểm tra phiên chưa đăng nhập trước hạn; liên kết Vercel chỉ cung cấp demo chạy trực tuyến.
 
 ### 9.2 Mức đầu tư và phần phát triển đã triển khai
 
@@ -773,12 +773,12 @@ Các ý tưởng ở mục 8.6 là hướng phát triển, chưa được triể
 | IMG-12 | 64 × 48 | stripes | none |
 | IMG-13 | 128 × 96 | object | center |
 | IMG-14 | 256 × 192 | noise | none |
-| IMG-15 | 640 × 400 | object | center |
+| IMG-15 | 640 × 400 | 5 | 175.738 |
 | IMG-16 | 640 × 640 | noise | none |
 | PERF-32 | 32 × 32 | noise | none |
-| PERF-64 | 64 × 64 | noise | none |
+| PERF-64 | 64 × 64 | 5 | 3.255 |
 | PERF-128 | 128 × 128 | noise | none |
-| PERF-256 | 256 × 256 | noise | none |
+| PERF-256 | 256 × 256 | 5 | 48.357 |
 
 Danh mục từng ca UI, đầu vào sai, expected và kết quả nằm trong docs/testing/testcase_catalog.md và qa/results/ui.json. Các path dưới đây tương đối từ thư mục dự án, có trong bộ source bàn giao.
 
@@ -792,14 +792,14 @@ Danh mục từng ca UI, đầu vào sai, expected và kết quả nằm trong d
 | docs/assets/demo-validation.json | RGB browser, checkpoint D và hash sau xóa. |
 | qa/results/correctness.json | 97 mục kiểm tra dữ liệu. |
 | qa/results/benchmark.json và .csv | Mẫu thô và thống kê công đoạn. |
-| qa/results/ui.json và screenshots | 33 ca UI và bằng chứng hình. |
+| qa/results/ui.json và screenshots | 34 ca UI và bằng chứng hình; có ca hồi quy UI-34. |
 | qa/results/gates.json và unit.json | Typecheck, 37 Vitest và build. |
 | docs/development/development_ai_report.md | Tường thuật lịch sử trước chuẩn hóa QA; mốc lịch sử được giữ riêng. |
 | docs/development/ai_prompt_log.md | Prompt đã chuẩn hóa từ các nhóm yêu cầu P00–P25; kết quả thuộc các lượt triển khai đã có. |
 | docs/reference/REQUIRES.md | Đề và tiêu chí của giảng viên. |
-| media/voice_demo.mp3 và media/video_demo.mp4 | Âm thanh nguồn và video hiện hành dài 496,6 giây. |
-| media/thuyet_minh_bo_sung.md | Lời thuyết minh bổ sung 10–12 phút để tạo WAV mới. |
-| docs/assets/video_demo/validation.json | Kiểm tra âm thanh, video, trạng thái UI và nguồn đoạn so sánh. |
+| media/video_demo.mp4 | Video cuối 790,20 giây, đủ hình và voice tiếng Việt. |
+| docs/reference/video_demo.json | Mốc chức năng, thời lượng, codec và SHA-256 video cuối. |
+| docs/testing/final_acceptance.json | Kiểm tra bộ bàn giao, source, testcase, video và báo cáo. |
 | testcases/ và qa/README.md | Dữ liệu và hướng dẫn QA; ZIP tổng hợp chỉ tạo tùy chọn bằng qa/report.py --bundle. |
 
 SHA-256 ảnh PNG IMG-05: 5ee9a9d6cfb490e588f3b9f93dd38e38ad13b5c4850c57bf3240939f42d5b570
@@ -838,6 +838,16 @@ Các prompt dưới đây được biên tập từ yêu cầu đã trao đổi 
 
 **Vai trò:** Biên tập viên kỹ thuật cho đồ án CS112. **Nhiệm vụ:** Đối chiếu REQUIRES.md, lấy quá trình xây dựng demo làm trọng tâm báo cáo và viết lời thuyết minh tiếng Việt để chuyển thành WAV. **Ràng buộc:** Chỉ mô tả tính năng, số liệu và kết quả có bằng chứng; phân biệt preview của sinh viên với QA của trợ lý; công bố prompt đã chuẩn hóa. **Kiểm tra:** Ví dụ thuật toán khớp demo; Word/PDF đồng bộ; lời nói rõ, tự nhiên, đủ nội dung trong khoảng 10–12 phút. WAV, video mới và đóng gói thực hiện ở bước sau.
 
+### Yêu cầu nguyên văn trong lượt hoàn thiện
+
+Yêu cầu của người thực hiện: “Thứ tôi cần là demo có voice đầy đủ”.
+
+Yêu cầu của người thực hiện: “Chỉ dùng công cụ tạo giọng chạy cục bộ”.
+
+Yêu cầu của người thực hiện: “Thêm 1 yêu cầu là file nộp chỉ tối đa 400mb, nhưng vẫn đầy đủ source code, report, video demo”.
+
+Các yêu cầu dẫn đến một giọng Việt cục bộ, bổ sung thao tác còn thiếu và kiểm tra giới hạn ZIP. Chưa có thử nghiệm người xem để xác nhận mức độ dễ hiểu của video.
+
 ## Tài liệu tham khảo
 
 [1] Shai Avidan và Ariel Shamir. Seam Carving for Content-Aware Image Resizing. ACM Transactions on Graphics, 26(3), 2007. Hồ sơ tác giả MERL TR2007-087: https://shadow.merl.com/publications/TR2007-087. Truy cập 06/10/2026.
@@ -848,7 +858,7 @@ Các prompt dưới đây được biên tập từ yêu cầu đã trao đổi 
 
 [4] Hồ sơ phát triển của dự án: docs/development/development_ai_report.md, docs/development/ai_prompt_log.md và các yêu cầu của người thực hiện trong hội thoại. Dùng làm căn cứ tường thuật, không thay cho lịch sử commit.
 
-[5] Bộ QA của dự án tại mốc 06/10/2026: qa/reference.py, generate.py, run.mjs, browser.py, report.py; testcases/manifest.json; docs/testing/test_plan.md, testcase_catalog.md, evaluation.md; qa/results/correctness.json, benchmark.json, ui.json, gates.json, unit.json.
+[5] Bộ QA của dự án tại mốc gốc 06/10/2026 và kiểm tra lại 16/10/2026: qa/reference.py, generate.py, run.mjs, browser.py, report.py; testcases/manifest.json; docs/testing/test_plan.md, testcase_catalog.md, evaluation.md; qa/results/correctness.json, benchmark.json, ui.json, gates.json, unit.json.
 
 [6] Đề bài tập lớn môn Phân tích và Thiết kế thuật toán trong docs/reference/REQUIRES.md do người thực hiện cung cấp. Yêu cầu Input, theo dõi từng bước, Output; source, video, testcase; report nguồn/PDF; tường thuật AI, thực nghiệm và đánh giá.
 

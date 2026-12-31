@@ -1,8 +1,8 @@
 # DP Lab — trực quan quy hoạch động trên ảnh
 
-[Tài liệu](docs/README.md) · [Báo cáo](docs/report/README.md) · [Video](media/README.md) · [Tổ chức và bộ nộp](docs/organization.md)
+[Tài liệu](docs/README.md) · [Báo cáo](docs/report/README.md) · [Video](media/video_demo.mp4) · [Tổ chức và bộ nộp](docs/organization.md)
 
-Tài liệu, công cụ và file sản xuất đã được tách theo mục đích. `tools/package_submission.py` tạo bộ nộp sạch; `.work` và `submission` không thuộc Git. Dữ liệu nguồn dựng video vẫn được giữ để chỉnh tiếp.
+Source ứng dụng, testcase và báo cáo được giữ trong repo. Video bàn giao là `media/video_demo.mp4`; model, giọng đọc rời, clip nháp và công cụ dựng video chỉ giữ cục bộ. `tools/package_submission.py` tạo bốn thư mục bàn giao và kiểm tra giới hạn 400 MB.
 
 Ứng dụng web cho đồ án CS112, tập trung vào **quan sát lần chạy Seam Carving bằng quy hoạch động trên ảnh thật**. Ảnh được xử lý trong trình duyệt, không gửi lên máy chủ. Giao diện dùng React, TypeScript, Vite, Canvas và Web Worker.
 

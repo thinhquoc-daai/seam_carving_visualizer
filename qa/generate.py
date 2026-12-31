@@ -3,10 +3,11 @@ from pathlib import Path
 import hashlib,json,struct,zlib,io
 from PIL import Image
 from reference import energy,orient,solve,remove
-ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'testcases'
+from paths import TESTCASES
+ROOT=Path(__file__).resolve().parents[1];OUT=TESTCASES
 for name in ['data','images','masks','expected','invalid']:(OUT/name).mkdir(parents=True,exist_ok=True)
 def save(path,data):
-    path=OUT/path;path.write_bytes(data);return {'path':path.relative_to(ROOT).as_posix(),'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)}
+    path=OUT/path;path.write_bytes(data);return {'path':'testcases/'+path.relative_to(OUT).as_posix(),'sha256':hashlib.sha256(data).hexdigest(),'bytes':len(data)}
 def json_bytes(data):return (json.dumps(data,ensure_ascii=False,indent=2,allow_nan=False)+'\n').encode('utf-8')
 def png(w,h,data,channels=4):
     def chunk(t,d):return struct.pack('>I',len(d))+t+d+struct.pack('>I',zlib.crc32(t+d)&0xffffffff)
